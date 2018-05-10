@@ -1,4 +1,4 @@
-Here we will try to go through all the steps needed for iSkyLIMS installation:
+Here we will try to go through all the steps needed for iSkyLIMS installation. It has been developed and tested in Centos 6.9.
 
 1. [[Basic packages for compiling]]
 2. [[Environment and dependencies]]
