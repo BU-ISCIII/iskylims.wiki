@@ -125,7 +125,7 @@ Just download requirements.txt file in the repo and type:
 pip install -r requirements.txt
 ```
 ### Installation of interop
-Download and install binaries corresponding to InterOp Illumina software.
+Download and install binaries corresponding to [InterOp Illumina software](https://github.com/Illumina/interop/).
 ```Bash
 deactivate
 cd /opt
