@@ -23,12 +23,13 @@ Edit Apache configuration file:
 vim /etc/httpd/conf/httpd.conf
 ```
 Append the following information at the bottom of the LoadModule block:
-
+```Bash
 ## Load wsgi module with library associated in virtualenv
 LoadModule wsgi_module "/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/mod_wsgi/server/mod_wsgi-py36.cpython-36m-x86_64-linux-gnu.so"
+```
 
 Add the following lines at the end of the file:
-    
+```Bash
 ## Django iSkyLIMS site configuration
 # Socket prefix for socket file storage (permissions issues in Linux)
 WSGISocketPrefix /var/run/wsgi
@@ -62,11 +63,11 @@ Alias /documents /srv/iSkyLIMS/documents
    Allow from all
 </Directory>
 
-
+```
 
 
 Start the httpd server:
-    
+ ```Bash  
 service httpd start
-
+```Bash
 Remark: SELINUX must be ‘disabled’
