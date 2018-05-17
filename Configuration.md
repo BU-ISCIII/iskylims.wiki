@@ -3,21 +3,22 @@ To assist in the configuration process, a set of configuration files comprising 
 
 Remark: there is no problem in overwriting the default configuration files.
 
-1.- copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from TBD (still here?)folder ‘conf’ of the SVN repository to folder ‘/srv/iSkyLIMS/iSkyLIMS’.
-2.-  copy (and rename) configuration file ‘**settings_zinnia.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
-3.- copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
-4.- copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
+1. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from TBD (still here?)folder ‘conf’ of the SVN repository to folder ‘/srv/iSkyLIMS/iSkyLIMS’
+1. copy (and rename) configuration file ‘**settings_zinnia.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
+1. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
+1. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
+
 
 
 ## Custom settings in config file 'settings.py'
 ### Settings.py description
-Settings.py file is the main configuration source for a Django project. It contains all the information about the database, applications, middleware, media and static folders, etc.
+File 'settings.py' is the main configuration source for a Django project. It contains all the information about the database, applications, middleware, media and static folders, etc.
 Although we provide a functional configuration, some insight into the file is needed for possible modification or problems resolution. For this purpose most parameters in the file are well commented and pointed to Django documentation
 ### Add authorized access IP addresses
 In file ‘iSkyLIMS/settings.py’, edit variable ALLOWED_HOSTS to include the IP addresses from which access is desired. To do so, type the following: 
 ```Bash
 vim /srv/iSkyLIMS/iSkyLIMS/settings.py
-```Bash
+```
 
 Modify the following line adding the fully qualified domain name of the machine (FQDN) expressed as the machine name followed by the domain name (as in “machine.isciii.es”).
 ```Bash
