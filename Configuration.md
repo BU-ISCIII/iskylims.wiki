@@ -49,8 +49,39 @@ source virtual/bin/activate
 
 NOTE:  Please be aware that the user that executes the crontab MUST belong to the same group as APACHE user.
 
+## Verification of iSkyLIMS applications being in working conditions
+At this point it is necessary to verify that iSkyLIMS is working correctly before moving forward.
+To do so, type the following commands: 
+```Bash
+cd /srv/iSkyLIMS
+source virtualenv/bin/activate
+python manage.py runserver 0:8000
+```
+
+After execution of the former commands, the next message should appear on the terminal screen:
+```Bash
+Performing system checks...
+
+System check identified no issues (0 silenced).
+March 14, 2018 - 21:50:21
+Django version 2.0.2, using settings 'iSkyLIMS.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C
+```
+
+To exit this mode, type CRTL + C and come back to the terminal prompt.
+
+
 
 ## Implementation of the database structure used by iSkyLIMS
+
+Execute the following commands in order to create the database structure. These commands are to be executed within the Python virtual environment.
+```Bash
+python manage.py migrate
+python manage.py makemigrations drylab wetlab utils iSkyLIMS_home
+python manage.py migrate 
+```
+Check that no errors are returned during the execution of each of the former commands.
 
 
 
