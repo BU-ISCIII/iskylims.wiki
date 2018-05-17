@@ -22,7 +22,7 @@ vim /srv/iSkyLIMS/iSkyLIMS/settings.py
 
 Modify the following line adding the fully qualified domain name of the machine (FQDN) expressed as the machine name followed by the domain name (as in “machine.isciii.es”).
 ```Bash
-ALLOWED_HOSTS = ['localhost','127.0.0.1', <(virtual) machine name>]
+ALLOWED_HOSTS = ['localhost','127.0.0.1', <_(virtual) machine name_>]
 ```
 ### Database configuration
 Several databases can be configured for Django. Our project only use one, and in development is configured in the same machine that the application. In the settings provided in TBD (where?) the svn repository is an example of local configuration. If the database is located in another service the configuration must be the following:
