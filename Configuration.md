@@ -20,9 +20,9 @@ In file ‘iSkyLIMS/settings.py’, edit variable ALLOWED_HOSTS to include the I
 vim /srv/iSkyLIMS/iSkyLIMS/settings.py
 ```
 
-Modify the following line adding the fully qualified domain name of the machine (FQDN) expressed as the machine name followed by the domain name (as in “machine.isciii.es”).
+Modify the following line adding the fully qualified domain name of the machine (FQDN) expressed as the machine name followed by the domain name (as in 'machine.isciii.es').
 ```Bash
-ALLOWED_HOSTS = ['localhost','127.0.0.1', <(virtual) machine name>]
+ALLOWED_HOSTS = ['localhost','127.0.0.1', '<(virtual) machine name>']
 ```
 ### Database configuration
 Several databases can be configured for Django. Our project only use one, and in development is configured in the same machine that the application. In the settings provided in TBD (where?) the svn repository there is an example of a local configuration. If the database is located in another service the configuration must be the following:
@@ -40,12 +40,14 @@ DATABASES = {
 ```
 
 ### Crontab configuration
-iSkyLIMS uses a Django-crontab module for configuring crontab jobs. This is used in order to retrieve files from the NGS_Data samba resource when a new sequencing run is set. Two crontabs are configured in settings.py file for this purpose, one which run every five minutes with an offset of two minutes and one that runs every five minutes. This intervals should be optimized once the application starts receiving real data.
+iSkyLIMS uses a Django-crontab module for configuring crontab jobs. TBD the two crontabs... still applicable?
+```Bash
 cd /srv/iSkyLIMS
 source virtual/bin/activate
 ./manage.py crontab add 
+```
 
-NOTE:  Please be aware that the user that execute the crontab MUST belong to the same group as APACHE user.
+NOTE:  Please be aware that the user that executes the crontab MUST belong to the same group as APACHE user.
 
 
 
