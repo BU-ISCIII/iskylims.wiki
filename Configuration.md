@@ -50,12 +50,6 @@ source virtual/bin/activate
 NOTE:  Please be aware that the user that executes the crontab MUST belong to the same group as APACHE user.
 
 
-
-
-
-
-
-
 ## Implementation of the database structure used by iSkyLIMS
 
 
