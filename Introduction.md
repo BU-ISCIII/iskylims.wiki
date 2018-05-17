@@ -14,7 +14,7 @@ Type the following URL to reach iSkyLIMS in your browser
  
 
 Then, the landing page will appear:
- 
+ ![](https://raw.githubusercontent.com/BU-ISCIII/iSkyLIMS/master/img/iSkyLIMS_scheme.png)
 
 
 Let’s describe the main components of this page:
