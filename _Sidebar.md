@@ -16,4 +16,4 @@
       3. [[Configuration]]
    3. [[DRYLAB]]
       1. [[Verification and first steps]]
-      2 [[Deployment configuration]]
+      2. [[Deployment configuration]]
