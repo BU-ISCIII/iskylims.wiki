@@ -119,6 +119,7 @@ mod-wsgi (4.5.17)
 mysqlclient (1.3.10)
 paramiko (2.3.1)
 pysmb (1.1.22)
+zinnia-wysiwyg-wymeditor (1.2)
 ```
 Just download requirements.txt file in the repo and type:
 ```Bash
