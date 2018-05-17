@@ -69,5 +69,5 @@ Alias /documents /srv/iSkyLIMS/documents
 Start the httpd server:
  ```Bash  
 service httpd start
-```Bash
+```
 Remark: SELINUX must be ‘disabled’
