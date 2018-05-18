@@ -43,7 +43,7 @@ WETLAB comprises a set of features which allow a registered user to inspect sequ
  
 
 
-* Footer
+### Footer
 In the lower part of the page, users will find links allowing them to:
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionFooter.png" width="100%"/>
  
