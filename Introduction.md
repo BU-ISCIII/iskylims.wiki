@@ -11,16 +11,16 @@ Researchers are assigned an “investigator” role by default. The wetlab manag
 
 ## Main elements of the landing page
 Type the following URL to reach iSkyLIMS in your browser
- 
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionUrl.png" width="100%"/>
 
 Then, the landing page will appear:
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionUrl.png" width=100%/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionLanding.png" width="100%"/>
 
 
 Let’s describe the main components of this page:
 ### Header
- 
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionHeader.png" width="100%"/>
 
 The header features several drop-down menus of interest. They are always present at this stage.
 * HOME: whenever clicked, the user returns to this page.
@@ -28,24 +28,24 @@ The header features several drop-down menus of interest. They are always present
 * TUTORIALS: entry to the “user guide” in the form of blog entries. Collected in this present document.
 * FAQS: Frequently Asked Questions.
 * REGISTER: when clicked the user will be proposed a form to be filled-in so to be a part of the iSkyLIMS community.
-
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionRegister.png" width="100%"/>
  
 
 
 * CONTACT: contact information for Wetlab and Drylab. For written communications, an included form allowing descriptions is provided. 
-
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionContact.png" width="100%"/>
  
 
 ### Body
 These links will grant access to registered users to the WETLAB and to the DRYLAB parts of the platform.
 WETLAB comprises a set of features which allow a registered user to inspect sequencing activity.  DRYLAB on the other hand, encompasses features which allow following (or managing if that is the case) the service activity of BU-ISCIII. 
-
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionBody.png" width="100%"/>
  
 
 
 * Footer
 In the lower part of the page, users will find links allowing them to:
-
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionFooter.png" width="100%"/>
  
 
 * Visit the ISCIII home page
