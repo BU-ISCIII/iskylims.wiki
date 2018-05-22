@@ -1,7 +1,7 @@
 Within the wetlab section of iSkyLIMS, the researcher has to click on the following link:
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabMenuAddLibraryKit.png" width="50%"/>
  
-
+<p>
 Then, the platform will propose the researcher to provide the name of the new library kit, as in the following example:
  
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormNewLibraryKit.png" width="60%"/>
