@@ -3,13 +3,13 @@ Regular researchers (_Investigators_) can perform queries by project name. To do
    <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchByProject.png" width="70%"/> 
 
 
-
+<p>
 The system will propose the following query form:
 
    <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByProjectQueryForm.png" width="70%"/> 
   
 
-
+<p>
 The first fields are **filters **which are combined to select the choices matching all of the established requirements. 
 The **project state** can be chosen from the following list:
 •	Recorded
