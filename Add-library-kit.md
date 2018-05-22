@@ -4,6 +4,6 @@ Within the wetlab section of iSkyLIMS, the researcher has to click on the follow
 <p>
 Then, the platform will propose the researcher to provide the name of the new library kit, as in the following example:
  
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormNewLibraryKit.png" width="80%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormNewLibraryKit.png" width="100%"/>
 
 Here a researcher is offered a form to define a “library name”. This name will later be used by the wetlab manager during the run preparation.
