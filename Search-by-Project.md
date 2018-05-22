@@ -1,12 +1,12 @@
 Regular researchers (_Investigators_) can perform queries by project name. To do so, click on menu element “Search by Project”:
 
-   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchByProject.png" width="60%"/> 
+   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchByProject.png" width="70%"/> 
 
 
 
 The system will propose the following query form:
 
-   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByProjectQueryForm.png" width="60%"/> 
+   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByProjectQueryForm.png" width="70%"/> 
   
 
 
