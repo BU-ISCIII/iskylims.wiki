@@ -6,4 +6,4 @@ Then, the platform will propose the researcher to provide the name of the new li
  <p>
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormNewLibraryKit.png" width="80%"/>
 
-Here a researcher is offered a form to define a “library name”. This name will later be used by the wetlab manager during the run preparation.
+Here a researcher is offered a form to define a “library name”. This name will later be used by the _wetlab manager_ during the run preparation.
