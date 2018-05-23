@@ -7,7 +7,7 @@ The first thing they can see is a summary table of all the requested services an
 
 
 The system will inform the investigator about changes in the status of the request by email.
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabIntroduction/drylabServicesOngoing.png" width="50%"/>
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabIntroduction/drylabServicesOngoing.png" width="40%"/>
 
 
 The header of the page offers the researcher (“_investigator_”) access to different resources. Two cases are to be considered:
@@ -18,7 +18,7 @@ Any “_regular_” researcher will be offered the following functionalities by 
  
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabIntroduction/drylabHeader.png" width="100%"/>
 
-<br>While administrators (iSkyLIMS services managers) will have a different view:
+<br>While _administrators _(iSkyLIMS services managers) will have a different view:
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabIntroduction/drylabHeaderServiceManagers.png" width="100%"/>
 
 Let’s go through the different choices for both cases. 
