@@ -4,7 +4,7 @@ The **wetlab manager** can perform searches based on the run name. To do so, cli
 
 <p> 
 The system will propose the following query form:
-     <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunQueryForm.png" width="70%"/>
+     <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunQueryForm.png" width="80%"/>
  
 
 As an example, let’s look up run **NextSeq_CNM_031**.  
