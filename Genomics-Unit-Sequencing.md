@@ -1,0 +1,27 @@
+This link provided by the drop-down menu is to be used by investigators belonging to the Carlos III Institute of Health (ISCIII), who wish to perform the sequencing in internal within the ISCIII. It leads to the following form, featuring a “sequencing data” part, a “service selection” part and a “service description” part.
+
+Sequencing data
+Field “User’s project” is automatically deployed to let the investigator choose one (or several) projects of their own. Field “Run specifications” is a free text field so that they can type the required data.
+
+ 
+
+ 	 
+As for the other two fields, current available values for deployable fields “Sequencing platform” and “File extension” are presented next:
+
+
+
+
+
+
+
+
+
+Service selection
+Investigators can click on any of the following service(s):
+ 
+
+Service description
+This part of the form let the researcher attach a file with a further description of the service requested. There is also a text field for notes addressed to the administrator.
+ 
+
+
