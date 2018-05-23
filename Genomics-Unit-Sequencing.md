@@ -16,10 +16,12 @@ As for the other two fields, current available values for deployable fields “S
 
 ### Service selection
 Investigators can click on any of the following service(s):
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabServiceSelection.png" width="90%"/>
  
 
-Service description
+### Service description
 This part of the form let the researcher attach a file with a further description of the service requested. There is also a text field for notes addressed to the administrator.
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabServiceDescription.png" width="90%"/>
  
 
 
