@@ -1,7 +1,8 @@
 Regular researchers (_“Investigators”_) can perform queries on samples. To do so, click on menu element “Search by Sample”:
 
-    <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchBySample.png" width="70%"/> 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchBySample.png" width="70%"/> 
 
+<p>
 The system will propose the following query form:
     <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchBySampleQueryForm.png" width="80%"/> 
 
