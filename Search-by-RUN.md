@@ -1,5 +1,6 @@
 The **wetlab manager** can perform searches based on the run name. To do so, click on menu element “Search by Run”:
-     <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchByRun.png" width="70%"/>
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchByRun.png" width="70%"/>
  
 The system will propose the following query form:
      <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunQueryForm.png" width="70%"/>
@@ -19,13 +20,13 @@ The system will provide information about the selected run in the form of tables
   
 Finally, at the bottom there are 3 collapsible panels that you can deploy to obtain more information on “run metrics”, “lane metrics” and “charts”:
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunCollapsibles.png" width="70%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunCollapsibles.png" width="80%"/>
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo4.png" width="70%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo4.png" width="80%"/>
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo5.png" width="70%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo5.png" width="80%"/>
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo6.png" width="70%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo6.png" width="80%"/>
 
 
 
