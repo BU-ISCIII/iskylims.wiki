@@ -10,9 +10,9 @@ Field “User’s project” is automatically deployed to let the investigator c
   	 
 As for the other two fields, current available values for deployable fields “Sequencing platform” and “File extension” are presented next:
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabSequencingPlatform.png" width="30%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabSequencingPlatform.png" width="20%"/>
 <br>
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabFileExtension.png" width="30%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabFileExtension.png" width="20%"/>
 
 ### Service selection
 Investigators can click on any of the following service(s):
