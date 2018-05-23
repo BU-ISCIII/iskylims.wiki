@@ -17,7 +17,7 @@ The provided information is presented in the form of tables and/or graphics. Che
 
  
 ### Quarterly
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsQuarterlylProvidedInfo_1.png" width="90%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsQuarterlyProvidedInfo_1.png" width="90%"/>
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsQuarterlyProvidedInfo_2.png" width="90%"/>
  
 
