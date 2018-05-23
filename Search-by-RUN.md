@@ -2,8 +2,7 @@ The **wetlab manager** can perform searches based on the run name. To do so, cli
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabMenuSearchByRun.png" width="70%"/>
 
-<br>
-The system will propose the following query form:
+<br>The system will propose the following query form:
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunQueryForm.png" width="80%"/>
  
 
