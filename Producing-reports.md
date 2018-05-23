@@ -10,21 +10,21 @@ As examples of the capacity of the tools, let’s analyze the following periods:
 The provided information is presented in the form of tables and/or graphics. Check out this example to get an idea of the provided information.
 
 ### Annual
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsAnnualProvidedInfo_1.png" width="70%"/>
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsAnnualProvidedInfo_2.png" width="70%"/> 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsAnnualProvidedInfo_1.png" width="90%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsAnnualProvidedInfo_2.png" width="90%"/> 
  
 
 
  
 ### Quarterly
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsQuarterlylProvidedInfo_1.png" width="70%"/>
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsQuarterlyProvidedInfo_1.png" width="70%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsQuarterlylProvidedInfo_1.png" width="90%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsQuarterlyProvidedInfo_2.png" width="90%"/>
  
 
  
 ### Monthly
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsMonthlyProvidedInfo_1.png" width="70%"/>
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsMonthlyProvidedInfo_2.png" width="70%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsMonthlyProvidedInfo_1.png" width="90%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabProducingReports/WetlabProducingReportsMonthlyProvidedInfo_2.png" width="90%"/>
  
 
 
