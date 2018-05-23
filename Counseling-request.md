@@ -4,10 +4,11 @@ Investigators can demand assistance in the form of consulting and training throu
 
 ### Service selection
 The following form lets the user select the desired services:
- 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabCounselingRequest/drylabServiceSelection.png" width="70%"/>
 
 
 ### Service description
 (This one, already referred in [Genomics Unit Sequencing](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing))
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabCounselingRequest/drylabServiceDescription.png" width="70%"/>
  
 
