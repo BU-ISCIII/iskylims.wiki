@@ -21,7 +21,7 @@
          4. [[Get Latest Run]]
       3. [[Calculating statistics]]
          1. [[Projects per Investigator]]
-         2. [[Libray Kit Quality]]
+         2. [[Library Kit Quality]]
          3. [[Experiment type]]
          4. [[Period of time]]
       4. [[Producing reports]]
