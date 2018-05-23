@@ -10,18 +10,18 @@ Field “User’s project” is automatically deployed to let the investigator c
   	 
 As for the other two fields, current available values for deployable fields “Sequencing platform” and “File extension” are presented next:
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabSequencingPlatform.png" width="20%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabSequencingPlatform.png" width="30%"/>
 <br>
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabFileExtension.png" width="20%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabFileExtension.png" width="30%"/>
 
 ### Service selection
 Investigators can click on any of the following service(s):
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabServiceSelection.png" width="90%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabServiceSelection.png" width="80%"/>
  
 
 ### Service description
 This part of the form let the researcher attach a file with a further description of the service requested. There is also a text field for notes addressed to the administrator.
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabServiceDescription.png" width="90%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesRequest/drylabServiceDescription.png" width="100%"/>
  
 
 
