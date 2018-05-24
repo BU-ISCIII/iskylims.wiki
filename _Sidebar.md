@@ -32,8 +32,6 @@
       2. [[Counseling request]]
       3. [[Infrastructure request]]
       4. [[Manage services]]
-         1. [[Search service]]
-         2. [[Pending services]]
       5. [[Services statistics]]
          1. [[Requested by user]]
          2. [[Services Requested]]
