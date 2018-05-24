@@ -6,7 +6,6 @@ cd /opt/python/3.6.4/bin
 ```
 Let’s create the virtual environment where iSkyLIMS will be executed.
 ```Bash
-mkdir /srv/iSkyLIMS
 cd /srv/iSkyLIMS
 /opt/python/3.6.4/bin/virtualenv --python=/opt/python/3.6.4/bin/python3.6 virtualenv
 ```
