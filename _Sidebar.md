@@ -38,5 +38,3 @@
          3. [[Samples processed]]
          4. [[Stats time delivery]]
       6. [[User activity]]
-         1. [[Current open user sessions]]
-         2. [[User last logging]]
