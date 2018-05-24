@@ -1,1 +1,1 @@
-(page left blank intentionally)
+The following feature are only accessible by investigators **within the iSkyLIMS Administration Group**.
