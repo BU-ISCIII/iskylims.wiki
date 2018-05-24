@@ -5,8 +5,8 @@
    3. [[Project creation and apps installation]]
    4. [[Permission settings]]
    5. [[Configuration]]
-   6. [[Apache]] TBD 6 and 7 swapped?
-   7. [[Verification and first steps]]
+   6. [[Verification and first steps]]
+   7. [[Apache]]
    8. [[Deployment configuration]]
 - [[Usage]]
    1. [[Introduction]]
