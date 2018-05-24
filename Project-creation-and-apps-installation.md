@@ -12,18 +12,13 @@ git clone git@github.com:BU-ISCIII/iSkyLIMS.git
 cd iSkyLIMS
 git submodule init
 git submodule update
-
-
-# Create Django project (mind the dot at the end of the command...)
-django-admin startproject iSkyLIMS .
 ```
 
-## Installation of the iSkyLIMS software
-The installation of iSkyLIMS comprises the following projects (TBD Still like this?):
+The installation of iSkyLIMS comprises the following modules:
 * iSkyLIMS_home
 * drylab
 * wetlab
-* utils
+* django-utils
 
 ## Installation of the static files  TBD check this...
 To install iSkyLIMS static files, decompress file ‘static_iSkyLIMS.tar.gz’ to be found in folder ‘static’ of the SVN repository (TBD still here?)
