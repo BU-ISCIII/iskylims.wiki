@@ -4,7 +4,7 @@ As in “[Counseling request](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/
 
 
 ### Service selection
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabInfrastructureRequest/drylabServiceSelection.png" width="80%"/> 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabInfrastructureRequest/drylabServiceSelection.png" width="90%"/> 
 
  
 ### Service description
