@@ -8,6 +8,7 @@
    6. [[Verification and first steps]]
    7. [[Apache]]
    8. [[Deployment configuration]]
+   9. [[Customization]]
 - [[Usage]]
    1. [[Introduction]]
    2. [[WETLAB]]
