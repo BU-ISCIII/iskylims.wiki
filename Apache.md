@@ -1,5 +1,4 @@
-## Installation of Apache TBD (here rather than 2. installation of packages y tal y tal..?)
-
+## Installation of Apache
 In order to install the Apache web server, use the YUM package manager:
 
 ```Bash
