@@ -6,6 +6,12 @@ yum install httpd httpd-devel
 ```
 (NOTE: httpd-devel may be needed for python module 'mod_wgsi')
 
+## Installation of required python package (mod-wsgi)
+```Bash
+cd /srv/iSkyLIMS
+pip install mod-wsgi 
+```
+
 
 ## Configuration of Apache
 Check wsgi installation and Apache configuration.
