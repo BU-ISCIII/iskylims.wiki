@@ -2,9 +2,13 @@
 Let´s first create the django project.
 
 ```Bash
-# Move to /srv
-cd /srv/
+# (create &) move to /srv/iSkyLIMS
+cd /srv/iSkyLIMS
+# Create Django project
+django-admin startproject iSkyLIMS .
 
+# Go up a level in the directory tree
+cd /srv
 #clone the repository and init the submodules.
 #clone repository
 git clone git@github.com:BU-ISCIII/iSkyLIMS.git
