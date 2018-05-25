@@ -28,16 +28,17 @@ django-mptt (0.9.0)
 django-mptt-admin (0.5.0)
 encoding (1.0.0)
 interop (1.0.25)
-mod-wsgi (4.5.17)
+
 mysqlclient (1.3.10)
 paramiko (2.3.1)
 pysmb (1.1.22)
 zinnia-wysiwyg-wymeditor (1.2)
 ```
-Just download requirements.txt file in the repo and type:
+(For the sake of confort, you can download requirements.txt file in the repo and type:
 ```Bash
 pip install -r requirements.txt
 ```
+)
 ### Installation of interop
 Download and install binaries corresponding to [InterOp Illumina software](https://github.com/Illumina/interop/).
 ```Bash
