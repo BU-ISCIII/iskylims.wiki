@@ -3,10 +3,9 @@ To assist in the configuration process, a set of configuration files comprising 
 
 Remark: there is no problem in overwriting the default configuration files.
 
-1. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from TBD (still here?)folder ‘conf’ of the SVN repository to folder ‘/srv/iSkyLIMS/iSkyLIMS’
-1. copy (and rename) configuration file ‘**settings_zinnia.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
-1. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
-1. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from TBD folder ‘conf’ of the SVN repository to ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
+1. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
+1. copy (and rename) configuration file ‘**settings_zinnia.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
+1. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder  ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
 
 
 
