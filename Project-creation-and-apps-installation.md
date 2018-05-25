@@ -3,7 +3,9 @@ Let´s first create the django project.
 
 ```Bash
 # (create &) move to /srv/iSkyLIMS
-cd /srv/iSkyLIMS
+cd /srv
+mkdir iSkyLIMS;cd iSkyLIMS
+
 # Create Django project
 django-admin startproject iSkyLIMS .
 
