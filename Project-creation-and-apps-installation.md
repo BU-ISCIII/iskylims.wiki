@@ -8,7 +8,7 @@ cd /srv
 #clone repository
 git clone git@github.com:BU-ISCIII/iSkyLIMS.git
 # Init and update submodules
-cd iSkyLIMS
+cd /srv/iSkyLIMS
 git submodule init
 git submodule update
 ```
