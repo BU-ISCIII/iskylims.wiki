@@ -2,13 +2,6 @@
 Let´s first create the django project.
 
 ```Bash
-# (create &) move to /srv/iSkyLIMS
-cd /srv
-mkdir iSkyLIMS;cd iSkyLIMS
-
-# Create Django project
-django-admin startproject iSkyLIMS .
-
 # Go up a level in the directory tree
 cd /srv
 #clone the repository and init the submodules.
@@ -19,6 +12,10 @@ cd iSkyLIMS
 git submodule init
 git submodule update
 ```
+# Create Django project
+django-admin startproject iSkyLIMS .
+
+# Re-copy from /Conf ???
 
 The installation of iSkyLIMS comprises the following modules:
 * iSkyLIMS_home
