@@ -2,7 +2,6 @@
 Let´s first create the django project.
 
 ```Bash
-# Go up a level in the directory tree
 cd /srv
 #clone the repository and init the submodules.
 #clone repository
