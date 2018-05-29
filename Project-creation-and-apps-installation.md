@@ -6,8 +6,8 @@ cd /srv
 #clone the repository and init the submodules.
 #clone repository
 git clone git@github.com:BU-ISCIII/iSkyLIMS.git
-# Init and update submodules
-cd /srv/iSkyLIMS
+# Step inside your project: init and update submodules
+cd iSkyLIMS
 git submodule init
 git submodule update
 ```
