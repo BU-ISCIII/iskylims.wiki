@@ -72,6 +72,19 @@ To assist in the configuration process, a set of configuration files comprising 
 Remark: there is no problem in overwriting the default configuration files.
 
 1. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
-1. copy (and rename) configuration file ‘**settings_zinnia.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
-1. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder  ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
+```Bash
+cp /srv/iSkyLIMS/conf/settings.py /srv/iSkyLIMS/iSkyLIMS/
+cp /srv/iSkyLIMS/conf/urls.py /srv/iSkyLIMS/iSkyLIMS/
+```
+
+
+2. copy (and rename) configuration file ‘**settings_zinnia.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
+```Bash
+cp /srv/iSkyLIMS/conf/settings_zinnia.py /srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py
+```
+
+3. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder  ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
+```Bash
+cp /srv/iSkyLIMS/conf/admin_zinnia_wymeditor.py /srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py
+```
 
