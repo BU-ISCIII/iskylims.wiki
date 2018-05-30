@@ -2,7 +2,7 @@
 - [[Installation]]
    1. [[Basic packages for compiling]]
    2. [[Environment and dependencies]]
-   3. [[Project creation and apps installation]]
+   3. [[Project creation]]
    4. [[Python: virtual environment and other packages]]
    5. [[Permission settings]]
    6. [[Configuration]]
