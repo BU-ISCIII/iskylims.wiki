@@ -3,11 +3,18 @@
 ### Settings.py description
 File 'settings.py' is the main configuration source for a Django project. It contains all the information about the database, applications, middleware, media and static folders, etc.
 Although we provide a functional configuration, some insight into the file is needed for possible modification or problems resolution. For this purpose most parameters in the file are well commented and pointed to Django documentation
-### Add authorized access IP addresses
-In file ‘iSkyLIMS/settings.py’, edit variable ALLOWED_HOSTS to include the IP addresses from which access is desired. To do so, type the following: 
+
+
 ```Bash
 vim /srv/iSkyLIMS/iSkyLIMS/settings.py
 ```
+
+### Add your secret key
+In file 'iSkyLIMS/settings.py', update variable SECRET_KEY with the value you [note down](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Python%3A-virtual-environment-and-other-packages) before
+
+
+### Add authorized access IP addresses
+In file ‘iSkyLIMS/settings.py’, edit variable ALLOWED_HOSTS to include the IP addresses from which access is desired. To do so, type the following: 
 
 Modify the following line adding the fully qualified domain name of the machine (FQDN) expressed as the machine name followed by the domain name (as in 'machine.isciii.es').
 ```Bash
