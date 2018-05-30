@@ -26,7 +26,7 @@ django-crontab (0.7.1)
 django-js-asset (1.0.0)
 django-mptt (0.9.0)
 django-mptt-admin (0.5.0)
-encoding (1.0.0)
+    _ (deprecated) encoding (1.0.0)_
 interop (1.0.25)
 
 mysqlclient (1.3.10)
