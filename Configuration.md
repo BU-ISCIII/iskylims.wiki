@@ -1,13 +1,3 @@
-## Preset configuration files
-To assist in the configuration process, a set of configuration files comprising most of the required settings (ready for service) has been prepared. It can be found in directory /srv/iSkyLIMS/conf
-
-Remark: there is no problem in overwriting the default configuration files.
-
-1. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
-1. copy (and rename) configuration file ‘**settings_zinnia.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
-1. copy (and rename) configuration file ‘**admin_zinnia_wymeditor.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder  ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia_wymeditor/admin.py’
-
-
 
 ## Custom settings in config file 'settings.py'
 ### Settings.py description
