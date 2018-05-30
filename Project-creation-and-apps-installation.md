@@ -11,15 +11,11 @@ cd iSkyLIMS
 git submodule init
 git submodule update
 ```
-# Create Django project
-django-admin startproject iSkyLIMS .
 
-# Re-copy from /Conf ???
-
-The installation of iSkyLIMS comprises the following modules:
+As you will see looking at your iSkyLIMS directory, the installation of iSkyLIMS comprises the following modules:
 * iSkyLIMS_home
-* drylab
-* wetlab
+* iSkyLIMS-drylab
+* iSkyLIMS-wetlab
 * django-utils
 
 ## Installation of the static files  TBD check this...
