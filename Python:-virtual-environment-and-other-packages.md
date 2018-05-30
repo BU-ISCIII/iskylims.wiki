@@ -34,11 +34,11 @@ paramiko (2.3.1)
 pysmb (1.1.22)
 zinnia-wysiwyg-wymeditor (1.2)
 ```
-(For the sake of confort, you can download requirements.txt file in the repo and type:
+_For the sake of confort, you can install them in just one pass: just type:_
 ```Bash
-pip install -r requirements.txt
+pip install -r conf/pythonPackagesRequired.txt
 ```
-)
+
 ### Installation of interop
 Download and install binaries corresponding to [InterOp Illumina software](https://github.com/Illumina/interop/).
 ```Bash
