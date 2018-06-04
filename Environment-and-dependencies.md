@@ -50,9 +50,10 @@ Next step involves the definition of the django user in the database of mariaDB.
 mysql -u root -p 
 ## enter the root password defined before
 ```
-Once in mysql, type the following commands:
+Once in mysql, choose a password (let's refer to it as the _chosen-password_) and type the following commands:
 ```SQL
-CREATE USER 'django'@'localhost' IDENTIFIED BY 'django77';
+CREATE USER 'django'@'localhost' IDENTIFIED BY '<chosen-password>'; -- as an example, if the chosen password was axltl25T*0, you would type ...IDENTIFIED BY 'axltl25T*0';
+
 GRANT ALL PRIVILEGES ON * . * TO 'django'@'localhost';
 ```
 Finally, let’s define the iSkyLIMS database:
