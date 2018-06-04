@@ -36,14 +36,14 @@ DATABASES = {
 ```
 
 ### Crontab configuration
-iSkyLIMS uses a Django-crontab module for configuring crontab jobs. TBD the two crontabs... still applicable?
+iSkyLIMS uses a Django-crontab module for configuring crontab jobs. This is used in order to retrieve files from the NGS_Data samba resource when a new sequencing run is set. Two crontabs are configured in settings.py file for this purpose, one which run every five minutes with an offset of two minutes and one that runs every five minutes. This intervals should be optimized once the application starts receiving real data.
 ```Bash
 cd /srv/iSkyLIMS
 source virtual/bin/activate
 ./manage.py crontab add 
 ```
 
-NOTE:  Please be aware that the user that executes the crontab MUST belong to the same group as APACHE user.
+NOTE:  Please be aware that the user that executes the crontab **MUST **belong to the same group as APACHE user.
 
 ## Verification of iSkyLIMS applications being in working conditions
 At this point it is necessary to verify that iSkyLIMS is working correctly before moving forward.
