@@ -75,7 +75,7 @@ To exit this mode, type CRTL + C and come back to the terminal prompt.
 Execute the following commands in order to create the database structure. These commands are to be executed within the Python virtual environment.
 ```Bash
 python manage.py migrate
-python manage.py makemigrations drylab wetlab utils iSkyLIMS_home
+python manage.py makemigrations iSkyLIMS_drylab iSkyLIMS_wetlab django_utils iSkyLIMS_home
 python manage.py migrate 
 ```
 Check that no errors are returned during the execution of each of the former commands.
