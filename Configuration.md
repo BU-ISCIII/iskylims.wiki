@@ -44,6 +44,7 @@ source virtual/bin/activate
 ```
 
 NOTE:  Please be aware that the user that executes the crontab **MUST **belong to the same group as APACHE user.
+NOTE2: if this is the first time executing `./manage.py crontab` and you encounter error "no crontab for <user>", continue with this tutorial a few lines: after execution of `python manage.py runserver 0:8000`, try `./manage.py crontab` again
 
 ## Verification of iSkyLIMS applications being in working conditions
 At this point it is necessary to verify that iSkyLIMS is working correctly before moving forward.
