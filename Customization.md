@@ -37,7 +37,6 @@ Pretty much like the former examples, the admin panel also allow the customizati
 ## Customization of the tutorials (blog facility) 
 The iSkyLIMS platform comports a blog package (zinnia) integrated as a support for an integrated 'tutorial'. In order to populate it, define through the 'categories' link of the admin panel some that you would fancy to find as filtering criteria in the blog deployable column menus.
 
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization.png
-" width="100%"/>
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization.png" width="100%"/>
 
 Then entries can be created through the 'Entries' link.
