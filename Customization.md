@@ -32,8 +32,12 @@ Pretty much like the former examples, the admin panel also allow the customizati
 * the [platforms](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing)
 
 
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/drylabCustomization.png
-.png" width="100%"/>
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/drylabCustomization.png" width="100%"/>
 
-## Customization of the blog 
-TBD
+## Customization of the tutorials (blog facility) 
+The iSkyLIMS platform comports a blog package (zinnia) integrated as a support for an integrated 'tutorial'. In order to populate it, define through the 'categories' link of the admin panel some that you would fancy to find as filtering criteria in the blog deployable column menus.
+
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization.png
+" width="100%"/>
+
+Then entries can be created through the 'Entries' link.
