@@ -26,7 +26,14 @@ click on the concerned user, and select the appropiate groups
 
 
 ## Customization of drylab tables 
-TBD
+Pretty much like the former examples, the admin panel also allow the customization of:
+* the [available services](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) accessible by request through the [drylab](https://github.com/BU-ISCIII/iSkyLIMS/wiki/DRYLAB)section,
+* the sequencing data [file extensions](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) that we want our system to be aware off and
+* the [platforms](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing)
+
+
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/drylabCustomization.png
+.png" width="100%"/>
 
 ## Customization of the blog 
 TBD
