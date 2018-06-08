@@ -18,7 +18,7 @@ As you will see looking at your iSkyLIMS directory, the installation of iSkyLIMS
 * iSkyLIMS-wetlab
 * django-utils
 
-## Installation of the static files  TBD check this...
+## Installation of the static files  TBD check this...possibly not applicable
 To install iSkyLIMS static files, decompress file ‘static_iSkyLIMS.tar.gz’ to be found in folder ‘static’ of the SVN repository (TBD still here?)
 ```Bash
 cd /srv/iSkyLIMS
