@@ -25,4 +25,8 @@ To assign a user to a group, in the admin panel, click on users,
 click on the concerned user, and select the appropiate groups
 
 
+## Customization of drylab tables 
+TBD
 
+## Customization of the blog 
+TBD
