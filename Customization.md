@@ -11,7 +11,13 @@ http://<server url>/admin
 _(Documentation about the admin panel can found at the Django site: https://docs.djangoproject.com/)_
 
 ## Feeding the platform with "centers" to which registered users belong
-In order to register users, there is a [register form](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Introduction) available. Previously, at least one user center has to be defined in the project datase. To do so:
+In order to register users, there is a [register form](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Introduction) available. Previously, at least one user center has to be defined in the project datase. To do so, go back to the admin panel as before and click on the Centers link.
 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="100%"/>
+
+
+## Creation of groups
+From the admin panel, groups 'Admin_iSkyLIMS' (==iSkyLIMS administrators) and 'WetlabManager' can be created in:
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupssTable.png" width="100%"/>
+As bef
 
