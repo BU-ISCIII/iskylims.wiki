@@ -20,5 +20,9 @@ In order to register users, there is a [register form](https://github.com/BU-ISC
 From the admin panel, required groups 'Admin_iSkyLIMS' (==iSkyLIMS administrators, dealing with services requests in [DRYLAB](https://github.com/BU-ISCIII/iSkyLIMS/wiki/DRYLAB)) and 'WetlabManager' (group to which a manager of the [wetlab](https://github.com/BU-ISCIII/iSkyLIMS/wiki/WETLAB)is assigned to) can be created in:
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupssTable.png" width="100%"/>
 
+To assign a user to a group, in the admin panel, click on users, 
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="100%"/>
+click on the concerned user, and select the appropiate groups
+
 
 
