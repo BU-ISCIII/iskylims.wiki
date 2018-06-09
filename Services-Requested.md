@@ -1,5 +1,5 @@
 The platform allows administrators to extract several statistics related to the provision of services:
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylabMenuServicesStatistics.png" width="100%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylabMenuServicesStatistics.png" width="80%"/>
 
 An administrator can ask for statistical data about all of the requests throughout a time span. 
 Let’s choose the time span for the current year as an example:
