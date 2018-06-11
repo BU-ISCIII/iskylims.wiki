@@ -7,7 +7,7 @@ The main objectives defined for iSkyLIMS are the following:
  
 ## Authorized users
 The expected authorized users of the platform are researchers within the Carlos III Institute of Health (ISCIII), requesting a service of the following portfolio.
-Researchers are assigned an “**investigator**” role by default. The wetlab manager will be assigned an advanced role (“**wetlab manager**”) which grants them access to further features of the platform. Finally one or several users can be **administrators**  
+Researchers are assigned an “**investigator**” role by default. The wetlab manager will be assigned an advanced role (“**wetlab manager**”) which grants them access to further features of the platform related to runs management. Finally one or several users can be **administrators**  of the iSkyLIMS platform, and so being able to manage the various services requests submitted.
 
 ## Main elements of the landing page
 Type the following URL to reach iSkyLIMS in your browser
