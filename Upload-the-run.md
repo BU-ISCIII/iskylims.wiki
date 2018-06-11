@@ -9,4 +9,5 @@ A first form will appear: it will let the wetlab manager to choose an experiment
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormUploadForm1.png" width="90%"/> 
 
 With those informations, a second form will be displayed, with the name of the experiment extracted from the file seen before. The form requests to fill in the user name and the user library kit 
+ 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormUploadForm2.png" width="90%"/> 
