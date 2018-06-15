@@ -22,6 +22,8 @@ As you will see looking at your iSkyLIMS directory, the installation of iSkyLIMS
 ## Static files
 Each of the four modules encompasses the set of required static files under /srv/iSkyLIMS/<module>/static. Some of them are common to several or all of the modules, and others are particular to a concrete module. The first ones are stored in sub-directory "iSkyLIMS_common_static", and the second ones in modules /srv/iSkyLIMS/<module>/static/<module>/
 
-###Notes about the static files
+###Notes about the static files:
+
 a) **in the development phase**: django development server ("runserver") fetch the static files in directories /srv/iSkyLIMS/<module>/static/<module>. Currently, **and as a temporary solution** we have stored the common files _in the static directory of the four modules_ in order to let django reach them(so, yes, they are duplicated). Our intention is (logically) to have them in just one place, but until we understand how django does this, a modification in one of the files should be replicated in the other copies of the same file.
+
 b) **in the production phase**: as you will see in the [Apache](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Apache) section, django "collectstatus" fetches all of the modules static files and let them ready under /srv/iSkyLIMS/static. Just one instance of the common files is created (under (/srv/iSkyLIMS/static/iSkyLIMS_common_static))
