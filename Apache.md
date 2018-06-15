@@ -70,8 +70,13 @@ Alias /documents /srv/iSkyLIMS/documents
 
 ```
 
+### Build directory /srv/iSkyLIMS/static with all the required static contents
+```Bash
+./manage.py collectstatic
+```
 
-Start the httpd server:
+
+### Start the httpd server:
  ```Bash  
 service httpd start
 ```
