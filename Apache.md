@@ -80,4 +80,6 @@ Alias /documents /srv/iSkyLIMS/documents
  ```Bash  
 service httpd start
 ```
-Remark: SELINUX must be ‘disabled’
+
+### SELINUX disabled
+In case that selinux is installed in your system, check /etc/selinux/conf: SELINUX must be ‘disabled’
