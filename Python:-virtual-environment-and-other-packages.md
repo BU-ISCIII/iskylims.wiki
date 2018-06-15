@@ -73,12 +73,12 @@ Remark: there is no problem in overwriting the default configuration files.
 
 1. Create the following directories: 
 ```Bash
-* cd /srv/iSkyLIMS
-* mkdir -p documents/wetlab/BaseSpaceMigrationFiles
+cd /srv/iSkyLIMS
+mkdir -p documents/wetlab/BaseSpaceMigrationFiles
 
 
-* cd /srv/iSkyLIMS/documents/wetlab
-* mkdir -p tmp/recorded
+cd /srv/iSkyLIMS/documents/wetlab
+mkdir -p tmp/recorded
 ```
 
 2. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
