@@ -73,8 +73,8 @@ Remark: there is no problem in overwriting the default configuration files.
 
 1. Create the following directories: 
 ```Bash
-* cd /srv/iSkyLIMS; 
-* mkdir -p documents/wetlab/BaseSpaceMigrationFiles;
+* cd /srv/iSkyLIMS
+* mkdir -p documents/wetlab/BaseSpaceMigrationFiles
 
 
 * cd /srv/iSkyLIMS/documents/wetlab
