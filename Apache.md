@@ -16,7 +16,7 @@ pip install mod-wsgi
 ## Configuration of Apache
 Check wsgi installation and Apache configuration.
 ```Bash    
-## Checks good installation
+## Checks good installation (it can take a while)
 mod_wsgi-express start-server
 ## This command outputs configuration line for module loading in system Apache.
 mod_wsgi-express module-config
