@@ -1,5 +1,5 @@
 ## Main dependencies of iSkyLIMS
-This installation has been tested for centos 6.9, for different linux distributions dependency installation and Apache configuration may be different. If you found any problem please fill us an [issue](https://github.com/BU-ISCIII/iSkyLIMS/issues) and we will try to help.
+This installation has been tested for centos 6.9, for different linux distributions dependency installation and Apache configuration may be different. If you find any problem please fill us an [issue](https://github.com/BU-ISCIII/iSkyLIMS/issues) and we will try to help.
 
 ### 1.- Django v2
 This development has been carried out on: 
