@@ -20,7 +20,7 @@ As you will see looking at your iSkyLIMS directory, the installation of iSkyLIMS
 
 
 ## Static files
-Each of the four modules encompasses the set of required static files under /srv/iSkyLIMS/<module>/static. Some of them are common to several or all of the modules( stored under "iSkyLIMS_common_static"), while others are related to a specific module. (stored under /srv/iSkyLIMS/_module_/static/_module_/)
+Each of the four modules encompasses the set of required static files under /srv/iSkyLIMS/<module>/static. Some of them are common to all or some of the modules( stored under "iSkyLIMS_common_static"), while others related to a specific module. (are stored under /srv/iSkyLIMS/_module_/static/_module_/)
 
 ### Important notes about the static files:
 
