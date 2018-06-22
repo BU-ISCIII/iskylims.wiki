@@ -32,7 +32,7 @@ interop (1.0.25)
 mysqlclient (1.3.10)
 paramiko (2.3.1)
 pysmb (1.1.22)
-WeasyPrint (0.42.3)
+weasyPrint (0.42.3)
 zinnia-wysiwyg-wymeditor (1.2)
 ```
 _For the sake of confort, you can install them in just one pass: just type:_
