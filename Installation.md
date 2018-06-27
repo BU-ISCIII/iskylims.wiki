@@ -1,5 +1,7 @@
 ## Main dependencies of iSkyLIMS
-This installation has been tested for centos 6.9. In case of dealing with other different linux distributions, dependencies installation and Apache configuration may be different. If you find any problem please send us the issue  [issue](https://github.com/BU-ISCIII/iSkyLIMS/issues) and we will try to help you.
+The iSkyLIMS has been installed on CentOS 6.9. Keep in mind that some of the commands/parameters could be different if you are using different Linux distribution. 
+CentOS 6.9 uses by default the Apache 2.2 version. There are some differences when using version 2.4 or higher. Check the documentation information for your current release. 
+If you find any problem during the installation or you find any issue, please let us know  [issue](https://github.com/BU-ISCIII/iSkyLIMS/issues) we will happy to help you.
 
 ### 1.- Django v2
 This development has been carried out on: 
