@@ -1,4 +1,4 @@
-## Definition of users and groups
+## Users and Groups definition
 Create user ‘django’ and group ‘bioinfo’.
 ```Bash
 useradd django
