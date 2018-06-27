@@ -1,4 +1,4 @@
-## Main dependencies of iSkyLIMS
+## Environment used for iSkyLIMS
 The iSkyLIMS has been installed on **CentOS 6.9**. 
 
 Keep in mind that some commands/parameters used during the installation procedure, could be different if you are using different Linux distribution. 
