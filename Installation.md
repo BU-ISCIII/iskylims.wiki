@@ -1,5 +1,7 @@
 ## Main dependencies of iSkyLIMS
-The iSkyLIMS has been installed on CentOS 6.9. Keep in mind that some of the commands/parameters could be different if you are using different Linux distribution. 
+The iSkyLIMS has been installed on CentOS 6.9. 
+
+Keep in mind that some of the commands/parameters could be different if you are using different Linux distribution. 
 CentOS 6.9 uses by default the Apache 2.2 version. There are some differences when using version 2.4 or higher. Check the documentation information for your current release. 
 If you find any problem during the installation or you find any issue, please let us know  [issue](https://github.com/BU-ISCIII/iSkyLIMS/issues) we will happy to help you.
 
