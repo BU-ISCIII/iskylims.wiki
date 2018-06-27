@@ -9,6 +9,6 @@ iSkyLIMS uses **Django 2.0** . In case you have an older version, click on the f
 
 **Python 3.6.1** is used by iSkyLIMS. 
 
-Note that Django 2.0 requires Python 3.4 or higher. [See Django 2.0 release notes](https://docs.djangoproject.com/en/2.0/releases/2.0/). 
+Note that Django 2.0 requires Python 3.4 or higher. [See Django 2.0 release notes](https://docs.djangoproject.com/en/2.0/releases/2.0/) for more information.
 
 If you find any problem during the installation or you find any issue, please let us know by opening an [issue](https://github.com/BU-ISCIII/iSkyLIMS/issues) we will happy to help you.
