@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Installation]]
-   1. [[Requested packages for compilation]]
+   1. [[Basic packages for compiling]]
    2. [[Environment and dependencies]]
    3. [[Project creation]]
    4. [[Python: virtual environment and other packages]]
