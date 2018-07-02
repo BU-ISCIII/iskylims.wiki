@@ -80,22 +80,7 @@ python manage.py migrate
 ```
 Check that no errors are returned during the execution of each of the former commands.
 
-
-## Loading iSkyLIMS with information
-### Data files
-Install the data files via the following commands. Firstly, copy the compressed file in TBD  folder ‘files’ of the SVN repository. 
-```Bash
-cd /srv/iSkyLIMS
-tar -xvzf documents_20180405.tar.gz
-rm –f documents_20180405.tar.gz
-```
-
-### Loading the database with data
-To populate the database, type the following command in the Python virtual environment. Copy the json file from TBD folder ‘db’ of the SVN repository.
-```Bash
-python manage.py loaddata  sql_iSkyLIMS_v1.0.json
-```
-
+## Configuration of the DB
 From the MariaDB console, update the following fields in table ‘django_site’ of database ‘iSkyLIMS’. Field "domain" corresponds to the machine FQDN  (fully-qualified domain name). Field "name" is just the hostname (as in, for example  domain=” mymachine.isciii.es”, name=”mymachine”)
 ```SQL
 MariaDB [iSkyLIMS]> UPDATE django_site SET domain="<machine_name>.<domain_where_it_belongs>", name="<machine_name>" WHERE id=1;
