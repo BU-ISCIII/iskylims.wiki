@@ -94,3 +94,7 @@ mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
 
 Check that no errors are returned during execution of the command.
 
+## Creation of Django superuser
+```Bash
+python manage.py createsuperuser
+```
