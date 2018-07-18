@@ -22,7 +22,8 @@ ALLOWED_HOSTS = ['localhost','127.0.0.1', '<(virtual) machine name>']
 ```
 ### Database configuration
 Several databases can be configured for Django. Our project only use one, and in development is configured in the same machine that the application. In the settings provided in the 'Conf' directory there is an example of a local configuration. 
-NOTE: the line 'HOST' is needed in case the database is located in another server. The configure is then the following:
+
+**NOTE:** the line 'HOST' is needed in case the database is located **in another server**. The configure is then the following:
 ```Bash
 DATABASES = {
          ‘default’:{
