@@ -83,9 +83,9 @@ python manage.py migrate
 Check that no errors are returned during the execution of each of the former commands.
 
 ## Configuration of the DB
-From the MariaDB console, update the following fields in table ‘django_site’ of database ‘iSkyLIMS’. Field "domain" corresponds to the machine FQDN  (fully-qualified domain name). Field "name" is just the hostname (as in, for example  domain=” mymachine.isciii.es”, name=”mymachine”)
+From the MariaDB console, update the following fields in table ‘django_site’ of database ‘iSkyLIMS’. Field "domain" corresponds to a generic machine FQDN  (fully-qualified domain name). Field "name" is just the hostname (as in, for example  domain=” mymachine.isciii.es”, name=”mymachine”)
 ```SQL
-MariaDB [iSkyLIMS]> UPDATE django_site SET domain="<machine_name>.<domain_where_it_belongs>", name="<machine_name>" WHERE id=1;
+MariaDB [iSkyLIMS]> UPDATE django_site SET domain="not_used_so_far.isciii.es", name="not_used_so_far" WHERE id=1;
 ```
 After that, execute the following command:
 ```SQL
