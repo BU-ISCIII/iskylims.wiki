@@ -1,9 +1,8 @@
 
 ## Custom settings in config file 'settings.py'
 ### Settings.py description
-'settings.py' file is the main configuration for Django project. It contains information about the database, applications, middleware, media and static folders, etc.
-Although we provide a functional configuration, some insight into the file is needed for possible modification or problems resolution. For this purpose most parameters in the file are well commented and pointed to Django documentation
-
+'settings.py' file is the main configuration for iSkyIMS. It contains information about the database, applications, middleware, media and static folders, etc, that is needed it to run iSkyLIMS.
+Although we provide a functional configuration, some values could be different in your system. 
 
 ```Bash
 vim /srv/iSkyLIMS/iSkyLIMS/settings.py
