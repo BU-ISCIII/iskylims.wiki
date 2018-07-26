@@ -6,7 +6,7 @@ This feature is intended to be used by the _wetlab manager_ only.
 
 The process has three separate steps:
 
-- First form ask for a sample_sheet file.
+- First form ask for a sample_sheet file. This sample sheet should be configured in IEM (Illumina Experiment Manager)
 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormUploadForm1.png" width="90%"/> 
 
