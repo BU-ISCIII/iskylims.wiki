@@ -35,16 +35,16 @@ To assign users to a group, click on users
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="100%"/>
 Then click on the select user, and assign the groups that user must belong to.
 
-## Customization of drylab tables 
-Pretty much like the former examples, the admin panel also allow the customization of:
-* the [available services](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) accessible by request through the [drylab](https://github.com/BU-ISCIII/iSkyLIMS/wiki/DRYLAB)section,
-* the sequencing data [file extensions](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) that we want our system to be aware off and
-* the [platforms](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing)
+## Customization of drylab  
+Admin panel will allow us to customize :
+* [Available services](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) accessible by request through the [drylab](https://github.com/BU-ISCIII/iSkyLIMS/wiki/DRYLAB) section,
+* Sequencing data [file extensions](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) that we want our system to be aware off and
+* [Platforms](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing)
 
 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/drylabCustomization.png" width="100%"/>
 
-## Customization of the tutorials (blog facility) 
+## Customization of tutorials (blog facility) 
 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization.png" width="100%"/>
 
