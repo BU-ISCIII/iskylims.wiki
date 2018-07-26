@@ -1,7 +1,7 @@
 
 ## Custom settings in config file 'settings.py'
 ### Settings.py description
-File 'settings.py' is the main configuration source for a Django project. It contains all the information about the database, applications, middleware, media and static folders, etc.
+'settings.py' file is the main configuration for Django project. It contains information about the database, applications, middleware, media and static folders, etc.
 Although we provide a functional configuration, some insight into the file is needed for possible modification or problems resolution. For this purpose most parameters in the file are well commented and pointed to Django documentation
 
 
