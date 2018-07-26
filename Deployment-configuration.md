@@ -1,4 +1,4 @@
- Modify configuration file ‘settings.py’ as follows:
+Before moving your server to production, modify the ‘settings.py’ configuration file as follows:
     
  ```Bash
  # Change DEBUG option
