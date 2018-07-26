@@ -2,34 +2,33 @@
 ## Custom settings in config file 'settings.py'
 ### Settings.py description
 'settings.py' file is the main configuration for iSkyIMS. It contains information about the database, applications, middleware, media and static folders, etc, that is needed it to run iSkyLIMS.
-Although we provide a functional configuration, some values could be different in your system. 
+Although we provide a functional configuration, some values could be different in your system. You can tune to fix your system by editing the file:
 
 ```Bash
 vim /srv/iSkyLIMS/iSkyLIMS/settings.py
 ```
 
 ### Add your secret key
-In file 'iSkyLIMS/settings.py', update variable SECRET_KEY with the value you [note down](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Python%3A-virtual-environment-and-other-packages) before
+Look for "SECRET_KEY" and update it with the value you [note write down](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Python%3A-virtual-environment-and-other-packages) before
 
 
 ### Add authorized access IP addresses
-In file ‘iSkyLIMS/settings.py’, edit variable ALLOWED_HOSTS to include the IP addresses from which access is desired. To do so, type the following: 
-
-Modify the following line adding the fully qualified domain name of the machine (FQDN) expressed as the machine name followed by the domain name (as in 'machine.isciii.es').
+Check "ALLOWED_HOSTS" variable to include the IP addresses/DNS name from which access if necessary. 
 ```Bash
-ALLOWED_HOSTS = ['localhost','127.0.0.1', '<(virtual) machine name>']
+ALLOWED_HOSTS = ['localhost','127.0.0.1', '<your_server_name/your_server_IP_address>']
 ```
 ### Database configuration
-Several databases can be configured for Django. Our project only use one, and in development is configured in the same machine that the application. In the settings provided in the 'Conf' directory there is an example of a local configuration. 
+iSkyLIMS was configured to use mySQL as database. Other database are allowed by changing the "ENGINE" to your database engine. For correct setting values check the django documentation. 
 
-**NOTE:** the line 'HOST' is needed in case the database is located **in another server**. The configure is then the following:
+**NOTE:** Specify the 'HOST' name in case your database is not located on the same server. 
+The database configuration should be like this:
 ```Bash
 DATABASES = {
          ‘default’:{
                 ‘ENGINE’:’django.db.backends.mysql’,
-                ‘HOST’: ‘DB_MACHINE_IP’,
-                ‘USER’: ‘django’, 
-                ‘PASSWORD’:’<your_desired_passwd>’,
+                ‘HOST’: ‘DB_SERVER_IP’,
+                ‘USER’: ‘your_database_user’, 
+                ‘PASSWORD’:’<your_user_password>’,
                 ‘PORT’:’3306’,
                 ‘NAME’: ‘iSkyLIMS’,
          }
@@ -37,26 +36,26 @@ DATABASES = {
 ```
 
 ### Crontab configuration
-iSkyLIMS uses a Django-crontab module for configuring crontab jobs. This is used in order to retrieve files from the NGS_Data samba resource when a new sequencing run is set. Two crontabs are configured in settings.py file for this purpose, one which run every five minutes with an offset of two minutes and one that runs every five minutes. This intervals should be optimized once the application starts receiving real data.
+iSkyLIMS uses a Django-crontab module for scheduling jobs.
+Two crontabs are configured in settings.py file for this purpose, one which run every five minutes with an offset of two minutes and one that runs every five minutes. The intervals setting  has to be changed to optimize on your system.
+Note that schedule jobs have to be started by runnuning the following commands
 ```Bash
 cd /srv/iSkyLIMS
 source virtual/bin/activate
 ./manage.py crontab add 
 ```
 
-NOTE:  Please be aware that the user that executes the crontab **MUST **belong to the same group as APACHE user.
-NOTE2: if this is the first time executing `./manage.py crontab` and you encounter error "no crontab for <user>", continue with this tutorial a few lines: after execution of `python manage.py runserver 0:8000`, try `./manage.py crontab` again
+NOTE:  Please be aware that crontab **MUST ** be executed on "django" user. If this is not possible on your system it is mandatory that the user has write access to iSkyLIMS folders.
 
 ## Verification of iSkyLIMS applications being in working conditions
-At this point it is necessary to verify that iSkyLIMS is working correctly before moving forward.
-To do so, type the following commands: 
+At this point it could be nice to verify that iSkyLIMS works correctly before moving forward.
+Type the following commands to perform this verification: 
 ```Bash
 cd /srv/iSkyLIMS
 source virtualenv/bin/activate
 python manage.py runserver 0:8000
 ```
-
-After execution of the former commands, the next message should appear on the terminal screen:
+The next message should appear on the terminal screen:
 ```Bash
 Performing system checks...
 
