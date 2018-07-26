@@ -21,12 +21,16 @@ The process has three separate steps:
 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormUploadForm2.png" width="90%"/> 
 
-     **Special issues for NextSeq and BaseSpace**:
-     Sample sheet file **MUST** contain all the samples sequenced in one run. Consequently the relation is one sample sheet -> one run. Taking this into account:
-         * *Case Multiple Index Library in the same run*: when you configure a run with projects that use different Index Library you must configure different sample sheets in IEM with each Index library used and **merge** them into one valid sample sheet **before** uploading it into iSkyLIMS.
-         * *Special case Nextera XT*: Nextera XT index library is configure in IEM as a complete library kit with all 320 possible index in all sets of Nextera XT (A,B,C and D). As BaseSpace only is able to configure 96 index plates for NextSeq, this complete library is not configured in BaseSpace. In order to solve this problem, you need to process this sample sheet the same way as they were different Index Library, with different projects. 
-             - Create different sample sheets in IEM, one per each Index library. Each one with a **different project Name**
-             - Merge the sample sheets into one valid one with excell.
-             - Upload the file into iSkyLIMS, and in the second form fix the Index Library Name with the correct one for each project.
+**Special issues for NextSeq and BaseSpace**:
+
+Sample sheet file **MUST** contain all the samples sequenced in one run. Consequently the relation is one sample sheet -> one run. Taking this into account:
+* *Case Multiple Index Library in the same run*: when you configure a run with projects that use different Index Library you must configure different sample sheets in IEM with each Index library used and **merge** them into one valid sample sheet **before** uploading it into iSkyLIMS.
+    
+* *Special case Nextera XT*: Nextera XT index library is configure in IEM as a complete library kit with all 320 possible index in all sets of Nextera XT (A,B,C and D). As BaseSpace only is able to configure 96 index plates for NextSeq, this complete library is not configured in BaseSpace. In order to solve this problem, you need to process this sample sheet the same way as they were different Index Library, with different projects. 
+
+    - Create different sample sheets in IEM, one per each Index library. Each one with a **different project Name**
+    - Merge the sample sheets into one valid one with excell.
+    - Upload the file into iSkyLIMS, and in the second form fix the Index Library Name with the correct one for each project.
+
 -  If everything is correct third screen will display the BaseSpace files that you need to download and import into Prep tab in BaseSpace. If multiple projects with multiple Index Libraries were configured, multiple BaseSpace files will be available for download.
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormUploadForm3.png" width="90%"/> 
