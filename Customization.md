@@ -1,22 +1,28 @@
-## Creation of a superuser
-To create a django administrator, from the project root, type
+## Django admin user
+To take all benefits of django admin system you must create a django administrator. Execute the following command to create admin user.
 ```bash
+cd /srv/iSkyLIMS
+source virtualenv/bin/activate
 ./manage.py createsuperuser
+deactivate
 ```
 
-Once created, the administration panel will be accessible for this super user
+Once user is created, open your web browser and type in url address : 
 ```Bash
-http://<server url>/admin
+http://<server_name/ip_address>/admin
 ```
 _(Documentation about the admin panel can found at the Django site: https://docs.djangoproject.com/)_
 
-## Feeding the platform with "centers" to which registered users belong
-In order to register users, there is a [register form](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Introduction) available. Previously, at least one user center has to be defined in the project datase. To do so, go back to the admin panel as before and click on the Centers link.
+## Adding "centers" from registered users belong to.
+
 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="100%"/>
 
+## Adding Users 
+Users can be added using the [register form](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Introduction). 
+User must be linked to a working center, which has to be defined in the previous step.
 
-## Creation of groups
+## Groups definition
 From the admin panel, required groups 'Admin_iSkyLIMS' (==iSkyLIMS administrators, dealing with services requests in [DRYLAB](https://github.com/BU-ISCIII/iSkyLIMS/wiki/DRYLAB)) and 'WetlabManager' (group to which a manager of the [wetlab](https://github.com/BU-ISCIII/iSkyLIMS/wiki/WETLAB)is assigned to) can be created in:
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupsTable.png" width="100%"/>
 
