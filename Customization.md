@@ -37,21 +37,19 @@ Then click on the select user, and assign the groups that user must belong to.
 
 ## Customization of drylab  
 Admin panel will allow us to customize :
-* [Available services](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) accessible by request through the [drylab](https://github.com/BU-ISCIII/iSkyLIMS/wiki/DRYLAB) section,
-* Sequencing data [file extensions](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) that we want our system to be aware off and
+* [Available services](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) 
+* [File extensions](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) 
 * [Platforms](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing)
-
 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/drylabCustomization.png" width="100%"/>
 
-## Customization of tutorials (blog facility) 
+## Customization of tutorials (blog) 
 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization.png" width="100%"/>
 
-The iSkyLIMS platform comports a blog package (zinnia) integrated as a support for an integrated 'tutorial'. In order to populate it, define through the **'categories' link** of the admin panel some that you would fancy to find as filtering criteria in the blog deployable column menus.
+The iSkyLIMS contains (zinnia) blog package, to be used on 'tutorial' section. 
+Click on the Wetlog --> categories, to define the categories blogs that will be used.
+Then add your blog information, selecting "Entries" link. 
 
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization2.png" width="100%"/>
-
-Then **entries can be created** through the 'Entries' link.
-
 
