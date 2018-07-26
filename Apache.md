@@ -6,7 +6,7 @@ yum install httpd httpd-devel
 ```
 (NOTE: httpd-devel is needed for python module 'mod_wgsi')
 
-## Installation of required python package (mod-wsgi)
+## Installation of python mod-wsgi packet
 ```Bash
 cd /srv/iSkyLIMS
 source virtualenv/bin/activate
