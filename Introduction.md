@@ -17,8 +17,7 @@ Wetlab_manger group allows the user to create new "runs" and get access to stati
 Users belong to "Admin_iSkyLIMS" group will manage the services that "Investigator" requested.
   
 ## Main elements of the initial page
-Type the iSkyLIMS_IP or iSkyLIMS_server_name on your browser URL to reach iSkyLIMS
-
+Type <iSkyLIMS_IP or iSkyLIMS_server_name> on your browser URL to reach iSkyLIMS
 
 The iSkyLIMS page will appear:
 
@@ -29,15 +28,15 @@ Let’s describe the main components of this page:
 ### Header
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionHeader.png" width="100%"/>
 
-The header features several drop-down menus of interest. They are always present at this stage.
-* HOME:  Click to returns to iSkyLIMS page.
-* ABOUT US: some background information about the project itself and the Bioinformatics Unit of the ISCIII.
-* TUTORIALS: entry to the “user guide” in the form of blog entries. Collected in this present document.
+The header features several drop-down menus of interest.
+* iSkyLIMS logo:  To return to iSkyLIMS main page.
+* HOME: To return to home page
+* ABOUT US: Background information about the project itself and the Bioinformatics Unit of the ISCIII.
+* TUTORIALS: iSkyLIMS user guide, in form of blog entries.
 * FAQS: Frequently Asked Questions.
-* REGISTER: when clicked the user will be proposed a form to be filled-in so to be a part of the iSkyLIMS community.
+* REGISTER: Form to register iSkyLIMS users.
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionRegister.png" width="100%"/>
  
-
 
 * CONTACT: contact information for Wetlab and Drylab. For written communications, an included form allowing descriptions is provided. 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionContact.png" width="100%"/>
