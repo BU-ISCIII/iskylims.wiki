@@ -1,5 +1,5 @@
 ## Installation of Apache
-To install the Apache web server, use the YUM package manager:
+Use the YUM package manager , to install the Apache web server software
 
 ```Bash
 yum install httpd httpd-devel
@@ -12,30 +12,19 @@ cd /srv/iSkyLIMS
 source virtualenv/bin/activate
 pip install mod-wsgi 
 deactivate
-```
-
-
-## Configuration of Apache
-Check wsgi installation and Apache configuration.
-```Bash    
-## Checks good installation (it can take a while)
-mod_wsgi-express start-server
-## This command outputs configuration line for module loading in system Apache.
-mod_wsgi-express module-config
-```
-
-Edit Apache configuration file:
+  
+Edit Apache configuration "httpd.conf" file:
 
 ```Bash    
 vim /etc/httpd/conf/httpd.conf
 ```
-Append the following information at the bottom of the LoadModule block:
+Add the following lines at the bottom of the LoadModule block:
 ```Bash
 ## Load wsgi module with library associated in virtualenv
 LoadModule wsgi_module "/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/mod_wsgi/server/mod_wsgi-py36.cpython-36m-x86_64-linux-gnu.so"
 ```
 
-Add the following lines at the end of the file:
+Add the following lines at the end of the "httpd.conf" file:
 ```Bash
 ## Django iSkyLIMS site configuration
 # Socket prefix for socket file storage (permissions issues in Linux)
@@ -59,13 +48,13 @@ WSGIPythonPath /srv/iSkyLIMS
 # Lines for serving static files (This could be done with nginx instead of Apache)
 Alias /static /srv/iSkyLIMS/static
 <Directory /srv/iSkyLIMS/static>
-## This lines work for Apache 2.2 version. For 2.4 this sintaxis changes.
+## These lines are for Apache 2.2 version.
    Satisfy Any
    Allow from all
 </Directory>
 Alias /documents /srv/iSkyLIMS/documents
 <Directory /srv/iSkyLIMS/documents>
-   ## This lines work for Apache 2.2 version. For 2.4 this sintaxis changes.
+   ## These lines are for Apache 2.2 version. 
    Satisfy Any
    Allow from all
 </Directory>
