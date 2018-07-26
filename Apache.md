@@ -1,15 +1,17 @@
 ## Installation of Apache
-In order to install the Apache web server, use the YUM package manager:
+To install the Apache web server, use the YUM package manager:
 
 ```Bash
 yum install httpd httpd-devel
 ```
-(NOTE: httpd-devel may be needed for python module 'mod_wgsi')
+(NOTE: httpd-devel is needed for python module 'mod_wgsi')
 
 ## Installation of required python package (mod-wsgi)
 ```Bash
 cd /srv/iSkyLIMS
+source virtualenv/bin/activate
 pip install mod-wsgi 
+deactivate
 ```
 
 
