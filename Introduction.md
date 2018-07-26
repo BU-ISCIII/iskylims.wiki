@@ -16,11 +16,11 @@ When user is created, by default he belongs to "Investigator" group. Under this 
 Wetlab_manger group allows the user to create new "runs" and get access to statistics information.
 Users belong to "Admin_iSkyLIMS" group will manage the services that "Investigator" requested.
   
-## Main elements of the landing page
-Type the following URL to reach iSkyLIMS in your browser
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionUrl.png" width="100%"/>
+## Main elements of the initial page
+Type the iSkyLIMS_IP or iSkyLIMS_server_name on your browser URL to reach iSkyLIMS
 
-Then, the landing page will appear:
+
+The iSkyLIMS page will appear:
 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionLanding.png" width="100%"/>
 
@@ -30,7 +30,7 @@ Let’s describe the main components of this page:
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionHeader.png" width="100%"/>
 
 The header features several drop-down menus of interest. They are always present at this stage.
-* HOME: whenever clicked, the user returns to this page.
+* HOME:  Click to returns to iSkyLIMS page.
 * ABOUT US: some background information about the project itself and the Bioinformatics Unit of the ISCIII.
 * TUTORIALS: entry to the “user guide” in the form of blog entries. Collected in this present document.
 * FAQS: Frequently Asked Questions.
