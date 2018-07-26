@@ -12,10 +12,10 @@ cd /srv/iSkyLIMS
 source virtualenv/bin/activate
 pip install mod-wsgi 
 deactivate
-  
+```  
 Edit Apache configuration "httpd.conf" file:
 
-```Bash    
+```Bash   
 vim /etc/httpd/conf/httpd.conf
 ```
 Add the following lines at the bottom of the LoadModule block:
@@ -73,4 +73,5 @@ service httpd start
 ```
 
 ### SELINUX disabled
-In case that selinux is installed in your system, check /etc/selinux/conf: SELINUX must be ‘disabled’
+selinux has to be disabled in your system.
+check that SELINUX is disabled on /etc/selinux/conf file.
