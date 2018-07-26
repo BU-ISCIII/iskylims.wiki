@@ -26,14 +26,14 @@ User must be linked to a working center, which has to be defined in the previous
 There are 2 main groups on iSkyLIMS:
 * admin_iSkyLIMS
 * wetlab_manager
+
 The first one will be used to handle services on drylab and wetlab_manager will handle the run creation on wetlab.
 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupsTable.png" width="100%"/>
 
-To assign users to a group, click on users , 
+To assign users to a group, click on users 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="100%"/>
-click on the concerned user, and select the appropiate groups
-
+Then click on the select user, and assign the groups that user must belong to.
 
 ## Customization of drylab tables 
 Pretty much like the former examples, the admin panel also allow the customization of:
