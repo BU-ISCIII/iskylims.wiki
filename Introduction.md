@@ -38,16 +38,15 @@ The header features several drop-down menus of interest.
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionRegister.png" width="100%"/>
  
 
-* CONTACT: contact information for Wetlab and Drylab. For written communications, an included form allowing descriptions is provided. 
+* CONTACT: contact information for Wetlab and Drylab. Including an email form. 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionContact.png" width="100%"/>
  
 
 ### Body
-These links will grant access to registered users to the WETLAB and to the DRYLAB parts of the platform.
-WETLAB comprises a set of features which allow a registered user to inspect sequencing activity.  DRYLAB on the other hand, encompasses features which allow following (or managing if that is the case) the service activity of BU-ISCIII. 
+Access links to WETLAB and DRYLAB .
+ 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideIntroduction/introductionBody.png" width="100%"/>
  
-
 
 ### Footer
 In the lower part of the page, users will find links allowing them to:
@@ -55,12 +54,12 @@ In the lower part of the page, users will find links allowing them to:
  
 
 * Visit the ISCIII home page
-* Write mails to the development team (bioinformatica@isciii.es)
+* Write mails to development team
 * Visit our twitter
 * Visit our git-hub
-* Access contact information  (same as before)
+* Access contact information
 * Access the tutorials
-* And a brief “sitemap” of the main parts of the site
+* Sitemap with direct links
  
 
 
