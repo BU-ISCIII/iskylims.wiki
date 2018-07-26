@@ -15,7 +15,7 @@
    2. [[WETLAB]]
       1. [[Run preparation]]
          1. [[Add library kit]]
-         2. [[Upload the run]]
+         2. [[Upload a new NextSeq Sequencing Run]]
       2. [[Performing queries]]
          1. [[Search by Project]]
          2. [[Search by Sample]]
