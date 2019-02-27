@@ -44,4 +44,4 @@
     - [[Services Requested]]
     - [[Samples processed]]
     - [[Stats time delivery]]
-  - [[User activity]]
+    - [[User activity]]
