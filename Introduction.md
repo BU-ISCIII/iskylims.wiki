@@ -8,13 +8,16 @@ The main objectives defined for iSkyLIMS are the following:
 ## Authorized users
 User must be login to access iSkyLIMS. Once user is login different menu options are available according to the group that user belongs to. 
 Three different groups are defined on iSkyLIMS:
-* Investigator
+* No group
 * Wetlab_manager
 * Admin_iSkyLIMS 
 
-When user is created, by default he belongs to "Investigator" group. Under this role user can request a service (on drylab) and check about their projects (on wetlab)
-Wetlab_manger group allows the user to create new "runs" and get access to statistics information.
-Users belong to "Admin_iSkyLIMS" group will manage the services that "Investigator" requested.
+When user is created, by default he belongs to "No group". Under this role user can :
+* request a service (on drylab) 
+* check about their projects (on wetlab)
+
+When user belongs to "Wetlab_manger" group then, user can create new "runs" and get access to statistics information.
+For users belong to "Admin_iSkyLIMS" group, they will manage the requested services.
   
 ## Main elements of the initial page
 Type <iSkyLIMS_IP or iSkyLIMS_server_name> on your browser URL to reach iSkyLIMS
