@@ -12,7 +12,6 @@
    9. [[Deployment configuration]]
    10. [[Customization]]
 - [[Usage]]
-   1. [[Introduction]]
    2. [[WETLAB]]
       1. [[Run preparation]]
          1. [[Add library kit]]
