@@ -12,7 +12,7 @@
    9. [[Deployment configuration]]
    10. [[Customization]]
 - [[Usage]]
-   2. [[WETLAB]]
+   1. [[WETLAB]]
       1. [[Run preparation]]
          1. [[Add library kit]]
          2. [[Upload a new NextSeq Sequencing Run]]
