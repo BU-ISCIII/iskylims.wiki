@@ -12,6 +12,8 @@
    9. [[Deployment configuration]]
    10. [[Customization]]
 - [[WETLAB]]
+  - [[Investigator roles]]
+
   - [[Wetlab Manager roles]]
       1. [[Run preparation]]
          1. [[Add library kit]]
