@@ -14,6 +14,7 @@
    - [[Drylab settings]]
    - [[Deployment configuration]]
 - [[WETLAB]]
+  - [[Workflow]]
   - [[Investigator role]]
   - [[Wetlab Manager role]]
       1. [[Run preparation]]
