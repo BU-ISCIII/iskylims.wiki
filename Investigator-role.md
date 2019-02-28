@@ -1,3 +1,4 @@
+Investigator is responsible for preparing the inputs that later the wetlab Manager will be used to load the run inside iSkyLIMS.
 Within the wetlab section of iSkyLIMS, the researcher has to click on the following link:
   <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabMenuAddLibraryKit.png" width="70%"/>
  
