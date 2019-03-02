@@ -1,18 +1,23 @@
-Within the wetlab section of iSkyLIMS, the wetlab manager has to click on the following link:
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabMenuUploadRunWetlabManager.png" width="60%"/> 
+## Wetlab Manager for NextSeq Runs
+The Wetlab Manager is the responsible for starting the run in NextSeq, based on the inputs given by the Investigator.
 
+With that information the Wetlab Manager will start the process on iSkyLIMS by starting the run creation, clicking  **Run Preparation**--> **Create new NextSeq Run** from the top menu.
 
-This feature is intended to be used by the _wetlab manager_ only. 
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/menu_create_new_nextseq_run.png" width="40%"/> 
 
-The process has three separate steps:
+The NextSeq run creation process has **3 separated** steps:
 
-- First form ask for a sample_sheet file. This sample sheet should be configured in IEM (Illumina Experiment Manager)
+**- First**. The form to get the "sampleSheet.csv" file provided by the investigator.
 
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormUploadForm1.png" width="90%"/> 
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/nextseq_run_creation_form_1.png" width="90%"/> 
 
+**- Second**. The form to define/confirm the run name and library information.
 
--  Second form will display the information extracted from the sample sheet: 
-    * **Run Name:** if Experiment Name field has been filled in IEM, and is present in the sample sheet, this text box will be pre-filled for you with this information. If somehow this is not correct, you can change it using this form. Be aware that for iSkyLIMS workflow to work properly Run Name **MUST match EXACTLY the Run Name configured in BaseSpace**. For instance Next_Seq_CNM_111 and NextSeq_CNM_111, will not match, or Nextseq_CNM_111 and NextSeq_CNM_111.
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/nextseq_run_creation_form_2.png" width="90%"/>
+iSkyLIMS collects these information from the "sampleSheet.csv" (if it is available on the file) uploaded in the previous step and show them in the text fields.
+This information can be modified it the information in the 
+ will display the information extracted from the sample sheet: 
+    * **Run Name:** Be aware that for iSkyLIMS workflow to work properly, Run Name **MUST match EXACTLY** the Run Name configured in BaseSpace. For instance run name "Next_Seq_CNM_111" and "NextSeq_CNM_111". A mismatch like this one, makes that when NextSeq sequencer finish their process and create the output files it was no possible to match them and the run remain in Recorded state until the mismatch was solved.
 
     * **Index Library Name:** Name for Index Library used. This library **MUST** be configured with the **same name in BaseSpace**, with concordant indexes and name indexes in the sample sheet. 
       > Most of the times libraries in IEM and BaseSpace are compatible, if this is not the case please contact us and we will provide a library configuration file for adding a custom one to your BaseSpace account. 
