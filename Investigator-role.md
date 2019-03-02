@@ -9,7 +9,7 @@ These inputs are:
 
 ### Define Library name used in BaseSpace
 To define a new Library Kit select **Run Preparation**--> **Add Library Kit** from the top menu.
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabMenuAddLibraryKit.png" width="70%"/>
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabMenuAddLibraryKit.png" width="40%"/>
 
 Then, a form is displayed to allow the investigator to add a new Library Kit.
 
@@ -21,8 +21,9 @@ Enter the new Library Kit Name and submit the button .
 
 ### Upload index Kit Library
 Investigator has to define in advance the index adapters that his/her experiment must use, when using the commercial kit.
+
 To define a new Library Kit select **Run Preparation**--> **Add Index Library** from the top menu.
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/menu_add_index_library_kit.png" width="80%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/menu_add_index_library_kit.png" width="50%"/>
 
 To upload these indexes on iSkyLIMS, a text file has to be prepared with the following format:
 ```
