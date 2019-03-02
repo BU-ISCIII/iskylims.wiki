@@ -17,7 +17,6 @@
   - [[Workflow]]
   - [[Investigator role]]
   - [[Wetlab Manager role]]
-         1. [[Upload a new NextSeq Sequencing Run]]
   - [[Performing queries]]
          1. [[Search by Project]]
          2. [[Search by Sample]]
