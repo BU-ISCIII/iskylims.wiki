@@ -10,13 +10,15 @@ To help in the most frequent searches two shortcut options have been created:
 - Incomplete runs
 
 To get the information abut the latest run select from the main menu **Search**--> **Get Latest Run**
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/menu_search_get_latest_run.png" width="40%"/> 
 
 For getting the list for the incomplete runs select from the main menu **Search**--> **Get Incomplete Run**
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/menu_search_get_incomplete_run.png" width="40%"/> 
 
-### Search Run
-To find the information about the latest run handled by iSkyLIMS. This option is available from the main menu 
+### Search by Run
+To find the information about an specific run select from the main menu **Search**--> **Search by Run**
 
 iSkyLIMS provides different methods to help you to find the information that you are looking for.
 
