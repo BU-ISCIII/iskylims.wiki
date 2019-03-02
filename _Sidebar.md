@@ -20,7 +20,7 @@
   - [[Searching]]
   - [[Search by Sample]]
   - [[Search by RUN]]
-  - [[Get Latest Run]]
+  - [[Displaying Run Information]]
   - [[Calculating statistics]]
          1. [[Projects per Investigator]]
          2. [[Library Kit Quality]]
