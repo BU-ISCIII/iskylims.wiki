@@ -17,7 +17,7 @@
   - [[Workflow]]
   - [[Investigator role]]
   - [[Wetlab Manager role]]
-  - [[Search by Project]]
+  - [[Searching]]
   - [[Search by Sample]]
   - [[Search by RUN]]
   - [[Get Latest Run]]
