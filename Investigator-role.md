@@ -42,17 +42,18 @@ N702	CGTACTAG
 S501	TAGATCGC
 S502	CTCTCTAT
 ```
-More information about the indexes can be found at **User guide for the Illumina Experiment Manage**.
- (attached) inside  Create Custom Library Prep Kit chapter
-
-So to get them, you need to install (on windows) [Illumina Experiment Manager (IEM)](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/illumina-experiment-manager-software-guide-15031335-08.pdf) on  Create Custom Library Prep Kit chapter. 
+More information about the indexes can be found at [Illumina Experiment Manager (IEM)](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/illumina-experiment-manager-software-guide-15031335-08.pdf) on  Create Custom Library Prep Kit chapter. 
 
 ---
 **NOTE**
+You can find these files after you installed IEM on your laptop under 
 
-You can find these files after you installed IEM on your laptop under C:\Program Files (x86)\Illumina\Illumina Experiment Manager\IndexKits directory
+C:\Program Files (x86)\Illumina\Illumina Experiment Manager\IndexKits directory
+
+As an example use the following link to download [Nextera2_XT_Index_Kit](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/Nextera2_XT_Index_Kit(24_Indexes_96_Samples).txt) index file
 
 ---
 
-I have attached some files for your testing.
+### Sample Sheet preparation
+
 
