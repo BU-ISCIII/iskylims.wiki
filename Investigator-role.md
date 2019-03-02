@@ -1,5 +1,5 @@
 ## Investigator Activities
-Investigator is responsible for preparing the inputs, that later the wetlab Manager will be used to load the run inside iSkyLIMS.
+Investigator is responsible for preparing the inputs, that later the wetlab Manager, will be used to load the run inside iSkyLIMS.
 
 These inputs are:
 
@@ -23,7 +23,7 @@ Enter the new Library Kit Name and submit the button .
 Investigator has to define in advance the index adapters that his/her experiment must use, when using the commercial kit.
 
 To define a new Library Kit select **Run Preparation**--> **Add Index Library** from the top menu.
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/menu_add_index_library_kit.png" width="50%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/menu_add_index_library_kit.png" width="40%"/>
 
 To upload these indexes on iSkyLIMS, a text file has to be prepared with the following format:
 ```
@@ -41,6 +41,7 @@ N702	CGTACTAG
 [I5]
 S501	TAGATCGC
 S502	CTCTCTAT
+.......
 ```
 More information about the indexes can be found at [Illumina Experiment Manager (IEM)](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/illumina-experiment-manager-software-guide-15031335-08.pdf) on  Create Custom Library Prep Kit chapter. 
 
