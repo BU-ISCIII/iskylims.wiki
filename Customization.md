@@ -16,7 +16,7 @@ _(Documentation about the admin panel can found at the Django site: https://docs
 ## Adding "centers" from registered users belong to.
 
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="100%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="50%"/>
 
 ## Adding Users 
 Users can be added using the [register form](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Introduction). 
@@ -29,10 +29,12 @@ There are 2 main groups on iSkyLIMS:
 
 The first one will be used to handle services on drylab and wetlab_manager will handle the run creation on wetlab.
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupsTable.png" width="100%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupsTable.png" width="50%"/>
 
 To assign users to a group, click on users 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="100%"/>
+
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="40%"/>
+
 Then click on the select user, and assign the groups that user must belong to.
 
 ## Customization of drylab  
