@@ -18,8 +18,10 @@
   - [[Investigator role]]
   - [[Wetlab Manager role]]
   - [[Searching]]
-  - [[Displaying Sample Information]]
   - [[Displaying Run Information]]
+  - [[Displaying Project Information]]
+  - [[Displaying Sample Information]]
+
   - [[Calculating statistics]]
          1. [[Projects per Investigator]]
          2. [[Library Kit Quality]]
