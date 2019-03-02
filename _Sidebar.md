@@ -19,7 +19,6 @@
   - [[Wetlab Manager role]]
   - [[Searching]]
   - [[Search by Sample]]
-  - [[Search by RUN]]
   - [[Displaying Run Information]]
   - [[Calculating statistics]]
          1. [[Projects per Investigator]]
