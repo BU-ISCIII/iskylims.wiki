@@ -60,10 +60,6 @@ Nextera XT index library is configure in IEM as a complete library kit with all 
 
 -  When all information was corrected, click on the submit button to get the third and the last page for NextSeq run creation. 
 
-**- Third**.
+**- Third**. This third screen has the propose to describe that the run creation process was correctly successful and it provides you the link of the file, in the right format, to upload it into BaseSpace.
 
-This third screen has the propose to describe that the run creation process was correctly successful and it provides you the link of the file, in the right format, to upload it into BaseSpace.
-
-
-screen will display the BaseSpace files that you need to download and import into Prep tab in BaseSpace. If multiple projects with multiple Index Libraries were configured, multiple BaseSpace files will be available for download.
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/wetlabFormUploadForm3.png" width="90%"/> 
