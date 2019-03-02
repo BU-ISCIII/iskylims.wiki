@@ -1,5 +1,5 @@
 ## Investigator Activities
-Investigator is responsible for preparing the inputs that later the wetlab Manager will be used to load the run inside iSkyLIMS.
+Investigator is responsible for preparing the inputs, that later the wetlab Manager will be used to load the run inside iSkyLIMS.
 
 These inputs are:
 
@@ -19,10 +19,12 @@ On the right side of the form it is showed the Library Kits that are already in 
 
 Enter the new Library Kit Name and submit the button .
 
-## Upload index Kit Library
+### Upload index Kit Library
 Investigator has to define in advance the index adapters that his/her experiment must use, when using the commercial kit.
+To define a new Library Kit select **Run Preparation**--> **Add Index Library** from the top menu.
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/menu_add_index_library_kit.png" width="80%"/>
 
-To upload these indexes on iSkyLIMS a text file has to be prepared with the following format:
+To upload these indexes on iSkyLIMS, a text file has to be prepared with the following format:
 ```
 [Version]
 1
@@ -35,13 +37,11 @@ Adapter	CTGTCTCTTATACACATCT
 [I7]
 N701	TAAGGCGA
 N702	CGTACTAG
+[I5]
+S501	TAGATCGC
+S502	CTCTCTAT
 ```
 
-
-
-The format of th
 So far only the illumina sequencer index are tested on iSkyLIMS 
 is  preparation fIndex Library Kit  
 Here a researcher is offered a form to define a “library name”. This name will later be used by the _wetlab manager_ during the run preparation.
-To define a new Library Kit select **Run Preparation**--> **Add Index Library** from the top menu.
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/menu_add_index_library_kit.png" width="80%"/>
