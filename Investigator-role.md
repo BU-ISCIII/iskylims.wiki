@@ -15,7 +15,7 @@ Then, a form is displayed to allow the investigator to add a new Library Kit.
 
 On the right side of the form it is showed the Library Kits that are already in the system.
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/add-new-library-kit-form.png" width="80%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/add-new-library-kit-form.png" width="90%"/>
 
 Enter the new Library Kit Name and submit the button .
 
@@ -42,7 +42,17 @@ N702	CGTACTAG
 S501	TAGATCGC
 S502	CTCTCTAT
 ```
+More information about the indexes can be found at **User guide for the Illumina Experiment Manage**.
+ (attached) inside  Create Custom Library Prep Kit chapter
 
-So far only the illumina sequencer index are tested on iSkyLIMS 
-is  preparation fIndex Library Kit  
-Here a researcher is offered a form to define a “library name”. This name will later be used by the _wetlab manager_ during the run preparation.
+So to get them, you need to install (on windows) [Illumina Experiment Manager (IEM)](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/illumina-experiment-manager-software-guide-15031335-08.pdf) on  Create Custom Library Prep Kit chapter. 
+
+---
+**NOTE**
+
+You can find these files after you installed IEM on your laptop under C:\Program Files (x86)\Illumina\Illumina Experiment Manager\IndexKits directory
+
+---
+
+I have attached some files for your testing.
+
