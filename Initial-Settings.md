@@ -6,27 +6,31 @@ source virtualenv/bin/activate
 ./manage.py createsuperuser
 ```
 
-Once user is created, open your web browser and type in the url or IP address : 
+Once user is created, open your web browser and type in the URL or IP address : 
 ```Bash
 http://<server_name/ip_address>/admin
 ```
-_(Documentation about the admin panel can found at the Django site: https://docs.djangoproject.com/)_
+Once that you are login into the admin page the following activities have to be done:
+- Define all possible centers
+- Define users
+- Define iSkyLIMS groups
+- Set user to the right group
 
-## Adding "centers" from registered users belong to.
+### Define "centers" from registered users belong to.
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="50%"/>
 
+Click on the "Add" link to fill the information for each Center that are in your system
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="50%"/>
-
-## Adding Users 
+### Define Users 
 Users can be added using the [register form](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Introduction). 
 User must be linked to a working center, which has to be defined in the previous step.
 
 ## Groups definition
 There are 2 main groups on iSkyLIMS:
-* admin_iSkyLIMS
-* wetlab_manager
+* Admin_iSkyLIMS
+* WetlabManager
 
-The first one will be used to handle services on drylab and wetlab_manager will handle the run creation on wetlab.
+The first one will be used to handle services on drylab and WetlabManager will handle the run creation on wetlab.
 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupsTable.png" width="50%"/>
 
