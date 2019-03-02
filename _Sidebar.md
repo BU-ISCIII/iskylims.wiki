@@ -21,8 +21,7 @@
   - [[Displaying Run Information]]
   - [[Displaying Project Information]]
   - [[Displaying Sample Information]]
-
-  - [[Calculating statistics]]
+  - [[Statistics]]
          1. [[Projects per Investigator]]
          2. [[Library Kit Quality]]
          3. [[Experiment type]]
