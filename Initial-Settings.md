@@ -1,13 +1,12 @@
-## Django admin user
-To take all benefits of django admin system you must create a django administrator. Execute the following command to create admin user.
+## Define Django admin user
+To take all benefits of django admin system you must create a django administrator. Execute the following commands to create admin user.
 ```bash
 cd /srv/iSkyLIMS
 source virtualenv/bin/activate
 ./manage.py createsuperuser
-deactivate
 ```
 
-Once user is created, open your web browser and type in url address : 
+Once user is created, open your web browser and type in the url or IP address : 
 ```Bash
 http://<server_name/ip_address>/admin
 ```
