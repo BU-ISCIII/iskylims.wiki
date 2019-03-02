@@ -22,7 +22,6 @@ To find the information about an specific run select from the main menu **Search
 
 iSkyLIMS provides different methods to help you to find the information that you are looking for.
 
-
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/menu_search_run.png" width="40%"/> 
 <p>
 The system will propose the following query form:
