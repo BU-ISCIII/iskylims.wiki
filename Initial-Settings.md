@@ -56,21 +56,7 @@ To assign users to a group, click on users and move these groups from available 
  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/set_permission_group.png" width="60%"/>
 
 
-## Customization of drylab  
-Admin panel will allow us to customize :
-* [Available services](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) 
-* [File extensions](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) 
-* [Platforms](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing)
 
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/drylabCustomization.png" width="100%"/>
 
-## Customization of tutorials (blog) 
 
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization.png" width="100%"/>
-
-The iSkyLIMS contains (zinnia) blog package, to be used on 'tutorial' section. 
-Click on the Wetlog --> categories, to define the categories blogs that will be used.
-Then add your blog information, selecting "Entries" link. 
-
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/tutorialsCustomization2.png" width="100%"/>
 
