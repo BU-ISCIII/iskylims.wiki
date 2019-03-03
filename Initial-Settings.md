@@ -16,29 +16,45 @@ Once that you are login into the admin page the following activities have to be 
 - Define iSkyLIMS groups
 - Set user to the right group
 
-### Define "centers" from registered users belong to.
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="50%"/>
+### Define "Centers" from registered users belong to.
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/centersTable.png" width="60%"/>
 
-Click on the "Add" link to fill the information for each Center that are in your system
+Click on the "Add" link to fill the information for each Center that are in your organization
 
-### Define Users 
-Users can be added using the [register form](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Introduction). 
-User must be linked to a working center, which has to be defined in the previous step.
+### Define Users
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="40%"/>
 
-## Groups definition
+Click on the " User Add" link to fill the user information 
+User must be linked to a working center, defined in the previous step.
+
+### Define iSkyLIMS groups
 There are 2 main groups on iSkyLIMS:
 * Admin_iSkyLIMS
 * WetlabManager
 
-The first one will be used to handle services on drylab and WetlabManager will handle the run creation on wetlab.
+The first one will be used to handle services on drylab and WetlabManager will handle the run creation on wetlab and Statistics and Reports.
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupsTable.png" width="50%"/>
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/groupsTable.png" width="60%"/>
 
-To assign users to a group, click on users 
+---
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="40%"/>
+IMPORTANT NOTE.-
 
-Then click on the select user, and assign the groups that user must belong to.
+The group ("WetlabManager") can be renamed to any other name that fix better in your organization. 
+But it must be the same as it is defined on the configuration file : 
+- iSkyLIMS_wetlab/wetlab_config.py  (WETLAB_MANAGER = "your_Wetlab_Manager_name") 
+
+In the next release the same flexibility will be added for drylab, but for now it is fixed string to "Admin_iSkyLIMS"
+
+---
+
+### Set user to the right group
+Define at least one user to have privileges as "WetlabManager" and for "Admin_iSkyLIMS". 
+
+To assign users to a group, click on users and move these groups from available to chosen groups.
+
+ <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/set_permission_group.png" width="60%"/>
+
 
 ## Customization of drylab  
 Admin panel will allow us to customize :
