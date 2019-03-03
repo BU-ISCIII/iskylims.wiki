@@ -1,4 +1,4 @@
-New tables to load values for : 
-Errors, platform, machines, state
+New tables to load values for :  
+Errors,  state
 
-Samba connection settings to remote server
+Samba connection settings to remote server 
