@@ -56,7 +56,7 @@ SAMBA_PORT_SERVER = '445'
 ## SAMBA_DOMAIN MUST be empty if domain value is not used for samba connection
 SAMBA_DOMAIN='your_domain'
 ```
-**Folder used to store the files fetched**
+**FOLDER SETTINGS**
 
 When fetching the files from storage cabinet, the files has to be copied on your local iSkyLIMS to read and process these files. 
 
@@ -77,8 +77,16 @@ RUN_SAMPLE_SHEET_DIRECTORY = 'wetlab/SampleSheets/'
 ##############################################################
 
 ``` 
+**RUN METRIC FOLDERS AND FILES**
 
-
+On the run metric settings it is important to check that INTEROP_PATH value matches with the folder you [install interop](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Python%3A-virtual-environment-and-other-packages)
+```bash
+############ RUN METRIC FOLDERS AND FILES ####################
+INTEROP_PATH = '/opt/interop/bin/'
+RUN_METRIC_FOLDER = 'InterOp'
+PLOT_EXTENSION = '.png'
+##############################################################
+```
 
 New tables to load values for :  
 Errors,  state
