@@ -87,7 +87,7 @@ RUN_METRIC_FOLDER = 'InterOp'
 PLOT_EXTENSION = '.png'
 ##############################################################
 ```
-###Email Settings
+### Email Settings
 iSkyLIMS wetlab can be configured to send an email, in case of error when processing the crontab activities.
 
 The variables to set are:
@@ -101,7 +101,7 @@ FROM_EMAIL_ADDRESS = 'iSkyLIMS@your_domain'
 ##############################################################
 ```
 
-###User Settings
+### User Settings
 Under user settings we define the name of the group used for Wetlab Manager.
 
 ```bash
@@ -112,7 +112,7 @@ WETLAB_MANAGER = 'WetlabManager'
 ``` 
 
 
-###Log Settings
+### Log Settings
 To get more information when crontab process is running we are dumping information to a log file. Inside the wetlab_config.py file we will define the name of the file which contains the loggin configuration settings. 
 
 ```bash
