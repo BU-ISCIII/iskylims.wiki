@@ -24,13 +24,21 @@ Samba Settings have been group in three blocks:
 - FOLDER SETTINGS
 - RUN METRIC FOLDERS AND FILES
 
-ILLUMINA OUTPUT FILES
-VALUE TAG FOR XML FILES
+**SAMBA SETTINGS**
 
-**Samba Connection Data Settings**
+To be able to connect to the remote server, where they are the run folder, containing the sequencer output files, you need to define: 
+
+*"server name" "samba port", "user name" and "user password"*  
+
+---
+
+Note.- Server name is used now instead of IP address, because the new Storage Cabinet are configured used multi-IP Address to balance traffic. 
+
+--- 
+
 ```bash
 ################### SAMBA SETTINGS  ##########################
-## SAMBA settings for connecting quibitka server to fetch the run files
+## SAMBA settings for connecting remote server to fetch the run files
 SAMBA_USER_ID = 'your_samba_user'
 SAMBA_USER_PASSWORD = 'your_password'
 SAMBA_SHARED_FOLDER_NAME = 'your_shared_folder'
@@ -45,6 +53,7 @@ SAMBA_PORT_SERVER = '445'
 SAMBA_DOMAIN='your_domain'
 ```
 **Folder used to store the files fetched**
+
 ```bash
 ############## FOLDER SETTINGS ###############################
 ## Directory settings for processing the run data files ######
