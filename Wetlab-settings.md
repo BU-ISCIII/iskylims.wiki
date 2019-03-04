@@ -1,10 +1,20 @@
-A configuration file has been created to define the settings without the needs to modify the code. 
+A configuration file has been created to define the settings without the needs to modify the code. To customize iSkyLIMS wetlab to your organization you need to edit the file wetlab_config.py to define your settings.
+
+Config file has many settings that you do not need to modify. They are in the file to avoid the hardcode settings inside the code and having in mind that if illumina changes the format of the files, can be modified without changing the code. Our recommendation is to modify only, the dummy values (user/password) and folders location that you have to follow in your organization.
+Then the changes that yo have to do are:   
+- Samba Configuration Settings
+- Email Settings
+- User Settings
+- Log Settings
+
 ### Samba Configuration Settings
 
 When Sequencer finish the process the output files will be sent to external storage where all these files will be for a long period of time.
-Wetlab needs to fetch some of these files to process them and show the processed information. 
+iSkyLIMS Wetlab needs to fetch some of these files to process them and show the processed information. 
 
 Samba connection will be used to fetch them. See picture below.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/Samba_connection.jpg" width="40%"/>
 
 **Samba Connection Data Settings**
 ```bash
