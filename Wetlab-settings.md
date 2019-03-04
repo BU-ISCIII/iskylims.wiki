@@ -28,7 +28,11 @@ Samba Settings have been group in three blocks:
 
 To be able to connect to the remote server, where they are the run folder, containing the sequencer output files, you need to define: 
 
-*"server name" "samba port", "user name" and "user password"*  
+*"server name", "samba port", "user name" , "user password" and "shared folder"*  
+
+SAMBA_APPLICATION_FOLDER_NAME has been create to solve the situation that run folders are not just under the shared folder , but a dedicated sub-folder. 
+
+Set the SAMBA_DOMAIN, only if for connecting to the storage cabinet you need to specify a domain to log in.
 
 ---
 
@@ -54,6 +58,10 @@ SAMBA_DOMAIN='your_domain'
 ```
 **Folder used to store the files fetched**
 
+When fetching the files from storage cabinet, the files has to be copied on your local iSkyLIMS to read and process these files. 
+
+You can keep the proposed setting or change them according to your organization rules.
+ 
 ```bash
 ############## FOLDER SETTINGS ###############################
 ## Directory settings for processing the run data files ######
@@ -71,8 +79,7 @@ RUN_SAMPLE_SHEET_DIRECTORY = 'wetlab/SampleSheets/'
 ``` 
 
 
- inconnect to a Samba resource where all 
+
 New tables to load values for :  
 Errors,  state
 
-Samba connection settings to remote server 
