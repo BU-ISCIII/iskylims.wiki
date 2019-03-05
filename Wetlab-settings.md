@@ -122,6 +122,18 @@ LOGGING_CONFIG_FILE = 'logging_config.ini'
 ``` 
 ### Fill in Errors and Run State tables 
 
-New tables to load values for :  
-Errors,  state
+Error codes and run states are stored in database. You can fetch the json files inside **conf** folder or used the following links:
+- [dump_errors.json](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/conf/dump_errors.json)
+- [dump_runstates.json](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/conf/dump_runstates.json)
+
+Then use the django utility to load the json file to iSkyLIMS database
+
+```bash
+cd /srv/iSkyLIMS
+source virtualenv/bin/activate
+./manage.py loaddata <your_saved_file_location>/dump_errors.json
+./manage.py loaddata <your_saved_file_location>/dump_runstates.json
+
+```
+
 
