@@ -113,13 +113,15 @@ WETLAB_MANAGER = 'WetlabManager'
 
 
 ### Log Settings
-To get more information when crontab process is running we are dumping information to a log file. Inside the wetlab_config.py file we will define the name of the file which contains the loggin configuration settings. 
+To get more information when crontab process is running we are dumping information to a log file. Inside the wetlab_config.py file we will define the name of the file which contains the logging configuration settings. 
 
 ```bash
 ######### CONFIG FILE LOG NAME ###############################
 LOGGING_CONFIG_FILE = 'logging_config.ini'
 ##############################################################
 ``` 
+### Fill in Errors and Run State tables 
+
 New tables to load values for :  
 Errors,  state
 
