@@ -24,7 +24,7 @@
   - [[Statistics]]
   - [[Reports]]
 - [[DRYLAB]]
-  - [[Investigator role]]
+  - [[Requesting a Service]]
     - [[Services request]]
   - [[Genomics Unit Sequencing]]
   - [[External sequencing]]
