@@ -1,14 +1,27 @@
 ### Installation of Python virtual environment
 A virtual environment where to execute Python3 will be created to allow us the execution of Python version 3 without impacting the current Python version.
+For CentOS:
 ```Bash
 cd /opt/python/3.6.4/bin
 ./pip3 install virtualenv 
 ```
+For Ubuntu:
+```Bash
+pip3 install virtualenv 
+```
+
 Let’s create the virtual environment where iSkyLIMS will be executed.
+For CentOS:
 ```Bash
 cd /srv/iSkyLIMS
 /opt/python/3.6.4/bin/virtualenv --python=/opt/python/3.6.4/bin/python3.6 virtualenv
 ```
+For Ubuntu:
+```Bash
+cd /srv/iSkyLIMS
+virtualenv --python=/usr/bin/python3 virtualenv
+```
+
 To step into Python virtual environment, type:
 ```Bash
 source virtualenv/bin/activate
@@ -76,10 +89,7 @@ Remark: there is no problem in overwriting the default configuration files.
 ```Bash
 cd /srv/iSkyLIMS
 mkdir -p documents/wetlab/BaseSpaceMigrationFiles
-
-
-cd /srv/iSkyLIMS/documents/wetlab
-mkdir -p tmp/recorded
+mkdir -p documents/wetlab/tmp/recorded
 ```
 
 2. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
