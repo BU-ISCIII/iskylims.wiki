@@ -11,6 +11,7 @@ cd iSkyLIMS
 git submodule init
 git submodule update
 ```
+>**NOTE:** Make sure you have configured your public ssh key correctly in github settings, as submodules are updated using ssh connection instead of http.
 
 As you will see looking at your iSkyLIMS directory, the installation of iSkyLIMS comprises the following modules:
 * iSkyLIMS_home
