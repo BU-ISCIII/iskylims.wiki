@@ -5,9 +5,15 @@ useradd django
 groupadd bioinfo
 ```
 Add django and apache user to bioinfo group.
+For CentOS users:
 ```Bash
 usermod -a -G bioinfo django
 usermod -a -G bioinfo apache
+```
+For Ubuntu users:
+```
+usermod -a -G bioinfo django
+usermod -a -G bioinfo www-data
 ```
 **NOTE:** If all the commands are executed by root and apache, bioinfo group might not be needed, but ownership of the application processes must be checked in order to avoid possible permission errors.
 
@@ -32,9 +38,19 @@ gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
 gpgcheck=1
 ```
 Install mariaDB:
+For Centos:
 ```Bash
 yum install MariaDB-server MariaDB-client MariaDB-devel 
 ```
+For Ubuntu:
+```Bash
+apt-get install software-properties-common
+apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
+add-apt-repository 'deb [arch=amd64,arm64,ppc64el] http://mirrors.up.pt/pub/mariadb/repo/10.1/ubuntu bionic main'
+apt update
+apt install mariadb-server mariadb-client libmariadb-dev libmariadbclient-dev libmariadbd-dev
+```
+
 Start service ‘mysql’:
 ```Bash
 /etc/init.d/mysql start
@@ -59,6 +75,8 @@ GRANT ALL PRIVILEGES ON * . * TO 'django'@'localhost';
 Finally, let’s define the iSkyLIMS database:
 ```SQL
 CREATE DATABASE iSkyLIMS;
+# The next command is recommended as may or may not be needed depending on the installation.
+ALTER DATABASE `iSkyLIMS` CHARACTER SET utf8;
 ```
 ### Installation of Python
 CentOS 6.9 uses Python version 2.6.6. However, iSkyLIMS has been developed for Python version 3.
@@ -72,6 +90,7 @@ tar -xvf Python-3.6.4.tgz
 cd Python-3.6.4
 ```
 Installation of Python
+
 ```Bash
 # Install without overriding previous python version
 ./configure --enable-shared --prefix=/opt/python/3.6.4
@@ -85,3 +104,7 @@ vim /etc/ld.so.conf
 # To activate execute
 ldconfig
 ``` 
+In case you use Ubuntu this gets lot easier:
+```Bash
+apt install python3 python3-pip
+```
