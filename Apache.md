@@ -75,3 +75,9 @@ service httpd start
 ### SELINUX disabled
 selinux has to be disabled in your system.
 check that SELINUX is disabled on /etc/selinux/conf file.
+
+### Verification Apache 
+After performing all configuration settings it is a nice time to check that your iSkyLIMS run correctly in your system. To check it write **http://localhost** in your navigator.
+
+The iSkyLIMS homepage will be displayed.
+If you cannot see homepage, check the Apache log files to find out the problem. 
