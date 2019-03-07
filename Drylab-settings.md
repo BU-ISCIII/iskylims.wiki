@@ -45,22 +45,44 @@ Once it is create you can define your own sub-services that depends on this by s
 ---
 
 ## Define the file extensions
+Write "http://localhost/admin/iSkyLIMS_drylab/fileext/" in your web browser, and click on the ADD button
 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/create_file_extensions.png" width="60%"/>
+
+Define as many file extension you believe will be used in your organization
 
 ## Define Platforms
+Write "http://localhost/admin/iSkyLIMS_drylab/platform/" in your web browser, and click on the ADD button
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/create_platforms.png" width="60%"/>
+
+Define as many different sequencer platforms you believe will be used in your organization
+
+
 
 ## Define Sequencer machines
 
+Write "http://localhost/admin/iSkyLIMS_drylab/machines/" in your web browser, and click on the ADD button
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/create_machines.png" width="60%"/>
+
+Select from the choice menu the platform that the sequencer uses. Define the name of machine and the number of lanes. 
+
+Rest of fields in the form are optional, but could be nice to fill them if you know them.
+
+Define as many different sequencer platforms you believe will be used in your organization
+
+---
+
+IMPORTANT. The sequencer name is defined inside it, and this name is dumped into the some output files that are generated during the sequencing process. 
+When later, on wetlab, fetched these files the found value will be matched with the one defined on this table.
+If there is not match an error will be generated.
+
+For that reason the name of the machine (in the form) must be the same as it is defined in the sequencer.
+
+---
 
 ## Define Samba connection
 
 ## Customization of drylab  
-Admin panel will allow us to customize :
-* [Available services](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) 
-* [File extensions](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing) 
-* [Platforms](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Genomics-Unit-Sequencing)
 
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/drylabCustomization.png" width="100%"/>
-
-ofigure New tables to load values for :  
-Platform, machines
