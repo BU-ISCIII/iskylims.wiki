@@ -74,15 +74,18 @@ Define as many different sequencer platforms you believe will be used in your or
 
 ---
 
-IMPORTANT. The sequencer name is defined inside it, and this name is dumped into the some output files that are generated during the sequencing process. 
-When later, on wetlab, fetched these files the found value will be matched with the one defined on this table.
-If there is not match an error will be generated.
+IMPORTANT. 
+
+When a sequencer is installed in the lab, it is defined with a name. This name is dumped into the some output files  generated during the sequencing process. 
+
+When later, on wetlab, the crontab process, fetch these files, the machine value found will be matched with the one defined on this table.
+
+**If there is not match an error will be generated.**
 
 For that reason the name of the machine (in the form) must be the same as it is defined in the sequencer.
 
 ---
 
 ## Define Samba connection
-
-## Customization of drylab  
+ 
 
