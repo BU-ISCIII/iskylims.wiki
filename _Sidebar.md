@@ -9,6 +9,7 @@
    - [[Configuration]]
    - [[Verification and first steps]]
    - [[Apache]]
+   - [[Known issues]]
 - [[Initial Settings]]
    - [[Wetlab settings]]
    - [[Drylab settings]]
