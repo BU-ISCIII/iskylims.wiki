@@ -13,7 +13,7 @@
 - [[Initial Settings]]
    - [[Wetlab settings]]
    - [[Drylab settings]]
-   - [[Deployment configuration]]
+- [[Moving to production]]
 - [[WETLAB]]
   - [[Workflow]]
   - [[Investigator role]]
