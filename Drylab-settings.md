@@ -87,5 +87,19 @@ For that reason the name of the machine (in the form) must be the same as it is 
 ---
 
 ## Define Samba connection
- 
+Drylab need to connect to an external server where Bioinformatic keep the analysis information done because of the requested services.
+
+To configure Samba for Drylab, similar settings as defined for Wetlab are defined in the "drylab_config.py" file.
+
+```bash
+## SAMBA settings for connect to external server to create the folder request services
+SAMBA_USER_ID = 'samba_user'
+SAMBA_USER_PASSWORD = 'samba_password'
+SAMBA_SHARED_FOLDER_NAME = 'shared_folder_name'
+SAMBA_REMOTE_SERVER_NAME = 'server_name'
+SAMBA_NTLM_USED = True
+SAMBA_DOMAIN = 'your_domain'
+SAMBA_IP_SERVER = 'ip_address'
+SAMBA_PORT_SERVER = '445'
+```
 
