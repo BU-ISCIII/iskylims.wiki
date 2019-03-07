@@ -81,13 +81,17 @@ python manage.py migrate
 python manage.py makemigrations django_utils iSkyLIMS_wetlab iSkyLIMS_drylab
 python manage.py migrate 
 ```
-Check that no errors are returned during the command execution.
+Check that no errors are returned during the command execution. (Some known issues are addressed in [[Known issues]])
 
 ## Database configuration
 From the mySQL prompt, update table ‘django_site’ of database ‘iSkyLIMS’ as follows:
 ```SQL
 mysql> UPDATE django_site SET domain="<your_domain>", name="your_server_name" WHERE id=1;
-mysql> mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
 ```
+And just after from the command line:
+```Bash
+mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
+```
+> If you don't have access to /usr/share/zoneinfo in your current computer (I step into some problem using a container). You can copy to your computer the zoneinfo folder from any other place and use it to populate your database. It is just a folder with a bunch of files with time info.
 
 Check that no errors are returned during command execution.
