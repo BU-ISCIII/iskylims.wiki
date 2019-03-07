@@ -60,6 +60,41 @@ Alias /documents /srv/iSkyLIMS/documents
 </Directory>
 
 ```
+### Ubuntu Confituration
+In Ubuntu you have to create two files:
+
+First create iskilyms.load in `/etc/apache2/mods-available`
+```Bash
+vim /etc/apache2/mods-available/iskylims.load
+```
+Add this lines:
+```
+LoadModule wsgi_module "/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/mod_wsgi/server/mod_wsgi-py36.cpython-36m-x86_64-linux-gnu.so"
+```
+
+Create file iskylims.conf
+
+```Bash
+vim /etc/apache2/mods-available/iskylims.conf
+```
+Add this lines:
+```
+# Socket prefix for socket file storage (permissions issues in Linux)
+WSGISocketPrefix /var/run/wsgi
+# Path to serve your app at and wsgi script path
+WSGIScriptAlias / /srv/iSkyLIMS/iSkyLIMS/wsgi.py
+# Path to virtualenv
+WSGIPythonHome /srv/iSkyLIMS/virtualenv
+# Ensures your project package is available for import on the Python Path.
+WSGIPythonPath /srv/iSkyLIMS
+```
+
+Create needed symbolic links to enable the configurations:
+
+```Bash
+ln -s /etc/apache2/mods-available/iskylims.load /etc/apache2/mods-enabled/
+ln -s /etc/apache2/mods-available/iskylims.conf /etc/apache2/mods-enabled/
+```
 
 ### Build directory /srv/iSkyLIMS/static with all the required static contents
 ```Bash
@@ -70,6 +105,9 @@ Alias /documents /srv/iSkyLIMS/documents
 ### Start the httpd server:
  ```Bash  
 service httpd start
+```
+ ```Bash  
+service apache2 start
 ```
 
 ### SELINUX disabled
