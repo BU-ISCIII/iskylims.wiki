@@ -44,8 +44,15 @@ Once it is create you can define your own sub-services that depends on this by s
 
 ---
 
+## Define the file extensions
 
-Define Samba connection
+
+## Define Platforms
+
+## Define Sequencer machines
+
+
+## Define Samba connection
 
 ## Customization of drylab  
 Admin panel will allow us to customize :
