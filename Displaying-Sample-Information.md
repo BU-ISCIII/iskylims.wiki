@@ -14,6 +14,8 @@ A speed meter display in a graphical way the sample quality.
 ![Sample basic information](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/sample_display_quality.png)
 
 ### Displaying Percentage
-The last information is the percentage that this sample has in relation with others samples in the project. (In red)
+The last information is the percentage that this sample (in red) has in relation with others samples in the project.
 
 ![Sample basic information](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/sample_display_percentage.png)
+
+You can download the graphic by click on the top right icon.
