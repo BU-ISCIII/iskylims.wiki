@@ -1,9 +1,22 @@
+### Displaying basic information 
 
-As an example, let’s look up run **NextSeq_CNM_031**.  
+iSkyLIMS will provide different information about the run in separate "panels box". 
 
-The system will provide information about the selected run in the form of tables and/or graphics. Check out this example to get an idea of the provided information. Remark that for the sake of clearness, you can click on panel “parameters used for in the run” to deploy the parameters information.
+The first panel will show information about the run, like:
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo1.png" width="100%"/>
+- State of the run
+- Dates
+- Disk space used
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_basic.png" width="80%"/>
+
+As you can see there are quite some information about the dates. These are the dates for the main steps from the run is recorded in iSkyLIMS until the run is completed. The explanation of each dates are: 
+- **Run was recorded on date**. Is the date when Wetlab Manager create the Run in iSkyLIMS.
+- **Run date**. Is the date when the run start in the sequencer.
+- **Run Completion Date**. Is the date when the sequencer machine finish the sequence.
+- **Bcl2Fastq finish Date**. Is the date when the finish the Bcl2fastq.
+- **Run finish Date**. Is the date when iSkyLIMS finish to handle the Bcl2fastq files and finish the disk space usage. Is at this time when run is set to **Completed**
+
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo2.png" width="100%"/>
 
