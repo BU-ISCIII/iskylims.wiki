@@ -26,7 +26,7 @@ To find the information about an specific run select from the main menu **Search
 
 iSkyLIMS provides several text fields in the form to help you to find the run that you are looking for.
 
-Note that writing in each text fields it will perform an "AND" condition. It means that if you select The system will propose the following query form:
+Note that writing in each text fields it will perform an "AND" condition. It means that if you select "NextSeq" in the platform, and state "Completed", you will get the Runs that match both conditions. 
 
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_run.png" width="60%"/> 
