@@ -32,12 +32,7 @@ The system will propose the following query form:
 <p>
 The first fields are **filters** which are combined to select the choices matching all of the established requirements. 
 
-The **project state** can be chosen from the following list:
-* Recorded
-* Sample Sent
-* B2FqExecuted
-* Completed
-
+The **project state** can be chosen from the choice list.
 
 The last field (“Search from user name”) is already filled in with the **name** of the researcher. The wetlab manager can see projects executed by anyone.
 
