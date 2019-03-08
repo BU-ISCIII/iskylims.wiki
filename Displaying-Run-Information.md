@@ -8,7 +8,7 @@ The first panel will show information about the run, like:
 - Dates
 - Disk space used
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_basic.png" width="80%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_basic.png" width="70%"/>
 
 As you can see there are quite some information about the dates. These are the dates for the main steps from the run is recorded in iSkyLIMS until the run is completed. The explanation of each dates are: 
 - **Run was recorded on date**. Is the date when Wetlab Manager create the Run in iSkyLIMS.
@@ -17,16 +17,28 @@ As you can see there are quite some information about the dates. These are the d
 - **Bcl2Fastq finish Date**. Is the date when the finish the Bcl2fastq.
 - **Run finish Date**. Is the date when iSkyLIMS finish to handle the Bcl2fastq files and finish the disk space usage. Is at this time when run is set to **Completed**
 
+One of the important facts for a run is to compare, at the first glance, the quality of your run vs others.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo2.png" width="100%"/>
+To do it we have created a graphic with the most relevant quality information ("Q >30", "Mean Quality Score", "Yield MB" and "Cluser PF").
+The run is compared with the runs that have been create on the same year. This is done on propose having in mind that processes in the laboratory are normally improved to have better quality. Then the run has to be compared with the ones that have similar quality procedures.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo3.png" width="100%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_run_comparation.png" width="60%"/>
 
-<br><br>
+---
+
+IMPORTANT.
+The values in the graphic above are normalized, in order to display on the same graphic values that are quite different.
+
+---
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_basic.png" width="80%"/>
+
+
 Finally, at the bottom there are 3 collapsible panels that you can deploy to obtain more information on “run metrics”, “lane metrics” and “charts”:
 ## Display Run information
 
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunCollapsibles.png" width="100%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_basic.png" width="80%"/>
 
 ### Run metrics
 
