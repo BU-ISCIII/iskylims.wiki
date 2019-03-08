@@ -94,3 +94,14 @@ The table besides the graphic is trying to match the unknown barcode with the ba
 Finally, at the bottom there is a panel with 3 tabs containing “run metrics”, “lane metrics” and “charts”:
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_run_metrics.png" width="70%"/>
+
+Click on each tab to see the quality information in the Run, and on charts tab to see the "Data By Lane", "Flow Cell", "Data by Cycle", "QScore Heatmap", "QScore Distribution", and "Indexing QC". 
+
+---
+
+IMPORTANT.
+
+The Run information described is displayed according the information is available during the life cycle of the run. 
+Here is explained the information when the Run is Completed. 
+
+---
