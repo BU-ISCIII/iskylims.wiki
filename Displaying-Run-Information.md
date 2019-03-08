@@ -46,7 +46,7 @@ Next piece of run information is to display the flow cell summary (combining all
 
 The first information that we can see is the number of the samples in the run, the Cluster (Filtered and Raw) and the Yield.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_flowcell_summary.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_flowcell_summary.png" width="60%"/>
 
 We can also see the percentage that each project represent in the total of the run.
 
@@ -60,11 +60,28 @@ The "Unable to identify the project" are the set of samples that could not be as
 
 The summary information, described above, is split by lane to identify if there was any problem in any of the lanes.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_lane_summary.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_lane_summary.png" width="60%"/>
 
+As mention before the index that could not be matched to any defined in the sample sheet, it is named as "default project", where all the information are grouped and showed in the following picture.
+
+
+Note that in this case the Number of the Samples is "1", because of the grouping mention before.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_default_project.png" width="60%"/>
+
+Also this information is split into lanes to identify possibles issues an a specific lane.
 
 ### Unknown Barcodes
 
+The Unknown Barcodes are the one mention above as "default project" but now we are looking more in detail to check the coded bases for each one to identify them.
+
+---
+
+Note that a big number of these "Unknown Barcodes" can be impacted in the next phases of the bio-informatics analysis.
+
+---
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_unknow_barcodes.png" width="60%"/>
 
 ### Run Metrics
 
