@@ -1,4 +1,4 @@
-## Searching Run
+## Searching
 When searching about information related to the project or to the run the output result can be different depending on the privilege's user. 
 
 When user does not belong to "Wetlab Manager" group the output result are limited to his/her own projects or run, on contrary if user belongs to "Wetlab Manager" all projects/runs that matched the requested criteria will be showed.
@@ -32,6 +32,14 @@ Note that writing in each text fields it will perform an "AND" condition. It mea
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_run.png" width="60%"/> 
 
 
+### Search by Project
+To find the information about an specific Project select from the main menu **Search**--> **Search by Project**
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/menu_search_project.png" width="40%"/> 
+
+**Note.** if logged user belongs to "wetlab Manager" group, it is allow to filter by any username, but if logged user does not belongs to this group,  the given results are restricted to the user. (The user name text field is not editable) 
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_project.png" width="60%"/> 
 
  
  
