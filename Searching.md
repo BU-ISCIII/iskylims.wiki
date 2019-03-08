@@ -53,7 +53,7 @@ To find the information about an specific Sample select from the main menu **Sea
 ### Search by Index Library
 To find the information about an specific Index Library select from the main menu **Search**--> **Search by Index Library**
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/menu_search_index_library_kit.png" width="40%"/> 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/menu_search_index_library.png" width="40%"/> 
 
 This search is planned to look for checking the index used for a library when preparing the samples
 
