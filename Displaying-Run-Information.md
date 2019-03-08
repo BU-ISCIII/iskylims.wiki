@@ -60,20 +60,20 @@ The "Unable to identify the project" are the set of samples that could not be as
 
 The summary information, described above, is split by lane to identify if there was any problem in any of the lanes.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_lane_summary.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_lane_summary.png" width="70%"/>
 
 As mention before the index that could not be matched to any defined in the sample sheet, it is named as "default project", where all the information are grouped and showed in the following picture.
 
 
 Note that in this case the Number of the Samples is "1", because of the grouping mention before.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_default_project.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_default_project.png" width="70%"/>
 
 Also this information is split into lanes to identify possibles issues an a specific lane.
 
 ### Unknown Barcodes
 
-The Unknown Barcodes are the one mention above as "default project" but now we are looking more in detail to check the coded bases for each one to identify them.
+The Unknown Barcodes are the one mention above as "default project" but now we are looking more in detail to check the coded bases for each one to identify them. Only the top 10 per lane are presented in the table.
 
 ---
 
@@ -81,8 +81,16 @@ Note that a big number of these "Unknown Barcodes" can be impacted in the next p
 
 ---
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_unknow_barcodes.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_unknow_barcodes.png" width="70%"/>
+
+To check easier the most frequents unknown barcodes a pie graphic is showed. The graphic displays the sum of all unknown barcode described in the previous table.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_chart_unknow_barcodes.png" width="70%"/>
+
+The table besides the graphic is trying to match the unknown barcode with the barcodes defined in the index library kit. This will be used to decided if there was an error when defining the index in the sample sheet, because a library was set by error.
 
 ### Run Metrics
 
 Finally, at the bottom there is a panel with 3 tabs containing “run metrics”, “lane metrics” and “charts”:
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_run_metrics.png" width="70%"/>
