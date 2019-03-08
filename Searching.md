@@ -29,7 +29,7 @@ iSkyLIMS provides several text fields in the form to help you to find the run th
 Note that writing in each text fields it will perform an "AND" condition. It means that if you select "NextSeq" in the platform, and state "Completed", you will get the Runs that match both conditions. 
 
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_run.png" width="60%"/> 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_run.png" width="40%"/> 
 
 
 ### Search by Project
@@ -39,7 +39,14 @@ To find the information about an specific Project select from the main menu **Se
 
 **Note.** if logged user belongs to "wetlab Manager" group, it is allow to filter by any username, but if logged user does not belongs to this group,  the given results are restricted to the user. (The user name text field is not editable) 
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_project.png" width="60%"/> 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_project.png" width="40%"/> 
 
- 
+### Search by Sample
+To find the information about an specific Sample select from the main menu **Search**--> **Search by Sample**
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/menu_search_sample.png" width="40%"/> 
+
+**Note.** There is not restriction for searching, based on the owner user of the sample. Any logged user can search any sample.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabSearching/form_search_samples.png" width="40%"/> 
  
