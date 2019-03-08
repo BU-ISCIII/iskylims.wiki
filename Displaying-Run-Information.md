@@ -20,6 +20,7 @@ As you can see there are quite some information about the dates. These are the d
 One of the important facts for a run is to compare, at the first glance, the quality of your run vs others.
 
 To do it we have created a graphic with the most relevant quality information ("Q >30", "Mean Quality Score", "Yield MB" and "Cluser PF").
+
 The run is compared with the runs that have been create on the same year. This is done on propose having in mind that processes in the laboratory are normally improved to have better quality. Then the run has to be compared with the ones that have similar quality procedures.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_run_comparation.png" width="60%"/>
@@ -31,8 +32,13 @@ The values in the graphic above are normalized, in order to display on the same 
 
 ---
 
+Last part of this basic information is to show the associated projects to the run as well as parameters used during sequencing.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_basic.png" width="80%"/>
+By default the table with the used Run parameters is collapsed. Click on the "+" to display the full parameter list.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_parameters.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_assoc_projects.png" width="30%"/>
+
 
 
 Finally, at the bottom there are 3 collapsible panels that you can deploy to obtain more information on “run metrics”, “lane metrics” and “charts”:
