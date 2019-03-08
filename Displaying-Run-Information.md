@@ -39,20 +39,13 @@ By default the table with the used Run parameters is collapsed. Click on the "+"
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_parameters.png" width="40%"/>
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_assoc_projects.png" width="30%"/>
 
+The associated projects panel displays the projects that are part of the run. You can click on the project name. You will be redirected to display the project information.
+
+### Run Data
+
+### Unknown Barcodes
 
 
-Finally, at the bottom there are 3 collapsible panels that you can deploy to obtain more information on “run metrics”, “lane metrics” and “charts”:
-## Display Run information
+### Run Metrics
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_basic.png" width="80%"/>
-
-### Run metrics
-
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo4.png" width="100%"/>
-
-### Lane metrics
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo5.png" width="100%"/>
-
-
-### Charts
- <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabPerformingQueries/wetlabSearchByRunProvidedInfo6.png" width="100%"/>
+Finally, at the bottom there is a panel with 3 tabs containing “run metrics”, “lane metrics” and “charts”:
