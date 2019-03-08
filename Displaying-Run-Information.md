@@ -42,6 +42,26 @@ By default the table with the used Run parameters is collapsed. Click on the "+"
 The associated projects panel displays the projects that are part of the run. You can click on the project name. You will be redirected to display the project information.
 
 ### Run Data
+Next piece of run information is to display the flow cell summary (combining all projects in the run), to check the overall quality of the run.
+
+The first information that we can see is the number of the samples in the run, the Cluster (Filtered and Raw) and the Yield.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_flowcell_summary.png" width="40%"/>
+
+We can also see the percentage that each project represent in the total of the run.
+
+---
+
+Note.
+
+The "Unable to identify the project" are the set of samples that could not be assigned to any projects because the index found while sequencing did not match with the ones defined in the sample sheet.
+
+---
+
+The summary information, described above, is split by lane to identify if there was any problem in any of the lanes.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabDisplaying/run_display_lane_summary.png" width="40%"/>
+
 
 ### Unknown Barcodes
 
