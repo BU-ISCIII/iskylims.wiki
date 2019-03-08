@@ -1,6 +1,6 @@
 There are 2 options to get the project information:
 1. Searching for a project
-1. Clicking on the project link when looking the run information
+1. Click on the project link when looking the run information
 
 Any of then will provide the same information.
 
