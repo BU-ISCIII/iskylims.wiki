@@ -47,3 +47,48 @@ Next graphics, will allow to compare the Investigator quality result with the re
 The last information is the Sequencer usage by the Investigator. This information could be used to know the preferred Sequencer by the Investigator.
 
 ![Statistics Investigator Sequencer utilization](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_sequencer_utilization.png)
+
+## Period of time
+
+To get the information abut the latest run select from the main menu **Statistics**--> **Period of time**
+
+![Statistics per time](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/menu_statistics_time.png)
+
+When selecting it, a form will be displayed to enter the period of time that you want to get the statistics.
+
+![Form Statistics per Investigator](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/form_statistics_investigator.png)
+
+### Displaying statistics per time
+Displaying statistics per time will give you information abut the number of Runs and projects that have been created during this period.
+
+**Run information**
+
+![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_runs.png)
+
+
+**Disk utilization**
+
+![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_disk_space_used.png)
+
+**Project Information**
+
+![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_projects.png)
+
+**Undertermined Barcode**
+
+![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_undetermined.png)
+
+
+![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_unknow_bar_pie.png)
+
+## Library Kit Quality
+
+To get the information abut the latest run select from the main menu **Statistics**--> **Library Kit Quality**
+
+![Statistics per time](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/menu_statistics_library.png)
+
+When selecting it, a form will be displayed to enter the period of time that you want to get the statistics.
+
+![Form Statistics per Investigator](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/form_statistics_library.png)
+
+### Displaying statistics per Library Kit
