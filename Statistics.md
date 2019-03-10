@@ -32,7 +32,7 @@ In the project information table you can see the project date, the used library 
 
 On the second part it is presented quality information graphics to compare the previous presented projects in  graphics.
 
-![Statistics Investigator graphics]((https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_graphic.png)
+![Statistics Investigator graphics](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_graphic.png)
 
 The graphics are separated by all kind of Sequencer used by the Investigator for the period of selected time.
 
@@ -40,10 +40,10 @@ The graphics are separated by all kind of Sequencer used by the Investigator for
 
 Next graphics, will allow to compare the Investigator quality result with the rest of the Investigators.
 
-![Statistics Investigator comparison]((https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_comparison.png)
+![Statistics Investigator comparison](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_comparison.png)
 
 **Sequencer utilization**
 
 The last information is the Sequencer usage by the Investigator. This information could be used to know the preferred Sequencer by the Investigator.
 
-![Statistics Investigator Sequencer utilization]((https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_sequencer_utilization.png)
+![Statistics Investigator Sequencer utilization](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_sequencer_utilization.png)
