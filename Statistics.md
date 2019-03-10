@@ -14,6 +14,36 @@ When selecting it, a form will be displayed to enter the Investigator name and t
 
 ### Displaying statistics per Investigator
 
+The statistics page per Investigator is divided in these parts:
+- Basic information
+- Statistics graphics per Investigator
+- Graphics comparison
+- Sequencer utilization
 
+**Basic information**
+
+The first part show the projects that have bee done by the Investigator for the chosen selection period of time. The projects are separated by Sequencers.
 
 ![Statistics Investigator basic](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_basic_info.png)
+
+In the project information table you can see the project date, the used library kit and the quality data for each project.
+
+**Statistics graphics per Investigator**
+
+On the second part it is presented quality information graphics to compare the previous presented projects in  graphics.
+
+![Statistics Investigator graphics]((https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_graphic.png)
+
+The graphics are separated by all kind of Sequencer used by the Investigator for the period of selected time.
+
+**Graphics comparison**
+
+Next graphics, will allow to compare the Investigator quality result with the rest of the Investigators.
+
+![Statistics Investigator comparison]((https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_comparison.png)
+
+**Sequencer utilization**
+
+The last information is the Sequencer usage by the Investigator. This information could be used to know the preferred Sequencer by the Investigator.
+
+![Statistics Investigator Sequencer utilization]((https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_investigator_sequencer_utilization.png)
