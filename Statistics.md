@@ -63,18 +63,28 @@ Displaying statistics per time will give you information abut the number of Runs
 
 **Run information**
 
+The first statistics information show us the number of the runs created for this period of time.
+
 ![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_runs.png)
+
+Graphic chart will display the number of runs that are created on the same day.
+
+On the right side all runs are listed, and you can click on the link to see the information about the run.
 
 
 **Disk utilization**
+
+Disk space utilization will help you to identify if you are running out of disk space. Note that for the moment we are not collecting free/used space shared folder.
 
 ![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_disk_space_used.png)
 
 **Project Information**
 
+Similar information as mention before for run statistics is displayed for  projects. Note that you can click on the project name to get the project information.
 ![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_projects.png)
 
-**Undertermined Barcode**
+**Undetermined Barcode**
+
 
 ![Statistics per time runs](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_time_undetermined.png)
 
