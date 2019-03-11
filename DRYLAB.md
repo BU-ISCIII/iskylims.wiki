@@ -8,13 +8,13 @@ The first one **Menu for Requesting Services** will be present for any user with
 
 The picture below is displayed for a user which does not belongs to drylabManager group.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_menu_request_services.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylab_menu_request_services.png" width="40%"/>
 
 ### Handling Requested Services
 
 The picture below is displayed for a user which belongs to drylabManager group.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_manager_main_menu.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylab_manager_main_menu.png" width="40%"/>
 
 
 ### Services Status
@@ -22,4 +22,4 @@ The picture below is displayed for a user which belongs to drylabManager group.
 `http://<server_name/ip_address>/drylab`
 
 
-  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_ongoing_services.png" width="40%"/>
+  <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylab_ongoing_services.png" width="40%"/>
