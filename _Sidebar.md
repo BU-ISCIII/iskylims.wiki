@@ -29,8 +29,4 @@
   - [[Drylab Manager role]]  
     - [[Manage services]]
     - [[Services statistics]]
-    - [[Requested by user]]
-    - [[Services Requested]]
-    - [[Samples processed]]
-    - [[Stats time delivery]]
     - [[User activity]]
