@@ -102,3 +102,28 @@ When selecting it, a form will be displayed to enter the period of time that you
 ![Form Statistics per Investigator](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/form_statistics_library.png)
 
 ### Displaying statistics per Library Kit
+
+When displaying statistics for a library you could find that the name of the library matches with more than one. For example when searching for "Nextera XT" you could get also that "Nextera XT v2 Set A", "Nextera XT v2 Set A" match your query, if they are defined in your system.
+
+<img src="(https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_match.png" width="40%"/>
+
+We find out that in some situation is important to check the quality on these set of libraries to identify differences. For that reason graphic figures are displayed to compare :
+- Percentage bases Q>30
+- Mean Quality Score
+- Number of bases
+
+![Match library](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_graphic_match.png)
+
+The second part of the library statistics is the comparison for all library kit that have been used for the chosen period of time.
+
+![Match library comparison](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_comparison.png)
+
+We are comparing :
+- Percentage bases Q>30
+- Mean Quality Score
+- Number of bases
+
+
+The next graphic shows the information about which Library kit was used more during the period of time defined in the query.
+
+<img src="(https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_used_project.png" width="40%"/>
