@@ -1,4 +1,8 @@
-After signing in, a regular user gains access to Drylab landing page. DRYLAB is the part of iSkyLIMS encompassing features which allow following (or managing if that is the case) the service activity of BU-ISCIII.
+When login into Drylab there are two different main menu on the top of the Navigator, depending of the user profile:
+- Menu for Requesting Services
+- Menu for handling the requested Services
+
+The first one *Menu for Requesting Services* will be present for any user without the drylabManager profile and the second one *Menu for handling the requested Services* for drylabManagers.
 
 The first thing they can see is a summary table of all the requested services and the current status, where
 * **Recorded**: user request has just been recorded in the system.
