@@ -36,13 +36,26 @@ The information that we can see is:
 
 **Runs performed**
 
+The first information showed is the runs that have been created during the year.
+
+![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_run.png)
+
+Where we can see the Percentage of completed/Unfinished Runs.
+
 **Projects performed by investigator**
+
+![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_projects_by_investigator.png)
+
+![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_graphic_projects.png)
 
 **Percentage Q > 30**
 
-
+![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_graphic_q30.png)
 
 **Percentage aligned**
 
+![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_aligned.png)
 
 **Error rate**
+
+![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_error_rate.png)
