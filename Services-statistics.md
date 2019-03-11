@@ -1,1 +1,0 @@
-The following features are only accessible by investigators **within the iSkyLIMS Administration Group**.
