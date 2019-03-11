@@ -95,17 +95,17 @@ Similar information as mention before for run statistics is displayed for  proje
 
 To get the information abut the latest run select from the main menu **Statistics**--> **Library Kit Quality**
 
-![Statistics per time](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/menu_statistics_library.png)
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/menu_statistics_library.png" width="40%"/>
 
 When selecting it, a form will be displayed to enter the period of time that you want to get the statistics.
 
-![Form Statistics per Investigator](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/form_statistics_library.png)
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/form_statistics_library.png" width="40%"/>
 
 ### Displaying statistics per Library Kit
 
 When displaying statistics for a library you could find that the name of the library matches with more than one. For example when searching for "Nextera XT" you could get also that "Nextera XT v2 Set A", "Nextera XT v2 Set A" match your query, if they are defined in your system.
 
-<img src="(https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_match.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_matches.png" width="40%"/>
 
 We find out that in some situation is important to check the quality on these set of libraries to identify differences. For that reason graphic figures are displayed to compare :
 - Percentage bases Q>30
@@ -126,4 +126,4 @@ We are comparing :
 
 The next graphic shows the information about which Library kit was used more during the period of time defined in the query.
 
-<img src="(https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_used_project.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabStatistics/statistics_library_used_project.png" width="40%"/>
