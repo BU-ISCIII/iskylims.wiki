@@ -38,24 +38,34 @@ The information that we can see is:
 
 The first information showed is the runs that have been created during the year.
 
-![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_run.png)
+![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_runs.png)
 
 Where we can see the Percentage of completed/Unfinished Runs.
 
 **Projects performed by investigator**
 
+We will classify three groups of Investigators according to the number of projects done during the year:
+
 ![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_projects_by_investigator.png)
 
-![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_graphic_projects.png)
+- Investigators with less than 5 Projects
+- Investigators with more than 5 but less than 10 Projects
+- Investigators with more than 10 Projects
+
+![Reports projects](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_graphic_projects.png)
 
 **Percentage Q > 30**
-
-![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_graphic_q30.png)
+Then we display the percentage for the Q> 30
+![Reports Q30 ](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_graphic_q30.png)
 
 **Percentage aligned**
 
-![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_aligned.png)
+The percentage for the aligned
+
+![Reports aligned](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_aligned.png)
 
 **Error rate**
 
-![Reports Run](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_error_rate.png)
+the percentage for the Error rate
+
+![Reports Error Rate](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabReports/reports_error_rate.png)
