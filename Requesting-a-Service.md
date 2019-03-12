@@ -39,7 +39,7 @@ Note that you can upload small file to help in the description of your service r
 
 To order a Counseling request, select from the main menu **Counseling Request**
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_counseling_service.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_counseling_services.png" width="60%"/>
 
 
 ## Infrastructure Request
@@ -47,4 +47,4 @@ To order a Counseling request, select from the main menu **Counseling Request**
 
 To order a Counseling request, select from the main menu **Infrastructure Request**
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_infraestructure_service.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_infraestructure_services.png" width="60%"/>
