@@ -22,6 +22,12 @@ When the sequencing was done in the organization then select from the main menu 
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_service_request_genomic.png" width="60%"/>
 
+The first panel
+![](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_sequencing.png)
+
+[addingUser](#adding-user)**Adding user to your friend list**
+
+
 
 In case the sequencing was done outside organization, select from the main menu **Services Request**--> **External Sequencing**
 
