@@ -54,5 +54,7 @@ To order a Counseling request, select from the main menu **Counseling Request**
 
 
 To order a Counseling request, select from the main menu **Infrastructure Request**
+
 #adding-user
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_infraestructure_services.png" width="60%"/>
