@@ -1,3 +1,11 @@
+Drylab requires that you define some settings that are used later.
+The main ones are:
+- Define Services.
+- Define file extensions.
+- Define platforms.
+- Define Sequencer Machines.
+- Define Samba connection.
+
 ## Define Services
 Before starting using Drylab you need to define the three main type of services:
 - SERVICE REQUEST
@@ -44,7 +52,7 @@ Once it is create you can define your own sub-services that depends on this by s
 
 ---
 
-## Define the file extensions
+## Define file extensions
 Write "http://localhost/admin/iSkyLIMS_drylab/fileext/" in your web browser, and click on the ADD button
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/create_file_extensions.png" width="60%"/>
