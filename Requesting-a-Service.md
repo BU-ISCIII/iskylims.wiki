@@ -25,7 +25,9 @@ When the sequencing was done in the organization then select from the main menu 
 The first panel
 ![](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_sequencing.png)
 
-[addingUser](#adding-user)**Adding user to your friend list**
+[addingUser](#adding-user)
+
+ **Adding user to your friend list**
 
 
 
@@ -52,5 +54,5 @@ To order a Counseling request, select from the main menu **Counseling Request**
 
 
 To order a Counseling request, select from the main menu **Infrastructure Request**
-
+#adding-user
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_infraestructure_services.png" width="60%"/>
