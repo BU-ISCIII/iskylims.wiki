@@ -72,7 +72,7 @@ Then go down to Sharing list panel and select users you want to share your proje
 
 To apply the changes click on the submit button.
 
-Note that it is mandatory to fill "Password" and "Password confirmation".
+Note that it is mandatory to fill in "Password" and "Password confirmation" fields.
 
 Once the changes are submitted, the users that are in your "sharing list" can order a service linked to your projects.
 
@@ -104,7 +104,7 @@ To order a Counseling request, select from the main menu **Counseling Request**
 
 The Counseling available services are showed to click on the ones you need to order.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_counseling_services.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_counseling_service.png" width="60%"/>
 
 
 ## Infrastructure Request
@@ -115,7 +115,7 @@ To order a Infrastructure request, select from the main menu **Infrastructure Re
 
 The Infrastructure available services are showed to click on the ones you need to order.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_Infrastructure_services.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_request_infrastructure_services.png" width="60%"/>
 
 ## Confirmation of your request
 
