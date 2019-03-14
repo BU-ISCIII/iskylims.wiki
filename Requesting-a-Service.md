@@ -64,7 +64,7 @@ Each user is responsible to keep updated their sharing list.
 
 The list is available through your settings accounts. To open it just click on  "My account" button.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_my_account.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_my_account.png" width="50%"/>
 
 Then go down to Sharing list panel and select users you want to share your projects.
 
@@ -84,13 +84,15 @@ In case the sequencing was done outside organization, select from the main menu 
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_service_request_external.png" width="60%"/>
 
-The main difference in the form request in the external sequencing is that
+The main difference in the form request in the external sequencing is that project list field has been replace by a text field where define the external Organization where the sequencing was done.
 
-The list of services are the same, because we are handling the same portfolio. The only difference with the previous option is that there is no  list about projects. This is normal because there is no information inside iSkyLIMS about these sequencing data, and they must be provided externally.
+This is Ok, because there is no information inside iSkyLIMS about these sequencing data, and they must be provided externally.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_seq_data_external.png" width="60%"/>
+
+The list of services are the same, because we are handling the same portfolio.  
 
 Note that you can upload small file to help in the description of your service request, but it is not supported for upload big file that are generated on the sequencing.
-
-### Service recorded
 
 
 ## Counseling request
@@ -100,15 +102,31 @@ To order a Counseling request, select from the main menu **Counseling Request**
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_counseling_services.png" width="60%"/>
 
+The Counseling available services are showed to click on the ones you need to order.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_counseling_services.png" width="60%"/>
+
 
 ## Infrastructure Request
 
-
-To order a Counseling request, select from the main menu **Infrastructure Request**
-
-
+To order a Infrastructure request, select from the main menu **Infrastructure Request**
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_infraestructure_services.png" width="60%"/>
 
+The Infrastructure available services are showed to click on the ones you need to order.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_Infrastructure_services.png" width="60%"/>
 
 ## Confirmation of your request
+
+For any of the requested services you will get a confirmation page with the service Number that were assigned to your request.
+
+Additional to this confirmation an email is sent to:
+- The email address that user was defined in its profile.
+- The drylab manager address that is defined on the main settings of Django.
+
+---
+
+Contact with your IT administrator if you face some issues when sending emails outside your organization.
+
+---
