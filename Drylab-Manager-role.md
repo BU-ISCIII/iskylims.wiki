@@ -1,1 +1,5 @@
-drylab manager
+Drylab manager role is responsible for two main activities :
+- Manage the user Request, from it is created until it is close.
+- Perform the services requested in the form.
+
+iSkyLIMS (drylab) will keep track all the communication between the user who order the request and the drylab manager. The execution of bio-informatics tools that are needed to provide to the user are outside the scope of iSkyLIMS.
