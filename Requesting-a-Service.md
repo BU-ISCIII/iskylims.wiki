@@ -52,7 +52,7 @@ See below  "Adding user to sharing list".
 
 Once you have selected the projects and the information in "Sequencing Data" panel, then you have to click on the service that you want to order.
 
-![avalilable services](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_aval_services.png)
+![avalilable services](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_service_request_aval_services.png)
 
 If you are missing some services, go back to [initial Drylab Settings](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Drylab-settings)
 
