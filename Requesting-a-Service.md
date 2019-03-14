@@ -18,6 +18,8 @@ When user wants to request a service that are inside the organization portfolio,
 - Sequencing was done inside the organization.
 - Sequencing was done in an external site.
 
+### Sequencing was done inside the organization
+
 When the sequencing was done in the organization then select from the main menu **Services Request**--> **Genomics Unit Sequencing**
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_service_request_genomic.png" width="60%"/>
@@ -25,40 +27,62 @@ When the sequencing was done in the organization then select from the main menu 
 The first panel you can see that there is a list with all projects that have been recorded on wetlab for the user.
 
 Select all projects that are requested by the service and fill the information required in other fields.
-![](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_sequencing.png)
+![available projects](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_sequencing.png)
 
 Note that some of these are choice fields that have been defined during the "initial Drylab Settings"
 
-If you are missing some platforms or file extension, go back to [initial Drylab Settings](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Drylab-settings) 
+If you are missing some platforms or file extension, go back to [initial Drylab Settings](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Drylab-settings)
 
 ---
 
-IMPORTANT
+**IMPORTANT**
 
 Sometimes the person that create the service request is not the same person that is responsible for the project in wetlab.
 
-To allow that a user can select projects that does not belong to him/her we have created a "friend list".
+To allow that a user can select projects that does not belong to him/her we have created a "sharing list".
 
 In that way, a user can define a user list, with the user names that are allowed to see their projects.
 
-Then when a user wants to order a service, his own projects and the projects that users have selected him in the "friend list" are available to select.
+Then when a user wants to order a service, his own projects and the projects that users have selected him in the "sharing list" are available to select.
 
 
-See below  "Adding user to friend list".
+See below  "Adding user to sharing list".
 
 ---
 
 Once you have selected the projects and the information in "Sequencing Data" panel, then you have to click on the service that you want to order.
 
+![avalilable services](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_aval_services.png)
+
 If you are missing some services, go back to [initial Drylab Settings](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Drylab-settings)
 
- **Adding user to your friend list**
+Last part of the form is to add additional information to help to understand your request, to know if there is a deadline, expected results, etc.  
 
+**Adding user to your sharing list**
+
+Each user is responsible to keep updated their sharing list.
+
+The list is available through your settings accounts. To open it just click on  "My account" button.
+
+Then go down to Sharing list panel and select users you want to share your projects.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_sharing_list.png" width="60%"/>
+
+To apply the changes click on the submit button.
+
+Note that it is mandatory to fill "Password" and "Password confirmation".
+
+Once the changes are submitted, the users that are in your "sharing list" can order a service linked to your projects.
+
+
+### Sequencing was done in an external site.
 
 
 In case the sequencing was done outside organization, select from the main menu **Services Request**--> **External Sequencing**
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_service_request_external.png" width="60%"/>
+
+The main difference in the form request in the external sequencing is that
 
 The list of services are the same, because we are handling the same portfolio. The only difference with the previous option is that there is no  list about projects. This is normal because there is no information inside iSkyLIMS about these sequencing data, and they must be provided externally.
 
@@ -85,4 +109,4 @@ To order a Counseling request, select from the main menu **Infrastructure Reques
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_infraestructure_services.png" width="60%"/>
 
 
-### Adding users to friend list
+## Confirmation of your request
