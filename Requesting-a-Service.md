@@ -64,6 +64,8 @@ Each user is responsible to keep updated their sharing list.
 
 The list is available through your settings accounts. To open it just click on  "My account" button.
 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_my_account.png" width="40%"/>
+
 Then go down to Sharing list panel and select users you want to share your projects.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_sharing_list.png" width="60%"/>
