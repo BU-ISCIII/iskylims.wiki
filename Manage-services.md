@@ -11,12 +11,12 @@ This means that there is not a field where drylab manager can set the state for 
 ## Updating services
 When a user create a service
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_service_display_info.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_service_display_info_service.png" width="60%"/>
 
 
 ### Adding a resolution
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylab_form_manage_service_resolution.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_manage_service_resolution.png" width="60%"/>
 
 When drylab Manager logged in iSkyLIMS, a list of not completed services and the proposal delivery time is displayed. It is the same information that a normal user can see, but the difference is on the top menu.
 
