@@ -1,22 +1,36 @@
-When drylab Manager logged in iSkyLIMS, he will see a list of the services that are not completed and the proposal delivery time. It is the same information that a normal user can see, but the difference is on the top menu.
+When drylab Manager logged in iSkyLIMS, a list of not completed services and the proposal delivery time is displayed. It is the same information that a normal user can see, but the difference is on the top menu.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylab_manager_main_menu.png" width="60%"/>
 
 
-This feature is only accessible by investigators **within the iSkyLIMS Administration Group**. It provides them with two possible ways to manage the requested services:
+The first option in the top menu will help to manage the services.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylabMenuManageServices.png" width="80%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_manage_services.png" width="60%"/>
+
+There are two available options:
+- Search for a service.
+- List pending services.
+
 
 ### Search service
-This functionality allows a researcher to look up a service. As customary, a folder offers a series of filters that perform an intersection (logical AND) to locate the desired service.
-As an example of the information provided by the service, let’s try service number SRVCNM001
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylabManageServicesSearchServiceQueryForm.png" width="100%"/>
+Drylab Manager can look for services selecting  **MANAGE SERVICES**--> **SEARCH SERVICE** from the top menu.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_search_services.png" width="60%"/>
+
+A form is displayed to look for the services.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_manage_search_services.png" width="60%"/>
+
+Fill the information in the fields form to limit the search results.
+
+
+
 
 
 <br>The information related to the former service is the following:
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylabManageServicesProvidedInfo.png" width="100%"/>
+
 
 * Service requested information: data related to admission, state and dates concerning the resolution delivery.
 * A reminder of the selected requested services within this service request (id).
@@ -31,11 +45,15 @@ Finally, the administrator is offered two choices (allowed actions):
 
 
 The following is the form to produce the (new) resolution.  The investigator will receive the information by email.
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylabManageServicesResolutionForm.png" width="100%"/>
+
+
 
 Evolutions from stage to stage will also be communicated by email to the researcher.
 
 ### Pending services
-Similar to the previous service, pending services offers a summary table collecting the list of pending services by state (recorded queued, in-progress ). It also offers an (exportable) graphical view as a pie chart.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylabManageServicesPendingServicesProvidedInfo.png" width="100%"/>
+Pending services option is a shortcut that allow to drylab manager to have at a glance all services that require his action.
+Drylab Manager can check the pending services selecting  **MANAGE SERVICES**--> **PENDING SERVICE** from the top menu.
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_pending_services.png" width="60%"/>

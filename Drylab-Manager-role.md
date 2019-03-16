@@ -1,5 +1,5 @@
 Drylab manager role is responsible for three main activities :
-- Manage the user Request, from it is created until it is close.
+- Manage the user Request, from a service is created until it is close.
 - Prepare usage statistics.
 - Perform the services requested in the form.
 
