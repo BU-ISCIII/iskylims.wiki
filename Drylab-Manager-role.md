@@ -3,7 +3,7 @@ Drylab manager role is responsible for three main activities :
 - Prepare usage statistics.
 - Perform the services requested in the form.
 
-iSkyLIMS (drylab) will keep track all requested services. Notification emails are sent to users, every time that service is updated by drylab Manager.
+iSkyLIMS (drylab) will keep track all requested services and the emails notification sent to users, every time that service is updated by drylab Manager.
 
 The execution of bio-informatics tools that are needed to provide the output to the user are **outside the scope of iSkyLIMS**.
 
