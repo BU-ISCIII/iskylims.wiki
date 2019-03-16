@@ -22,12 +22,12 @@ When user wants to request a service that are inside the organization portfolio,
 
 When the sequencing was done in the organization then select from the main menu **Services Request**--> **Genomics Unit Sequencing**
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_service_request_genomic.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_menu_service_request_genomic.png" width="60%"/>
 
 The first panel you can see that there is a list with all projects that have been recorded on wetlab for the user.
 
 Select all projects that are requested by the service and fill the information required in other fields.
-![available projects](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_sequencing.png)
+![available projects](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_form_services_request_sequencing.png)
 
 Note that some of these are choice fields that have been defined during the "initial Drylab Settings"
 
@@ -52,7 +52,7 @@ See below  "Adding user to sharing list".
 
 Once you have selected the projects and the information in "Sequencing Data" panel, then you have to click on the service that you want to order.
 
-![avalilable services](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_service_request_aval_services.png)
+![avalilable services](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_form_service_request_aval_services.png)
 
 If you are missing some services, go back to [initial Drylab Settings](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Drylab-settings)
 
@@ -64,11 +64,11 @@ Each user is responsible to keep updated their sharing list.
 
 The list is available through your settings accounts. To open it just click on  "My account" button.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_my_account.png" width="50%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_menu_my_account.png" width="50%"/>
 
 Then go down to Sharing list panel and select users you want to share your projects.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_sharing_list.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_form_sharing_list.png" width="60%"/>
 
 To apply the changes click on the submit button.
 
@@ -82,13 +82,13 @@ Once the changes are submitted, the users that are in your "sharing list" can or
 
 In case the sequencing was done outside organization, select from the main menu **Services Request**--> **External Sequencing**
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_service_request_external.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_menu_service_request_external.png" width="60%"/>
 
 The main difference in the form request in the external sequencing is that project list field has been replace by a text field where define the external Organization where the sequencing was done.
 
 This is Ok, because there is no information inside iSkyLIMS about these sequencing data, and they must be provided externally.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_services_request_seq_data_external.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_form_services_request_seq_data_external.png" width="60%"/>
 
 The list of services are the same, because we are handling the same portfolio.  
 
@@ -100,22 +100,22 @@ Note that you can upload small file to help in the description of your service r
 
 To order a Counseling request, select from the main menu **Counseling Request**
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_counseling_services.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_menu_request_counseling_services.png" width="60%"/>
 
 The Counseling available services are showed to click on the ones you need to order.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_counseling_service.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_form_counseling_service.png" width="60%"/>
 
 
 ## Infrastructure Request
 
 To order a Infrastructure request, select from the main menu **Infrastructure Request**
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_request_infraestructure_services.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_menu_request_infraestructure_services.png" width="60%"/>
 
 The Infrastructure available services are showed to click on the ones you need to order.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_request_infrastructure_services.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServiceRequest/drylab_form_request_infrastructure_services.png" width="60%"/>
 
 ## Confirmation of your request
 
