@@ -16,7 +16,7 @@ There are two available options:
 
 Drylab Manager can look for services selecting  **MANAGE SERVICES**--> **SEARCH SERVICE** from the top menu.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_search_services.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_manage_search_services.png" width="60%"/>
 
 A form is displayed to look for the services.
 
@@ -56,4 +56,4 @@ Pending services option is a shortcut that allow to drylab manager to have at a 
 Drylab Manager can check the pending services selecting  **MANAGE SERVICES**--> **PENDING SERVICE** from the top menu.
 
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_pending_services.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_manage_pending_services.png" width="60%"/>
