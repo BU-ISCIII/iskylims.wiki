@@ -24,9 +24,15 @@ A form is displayed to look for the services.
 
 Fill the information in the fields form to limit the search results.
 
+There are two scenarios as result of your query:
+- There is only  one result that matches.
+- Many services match.
+
+**Displaying one service**
 
 
 
+**Display a list of services**
 
 <br>The information related to the former service is the following:
 
@@ -57,3 +63,6 @@ Drylab Manager can check the pending services selecting  **MANAGE SERVICES**--> 
 
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_menu_manage_pending_services.png" width="60%"/>
+
+
+##  Life cycle of a Requested Service
