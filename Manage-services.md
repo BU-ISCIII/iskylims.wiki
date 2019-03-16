@@ -4,7 +4,7 @@ From the moment that a requested service is created, the service state changes a
 
 This means that there is not a field where drylab manager can set the state for the service that he is working on it, but it changes automatically.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_life_cycle_service.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_life_cycle_service.png" width="50%"/>
 
 
 
