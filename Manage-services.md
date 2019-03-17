@@ -76,7 +76,18 @@ The "In progress" option is the one that drylab Manager will select to tell to u
 The service is now on "In progress" state.
 
 As mention before the drylab Manager, when the service is on "Queued" state, can also select "Add Resolution" button. At this early state of working on the service the main reason to select this option could be because the service is rejected.
- 
+
+For the time that drylab Manager is working on the service he can add new resolution to include some notes that will be sent by email to user.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_services_allowed_actions_in_progress.png" width="60%"/>
+
+When service is completed, the drylab Manager can click on the "delivery" button to close the service.
+
+When selecting it a new form is presented to write the last notes about the service.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_manage_service_resolution.png" width="60%"/>
+
+Again when clicking on the submit button a notification email will be sent to user. 
 
 ## Looking for a service
 When drylab Manager logged in iSkyLIMS, a list of not completed services and the proposal delivery time is displayed. It is the same information that a normal user can see, but the difference is on the top menu.
