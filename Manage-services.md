@@ -2,7 +2,7 @@
 
 Once the service is create by the user,  it moves through different states until the service is done and the output is delivered.
 
-The states will help to identify the present status of the service, identify which services require to work on, and perform statistics.
+The state will help to identify the present status of the service, identify which services require to work on, and perform statistics.
 
 The figure below shows the different states that a service can have.
 
@@ -13,7 +13,7 @@ From the moment that a requested service is created, the service state changes a
 This means that there is not a field where drylab manager can set the state for the service that he is working on it, but it changes automatically.
 
 
-When drylab Manager get the requested service on **Recorded** state he will analyse the request and based on it decides:
+When drylab Manager get the requested service on **Recorded** state he will analyse the request and based on decides to:
 - Accept the service.
 - Reject the service.
 
@@ -33,15 +33,33 @@ Note.- In the present release of iSkyLIMS it is not implemented the change to **
 
 
 ## Updating services
-When a user create a service
+Now that we understand the service life cycle, lets describes how it can be updated in iSkyLIMS.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_service_display_info_service.png" width="60%"/>
+When the drylab Manager gets the service in Recorded state he will see a similar page as showed below.
 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_service_display_info_service.png" width="70%"/>
+
+Inside the **Allowed actions on <Service>** he will click on the "Add Resolution" button.
 
 ### Adding a resolution
 
+When button was clicked the drylab Manager will get a form to write information, as shows in the picture
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_form_manage_service_resolution.png" width="60%"/>
 
+In the form he will write :
+- Estimated resolution date. It is the expected delivery time that the drylab Manager estimates that he can delivery the service.
+- Acronym name, a string that it will help drylab Manager to identify the service.
+- ResolutionAsignedUser. Name of the drylab Manager that will be assigned to the service. This choice field contains all names that are belongs to drylab Manager group.
+- Resolution notes. Information that drylab Manager wants to write.
+
+Once the above information is completed the drylab Manager has to choose if the service is ACCEPTED or REJECTED. By selecting it in the check box. (By default the Accepted service option is selected)
+
+If service is accepted then service is "Queued" state, or if it is rejected it will be in "Rejected" state.
+
+In both cases a notification email will be sent to the user, who request the service, telling him that the service is accepted/rejected and the expected delivery time. 
+
+## Looking for a service
 When drylab Manager logged in iSkyLIMS, a list of not completed services and the proposal delivery time is displayed. It is the same information that a normal user can see, but the difference is on the top menu.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylab_manager_main_menu.png" width="60%"/>
