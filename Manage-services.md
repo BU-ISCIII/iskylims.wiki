@@ -64,11 +64,19 @@ When drylab Manager get the service in "Queued" state, the first action to do is
 
 For doing that the drylab Manager will search the service or use the functionality to see the pending services (described later) for getting the service in iSkyLIMS.
 
-Now on the `Allowed actions on service` pannel there are two possible options:
+Now on the `Allowed actions on service` panel there are two possible options:
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_services_allowed_actions_queued.png" width="60%"/>
 
--
+- Add Resolution
+- In progress
+
+The "In progress" option is the one that drylab Manager will select to tell to user that he will start working on his service. This communication to user will be done automatically by iSkyLIMS by sending a notification email about the change in his service.
+
+The service is now on "In progress" state.
+
+As mention before the drylab Manager, when the service is on "Queued" state, can also select "Add Resolution" button. At this early state of working on the service the main reason to select this option could be because the service is rejected.
+ 
 
 ## Looking for a service
 When drylab Manager logged in iSkyLIMS, a list of not completed services and the proposal delivery time is displayed. It is the same information that a normal user can see, but the difference is on the top menu.
