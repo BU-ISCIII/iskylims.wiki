@@ -1,11 +1,35 @@
 ##  Life cycle of a Requested Service
 
+Once the service is create by the user,  it moves through different states until the service is done and the output is delivered.
+
+The states will help to identify the present status of the service, identify which services require to work on, and perform statistics.
+
+The figure below shows the different states that a service can have.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_life_cycle_service.png" width="50%"/>
+
 From the moment that a requested service is created, the service state changes according to the action done by drylab Manager.
 
 This means that there is not a field where drylab manager can set the state for the service that he is working on it, but it changes automatically.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_life_cycle_service.png" width="50%"/>
 
+When drylab Manager get the requested service on **Recorded** state he will analyse the request and based on it decides:
+- Accept the service.
+- Reject the service.
+
+A service can be rejected because the additional notes, describes a service that is not supported on the organization, deadline too short or for any other reason.
+
+If service is accepted then the state will change to **Queued**
+
+A service in **Queued** state means that it is accepted but there is no drylab Manager that is working on it.
+
+When a drylab Manager starts working on the service the state will change to **In progress**
+
+During **In progress** state, drylab Manager will use his bioinformatic competence to select the software tools to provide the output.
+
+When job is done output will be delivered to user and service state will be in **Delivered**
+
+Note.- In the present release of iSkyLIMS it is not implemented the change to **Archived** state.
 
 
 ## Updating services
