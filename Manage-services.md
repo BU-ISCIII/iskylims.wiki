@@ -59,6 +59,17 @@ If service is accepted then service is "Queued" state, or if it is rejected it w
 
 In both cases a notification email will be sent to the user, who request the service, telling him that the service is accepted/rejected and the expected delivery time.
 
+### Working on the service
+When drylab Manager get the service in "Queued" state, the first action to do is to tell user that his service is going to be handled.  
+
+For doing that the drylab Manager will search the service or use the functionality to see the pending services (described later) for getting the service in iSkyLIMS.
+
+Now on the `Allowed actions on service` pannel there are two possible options:
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_services_allowed_actions_queued.png" width="60%"/>
+
+-
+
 ## Looking for a service
 When drylab Manager logged in iSkyLIMS, a list of not completed services and the proposal delivery time is displayed. It is the same information that a normal user can see, but the difference is on the top menu.
 
