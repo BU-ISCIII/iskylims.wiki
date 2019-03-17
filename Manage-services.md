@@ -39,7 +39,7 @@ When the drylab Manager gets the service in Recorded state he will see a similar
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabManageServices/drylab_manage_service_display_info_service.png" width="70%"/>
 
-Inside the **Allowed actions on <Service>** he will click on the "Add Resolution" button.
+Inside the **Allowed actions on `<Service>`** he will click on the "Add Resolution" button.
 
 ### Adding a resolution
 
@@ -57,7 +57,7 @@ Once the above information is completed the drylab Manager has to choose if the 
 
 If service is accepted then service is "Queued" state, or if it is rejected it will be in "Rejected" state.
 
-In both cases a notification email will be sent to the user, who request the service, telling him that the service is accepted/rejected and the expected delivery time. 
+In both cases a notification email will be sent to the user, who request the service, telling him that the service is accepted/rejected and the expected delivery time.
 
 ## Looking for a service
 When drylab Manager logged in iSkyLIMS, a list of not completed services and the proposal delivery time is displayed. It is the same information that a normal user can see, but the difference is on the top menu.
