@@ -12,6 +12,14 @@ Now these services will be available, for user to order them.
 
 ---
 
+---
+
+**IMPORTANT**
+
+For detailed information for Service Management  [click here](https://github.com/BU-ISCIII/BU-ISCIII/wiki/Service-management)
+
+---
+
 
 ## Service Request
 When user wants to request a service that are inside the organization portfolio, there are two options:
