@@ -100,6 +100,8 @@ Now the following graphics this information is split in months, to see  peaks an
 The following graphics split the services on the level 2 and level 3, according you defined them, when creating in the initial settings.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_2.png" width="50%"/>
+
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_3.png" width="50%"/>
 
 
