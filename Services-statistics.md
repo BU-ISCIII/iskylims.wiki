@@ -70,6 +70,7 @@ When selecting the service requested option the following form will be displayed
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_form_services_statistics_request.png" width="60%"/>
 
 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_number_request.png" width="60%"/>
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_status.png" width="60%"/>
 
