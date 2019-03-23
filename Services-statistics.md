@@ -71,20 +71,29 @@ When selecting the service requested option the following form will be displayed
 
 Fill in the form fields the dates from you want the services statistics and click on the submit button
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_number_request.png" width="60%"/>
-
 The first graphic (on left side) displays the service numbers that for each user has requested. Only the users that have requested a service during the period of time define in the form are presented.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_status.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_number_request.png" width="60%"/>
+
+It is interesting to know which area is more demanded, to check if the existing pipeline for delivering the service requires to be updated/automated to reduce the delivery time to user.
 
 On the right side a pie graphic shows the states of the services in percentage.
 
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_status.png" width="60%"/>
+
+ Below the services statistics, classified by area, are displayed.
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_area.png" width="60%"/>
+
+The previous graphics show the services requested grouped for the period of time.
+
+Now the following graphics this information is split in months, to see  peaks and valleys to help your organization to dimension the enough resources to provide the services in short time.
 
 
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_center.png" width="60%"/>
 
+The following graphics present the information
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_requested_services.png" width="60%"/>
 
