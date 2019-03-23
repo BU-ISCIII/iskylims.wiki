@@ -49,7 +49,7 @@ Then the two last graphics tell you which services are requested and the number 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_user_number_services.png" width="80%"/>
 
 
-And the number of services that it was requested per drylab_services_statistics_user_services_per_month
+And the number of services that it was requested per month
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_user_services_per_month.png" width="80%"/>
 
 ## Services Requested
@@ -57,4 +57,52 @@ Drylab Manager can get Statistics for the requested services by selecting in the
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_menu_service_statistics_per_service.png" width="60%"/>
 
+---
+
+Under this page you will find different graphics that show the number of requested services, classified by center and by area.
+
+Be aware that this information is fetched from the user profile. Be sure that this information is updated in each user profile.
+
+---
+
+When selecting the service requested option the following form will be displayed.
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_form_services_statistics_request.png" width="60%"/>
+
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_status.png" width="60%"/>
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_area.png" width="60%"/>
+
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_center.png" width="60%"/>
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_requested_services.png" width="60%"/>
+
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_2.png" width="60%"/>
+
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_3.png" width="60%"/>
+
+
+## Samples processed
+
+---
+
+This functionality is not available yet in this release of iSkyLIMS.
+
+---
+
+## Statistics for delivery time
+
+---
+
+This functionality is not available yet in this release of iSkyLIMS.
+
+---
