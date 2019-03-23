@@ -69,11 +69,15 @@ When selecting the service requested option the following form will be displayed
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_form_services_statistics_request.png" width="60%"/>
 
+Fill in the form fields the dates from you want the services statistics and click on the submit button
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_number_request.png" width="60%"/>
 
+The first graphic (on left side) displays the service numbers that for each user has requested. Only the users that have requested a service during the period of time define in the form are presented.
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_status.png" width="60%"/>
 
+On the right side a pie graphic shows the states of the services in percentage.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_area.png" width="60%"/>
 
