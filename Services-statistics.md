@@ -85,24 +85,22 @@ On the right side a pie graphic shows the states of the services in percentage.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_area.png" width="60%"/>
 
+
+The following graphics present the services by the Requested Center.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_center.png" width="80%"/>
+
+
 The previous graphics show the services requested grouped for the period of time.
 
 Now the following graphics this information is split in months, to see  peaks and valleys to help your organization to dimension the enough resources to provide the services in short time.
 
-
-
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_per_center.png" width="60%"/>
-
-The following graphics present the information
-
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_requested_services.png" width="60%"/>
 
+The following graphics split the services on the level 2 and level 3, according you defined them, when creating in the initial settings.
 
-
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_2.png" width="60%"/>
-
-
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_3.png" width="60%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_2.png" width="50%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_level_3.png" width="50%"/>
 
 
 ## Samples processed
