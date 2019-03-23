@@ -38,11 +38,9 @@ You can get more information, of a specific service, by clicking on the resoluti
 
 ---
 
-Below this table two information is showed
+Below this table two information is showed on the left side you can see what is the media calculation for delivering the services described in the table above.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/drylabServicesStatistics/drylab_services_statistics_user_percentage.png" width="80%"/>
-
-On the left side you can see what is the media calculation for delivering the services described in the table above.
 
 On the right side a graphic pie represent the services percentage  per state, (Delivered, In progress, Recorded and Queued)
 
