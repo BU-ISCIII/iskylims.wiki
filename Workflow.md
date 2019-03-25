@@ -35,8 +35,12 @@ After the run is created in iSkyLIMS, the wetlab Manager has to download the run
 ## Workflow for MiSeq run
 The following picture shows a summary of these steps for a MiSeq run.
 
+---
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/workflow_miseq.png" width="70%"/>
+
+---
 
 As you can see less steps are needed for a MiSeq run. This is because this sequencer create by itself, then it not requires any action from Investigator for this.
 
-Once the Investigator prepare the samples an start the process in illumina MiSeq sequencer, all the steps will be done automatically. 
+Once the Investigator prepare the samples an start the process in illumina MiSeq sequencer, all the steps will be done automatically.
