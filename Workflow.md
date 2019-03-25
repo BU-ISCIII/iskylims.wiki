@@ -1,8 +1,9 @@
 When the investigator starts the sample preparation in the lab, until the information is displayed on the iSkyLIMS the run is going through several steps.
 
+## Workflow for NextSeq run
 The following picture shows a summary of these steps for a NextSeq run.
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/workflow_nextseq.png" width="90%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/workflow_nextseq.png" width="60%"/>
 
 ### Sample preparation
 During this phase the investigator is responsible to prepare the samples, the used library kits.
@@ -16,7 +17,26 @@ Check the [Investigator role](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Investi
 
 When saving the sample sheet file the investigator will delivery it to the wetlab Manager
 
-###
+### Create run in iSkyLIMS
+This is the first action for wetlab Manager. He will open iSkyLIMS and selecting the `Run Preparation` option from the menu, he will upload the Sample Sheet created by the investigator.
+
+After the run is created in iSkyLIMS, the wetlab Manager has to download the run file that will be used to create the run in illumina BaseSpace.
+
+### Upload file into illumina BaseSpace
 
 
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/workflow_miseq.png" width="90%"/>
+### Amplification in illumina sequencer
+
+### Files dumped to external system
+
+### Background activity in iSkyLIMS
+
+
+## Workflow for MiSeq run
+The following picture shows a summary of these steps for a MiSeq run.
+
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/workflow_miseq.png" width="70%"/>
+
+As you can see less steps are needed for a MiSeq run. This is because this sequencer create by itself, then it not requires any action from Investigator for this.
+
+Once the Investigator prepare the samples an start the process in illumina MiSeq sequencer, all the steps will be done automatically. 
