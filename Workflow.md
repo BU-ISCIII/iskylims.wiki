@@ -31,10 +31,13 @@ After the run is created in iSkyLIMS, the wetlab Manager has to download the run
 
 ### Amplification in illumina sequencer
 
+
 ### Files dumped to external system
+When the Amplification process ends in the sequencer, it will send all output files towards to external storage.
 
 ### Background activity in iSkyLIMS
-
+iSkyLIMS is checking a regularly bases if there are new run folders on the external storage server.
+When one is detected it will start the process to get some of them to fetch the necessary information and store the processed data into database.  
 
 ## Workflow for MiSeq run
 The following picture shows a summary of these steps for a MiSeq run.
