@@ -3,7 +3,11 @@ When the investigator starts the sample preparation in the lab, until the inform
 ## Workflow for NextSeq run
 The following picture shows a summary of these steps for a NextSeq run.
 
+---
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/workflow_nextseq.png" width="60%"/>
+
+---
 
 ### Sample preparation
 During this phase the investigator is responsible to prepare the samples, the used library kits.
