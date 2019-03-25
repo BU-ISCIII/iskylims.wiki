@@ -49,7 +49,7 @@ More information about the indexes can be found at [Illumina Experiment Manager 
 **NOTE**
 You can find these files after you installed IEM on your laptop under 
 
-C:\Program Files (x86)\Illumina\Illumina Experiment Manager\IndexKits directory
+`C:\Program Files (x86)\Illumina\Illumina Experiment Manager\IndexKits directory`
 
 As an example use the following link to download [Nextera2_XT_Index_Kit](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideWetlab/wetlabRunPreparation/Nextera2_XT_Index_Kit(24_Indexes_96_Samples).txt) index file
 
