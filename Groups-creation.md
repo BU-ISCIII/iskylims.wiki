@@ -2,6 +2,8 @@ There are **two groups** that must be created on iSkyLIMS.
 
 To create these groups write "http://localhost/admin/" in your navigator.
 
+Use the admin login credentials that you defined in the previous step, when defining the Django administrator user.
+
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/admin_add_groups.png" width="50%"/>
 
 Click on "Add" icon to add a new group.
