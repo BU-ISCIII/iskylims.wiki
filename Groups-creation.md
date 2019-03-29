@@ -1,4 +1,4 @@
-There are two groups that must be created on iSkyLIMS.
+There are **two groups** that must be created on iSkyLIMS.
 
 To create these groups write "http://localhost/admin/" in your navigator.
 
@@ -22,4 +22,4 @@ Admin_iSkyLIMS is not configurable in drylab_config yet, on the current version.
 
 The second group you need to create, on the same way, is the group for the Wetlab Manager. 
 
-It is not mandatory to name this group in a special way. You can chose "WetlabManager" or any name that fix better in your organization, but the name that you set here must be the same as in the wetlab configuration file. See to name it  
+It is not mandatory to name this group in a special way. You can chose "WetlabManager" or any name that fix better in your organization, but the name that you set here must be the same as in the wetlab configuration file. See [Wetlab-settings](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Wetlab-settings) to set the name.  
