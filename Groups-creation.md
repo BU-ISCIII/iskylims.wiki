@@ -10,7 +10,16 @@ Write in the Name field `Admin_iSkyLIMS` and then click on the "SAVE" button. Yo
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/admin_form_create_group.png" width="60%"/>
 
-The "Admin_iSkyLIMS" Fill all the information in the user form and then click on the "SAVE" button
+The "Admin_iSkyLIMS" group is used for admin the services at Drylab.
 
-Admin_iSkyLIMS (NOT configurable in drylab_config)
-              WetlabManager (configurable in wetlab_config)
+---
+
+**IMPORTANT**
+
+Admin_iSkyLIMS is not configurable in drylab_config yet, on the current version. Keep the value "Admin_iSkyLIMS" as it is.
+
+---
+
+The second group you need to create, on the same way, is the group for the Wetlab Manager. 
+
+It is not mandatory to name this group in a special way. You can chose "WetlabManager" or any name that fix better in your organization, but the name that you set here must be the same as in the wetlab configuration file. See to name it  
