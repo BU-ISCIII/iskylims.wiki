@@ -35,10 +35,12 @@ To assign the user you have again to type in your Navigator `http://localhost/ad
 
 Click on User link to get all the user defined on iSkyLIMS.
 
-Find the user that has to have the admin_iSkyLIMS and click on the name to get user account information.
+Find the user that has to have the admin_iSkyLIMS and click on the name to get user account information and scroll down to find the Permission panel.
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/admin_assign_groups.png" width="40%"/>
 
-Scroll down to find the Permission panel, 
+Select the **admin_iSkyLIMS** and click on the small right arrow to move this group to the list of "Chosen group".
 
----
+Then click on Save button to apply the change.
+
+Now select the user that is the wetlabManager and repeat the previous procedure but now selecting from the "Available Groups" the **wetlabManager**.
