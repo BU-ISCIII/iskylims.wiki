@@ -12,6 +12,7 @@
    - [[Known issues]]
 - [[Initial Settings]]
    - [[Users creation]]
+   - [[Groups creation]]
    - [[Wetlab settings]]
    - [[Drylab settings]]
 - [[Moving to production]]
