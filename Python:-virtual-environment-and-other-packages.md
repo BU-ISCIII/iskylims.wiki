@@ -48,7 +48,7 @@ pysmb (1.1.22)
 weasyPrint (0.42.3)
 zinnia-wysiwyg-wymeditor (1.2)
 ```
-_For the sake of confort, you can install them in just one pass: just type:_
+_You can install all these python packets in a single command by downloading the [pythonPackagesRequired.txt](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/conf/pythonPackagesRequired.txt)file and typing:_
 ```Bash
 pip install -r conf/pythonPackagesRequired.txt
 ```
