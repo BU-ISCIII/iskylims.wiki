@@ -1,3 +1,4 @@
+To have a LIMS is a must in an organization that 
 ## Objectives
 The main scopes for iSkyLIMS are the following:
 * Provide a friendly environment to handles the daily work in Wetlab and Drylab activities.
