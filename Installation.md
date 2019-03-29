@@ -1,7 +1,7 @@
-## Environment used for iSkyLIMS
-The iSkyLIMS has been installed on **CentOS 6.9**. 
+Our version of iSkyLIMS has been installed on **CentOS 6.9**. 
 
-Keep in mind that some commands/parameters used during the installation procedure, could change if you are using different Linux distribution. 
+To help you we have also set the commands for an Ubuntu 16.04 distribution.
+Keep in mind that some commands/parameters used during the installation procedure, could change if you are using different Linux distributions as mention above. 
 
 CentOS 6.9 uses by default the **Apache 2.2 version**. There are some differences in the configuration settings when using Apache version 2.4 or higher. Check the documentation information for your current release for the right settings.
  
