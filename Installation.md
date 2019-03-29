@@ -5,7 +5,7 @@ Keep in mind that some commands/parameters used during the installation procedur
 
 CentOS 6.9 uses by default the **Apache 2.2 version**. There are some differences in the configuration settings when using Apache version 2.4 or higher. Check the documentation information for your current release for the right settings.
  
-iSkyLIMS uses **Django 2.0** . In case you have an older version, click on the following link  [Upgrading Django to a newer version](https://docs.djangoproject.com/en/2.0/howto/upgrade-version/) to get the latest version
+iSkyLIMS uses **Django 2.0** . In case you want to install the latest version, check Django release note to check the compatibility between both versions.
 
 **Python 3.6.1** is used by iSkyLIMS. 
 
