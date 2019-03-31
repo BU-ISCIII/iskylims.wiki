@@ -1,12 +1,13 @@
 In the following page we will guide how to install iSkyLIMS on your system.
 
 The main installation steps are:
-- Linux 
-- MariaDB
-- Python
-- iSkyLIMS
-- Configuration
-- Apache
+- Environment preparation by installing:
+  - Install additional Linux packages
+  - Install MariaDB
+  - Python
+- Clone iSkyLIMS from github
+- Customize the main settings of iSkyLIMS
+- Configure Apache
 
 
 Note that : 
