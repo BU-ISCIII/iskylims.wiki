@@ -10,7 +10,7 @@ The main installation steps are:
 - Configure Apache
 
 
-Note that : 
+**Note that : **
 
 Our version of iSkyLIMS has been installed on **CentOS 6.9**. 
 
