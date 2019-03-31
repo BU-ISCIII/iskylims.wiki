@@ -4,7 +4,7 @@ The main installation steps are:
 - Environment preparation by installing:
   - Install additional Linux packages
   - Install MariaDB
-  - Python
+  - Virtual environment of Python for iSkyLIMS 
 - Clone iSkyLIMS from github
 - Customize the main settings of iSkyLIMS
 - Configure Apache
