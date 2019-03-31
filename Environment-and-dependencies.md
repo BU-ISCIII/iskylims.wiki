@@ -1,7 +1,4 @@
 
-```
-**NOTE:** If all the commands are executed by root and apache, bioinfo group might not be needed, but ownership of the application processes must be checked in order to avoid possible permission errors.
-
 ## Dependencies installation
 In order to install the iSkyLIMS environment the following packages for the management of databases (mariaDB) and programming (Python) are needed:
 ### MySQL: mariaDB
