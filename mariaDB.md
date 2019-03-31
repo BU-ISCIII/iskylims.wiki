@@ -35,7 +35,7 @@ sudo apt update
 sudo apt install mariadb-server mariadb-client libmariadb-dev libmariadbclient-dev libmariadbd-dev
 ```
 
-### Start service ‘mysql’
+### Start database service
 Start the MySQL service by typing:
 ```Bash
 sudo /etc/init.d/mysql start
