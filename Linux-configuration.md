@@ -27,17 +27,17 @@ Move to the next step _Create django User_ if the packages mention above are alr
 
 Create user ‘django’ and group ‘bioinfo’.
 ```Bash
-useradd django
-groupadd bioinfo
+sudo useradd django
+sudo groupadd bioinfo
 ```
 Add django and apache user to bioinfo group.
 For CentOS users:
 ```Bash
-usermod -a -G bioinfo django
-usermod -a -G bioinfo apache
+sudo usermod -a -G bioinfo django
+sudo usermod -a -G bioinfo apache
 ```
 For Ubuntu users:
 ```
-usermod -a -G bioinfo django
-usermod -a -G bioinfo www-data
+sudo usermod -a -G bioinfo django
+sudo usermod -a -G bioinfo www-data
 ```
