@@ -5,7 +5,6 @@
    - [[mariaDB]]
    - [[Python]]
    - [[Basic packages for compiling]]
-
    - [[Environment and dependencies]]
    - [[Project creation]]
    - [[Python: virtual environment and other packages]]
