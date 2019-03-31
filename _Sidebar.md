@@ -4,7 +4,6 @@
    - [[Linux configuration]]
    - [[mariaDB]]
    - [[Python]]
-   - [[Environment and dependencies]]
    - [[Project creation]]
    - [[Python: virtual environment and other packages]]
    - [[Permission settings]]
