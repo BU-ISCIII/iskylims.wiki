@@ -34,6 +34,15 @@ sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] http://mirrors.up.pt/pub
 sudo apt update
 sudo apt install mariadb-server mariadb-client libmariadb-dev libmariadbclient-dev libmariadbd-dev
 ```
+---
+
+**IMPORTANT**
+
+When installing MariaDB software, it will prompt for setting the root password. 
+
+**For security reason** you must define it. 
+
+---
 
 ### Start database service
 Start the MySQL service by typing:
@@ -44,8 +53,10 @@ sudo /etc/init.d/mysql start
 ```Bash
 mysql_secure_installation
 ```
-Firstly, the script asks for the current password of the super user of mariaDB (“Enter current password for root (enter for none):”
-Since no one has been introduced so far, just press “enter”. Then, answer “y” to the next questions and for the one demanding the root password, type the password you choose.
+Enter the root password, you defined before.
+
+Type “y” for all questions.
+
 
 Next step involves the definition of the django user in the database of mariaDB. To do so the following steps will be performed:
 ```Bash
