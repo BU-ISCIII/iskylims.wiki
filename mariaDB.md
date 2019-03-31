@@ -1,4 +1,6 @@
-### MySQL: mariaDB
+iSkyLIMS uses MySQL/mariaDB as database to store all information. 
+
+### MySQL: mariaDB installation
 Editing the next file is required to install mariaDB. 
 ```Bash
 vim /etc/yum.repos.d/mariadb.repo
@@ -6,7 +8,7 @@ vim /etc/yum.repos.d/mariadb.repo
 Add the following lines:
 ```
 ## Add content to file. IMP:  
-#Installed version 10.1 version because bug with mysqlclient 
+#Installed version: 10.1 version because bug with mysqlclient 
 # (python) bug compilation (cannot find -lmariadb)
 # MariaDB 10.1 CentOS repository list - created 2018-02-06 03:42 UTC
 # http://downloads.mariadb.org/mariadb/repositories/
@@ -16,12 +18,12 @@ baseurl = http://yum.mariadb.org/10.1/centos6-amd64
 gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
 gpgcheck=1
 ```
-Install mariaDB:
-For Centos:
+
+**For Centos:**
 ```Bash
 yum install MariaDB-server MariaDB-client MariaDB-devel 
 ```
-For Ubuntu:
+**For Ubuntu:**
 ```Bash
 apt-get install software-properties-common
 apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
@@ -30,7 +32,7 @@ apt update
 apt install mariadb-server mariadb-client libmariadb-dev libmariadbclient-dev libmariadbd-dev
 ```
 
-Start service ‘mysql’:
+### Start service ‘mysql’:
 ```Bash
 /etc/init.d/mysql start
 ```
@@ -51,9 +53,9 @@ CREATE USER 'django'@'localhost' IDENTIFIED BY '<chosen-password>'; -- as an exa
 
 GRANT ALL PRIVILEGES ON * . * TO 'django'@'localhost';
 ```
-Finally, let’s define the iSkyLIMS database:
+### Create iSkyLIMS database:
 ```SQL
 CREATE DATABASE iSkyLIMS;
-# The next command is recommended as may or may not be needed depending on the installation.
+# The next command is recommended to execute, to avoid error when trying to store specials characters like accents in database.
 ALTER DATABASE `iSkyLIMS` CHARACTER SET utf8;
 ```
