@@ -31,12 +31,13 @@ sudo useradd django
 sudo groupadd bioinfo
 ```
 Add django and apache user to bioinfo group.
-For CentOS users:
+
+**For CentOS** :
 ```Bash
 sudo usermod -a -G bioinfo django
 sudo usermod -a -G bioinfo apache
 ```
-For Ubuntu users:
+**For Ubuntu** :
 ```
 sudo usermod -a -G bioinfo django
 sudo usermod -a -G bioinfo www-data
