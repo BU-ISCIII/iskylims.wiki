@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Introduction]]
 - [[Installation]]
-   - [[Linux additional packages]]
+   - [[Linux configuration]]
    - [[mariaDB]]
    - [[Python]]
    - [[Basic packages for compiling]]
