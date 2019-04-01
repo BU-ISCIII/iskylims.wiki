@@ -13,7 +13,7 @@ Open a shell to execute the following commands:
 ```Bash
 yum groupinstall “Development tools”
 yum install zlib-devel bzip2-devel sqlite sqlite-devel openssl-devel
-yum install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget
+yum install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget gnuplot
 ```
 
 **For Ubuntu** :
@@ -21,7 +21,7 @@ yum install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget
 apt-get update
 apt-get install build-essential  
 apt-get install libghc-zlib-dev libbz2-dev sqlite3 libsqlite3-dev libssl1.0-dev
-apt-get install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget
+apt-get install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget gnuplot
 ```
 
 Move to the next step _Create django User_ if the packages mention above are already installed in your system.
