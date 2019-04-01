@@ -8,20 +8,18 @@ django-admin startproject iSkyLIMS .
 
 (SECRET_KEY has been generated and it is stored in /srv/iSkyLIMS/iSkyLIMS/settings.py. Write down your **SECRET_KEY** because you will need it later)
  
-### Preset configuration files
+### iSkyLIMS configuration files
 
-
-```
 To help you in the configuration process, a set of configuration files were defined. Yo can found on /srv/iSkyLIMS/conf directory.
 
-2. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
+Copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
 ```Bash
 cp /srv/iSkyLIMS/conf/settings.py /srv/iSkyLIMS/iSkyLIMS/
 cp /srv/iSkyLIMS/conf/urls.py /srv/iSkyLIMS/iSkyLIMS/
 ```
 
 
-3. copy configuration files ‘**index_file**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/documents/wetlab/’
+Copy configuration files ‘**index_file**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/documents/wetlab/’
 ```Bash
 cp /srv/iSkyLIMS/conf/index_file /srv/iSkyLIMS/documents/wetlab/
 ```
