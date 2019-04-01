@@ -1,11 +1,8 @@
 
-## Custom settings in config file 'settings.py'
-### Settings.py description
-'settings.py' file is the main configuration for iSkyIMS. 
+## Custom settings in 'settings.py' config file
+The main file configuration for iSkyIMS is 'settings.py', which contains information about the database, applications, middleware, media and static folders, etc, that are needed it to run iSkyLIMS.
 
-It contains information about the database, applications, middleware, media and static folders, etc, that are needed it to run iSkyLIMS.
-
-We provide a functional configuration, that you can tune to fix your system by editing the file:
+We provide a functional configuration, but you can tune it to fix your system by editing the file:
 
 ```Bash
 vim /srv/iSkyLIMS/iSkyLIMS/settings.py
