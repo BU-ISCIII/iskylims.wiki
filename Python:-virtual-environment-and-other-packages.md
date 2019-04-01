@@ -1,5 +1,5 @@
-### Installation of Python virtual environment
-A virtual environment where to execute Python3 will be created to allow us the execution of Python version 3 without impacting the current Python version.
+### Python virtual environment installation
+Creation of a virtual environment is recommended to execute iSkyLIMS without impacting your current Python version/configuration.
 
 **For CentOS**:
 ```Bash
@@ -11,7 +11,7 @@ cd /opt/python/3.6.4/bin
 pip3 install virtualenv 
 ```
 
-Let’s create the virtual environment where iSkyLIMS will be executed.
+Once the virtual environment software is installed you need to activate it.
 
 **For CentOS**:
 ```Bash
