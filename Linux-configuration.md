@@ -24,7 +24,17 @@ apt-get install libghc-zlib-dev libbz2-dev sqlite3 libsqlite3-dev libssl1.0-dev
 apt-get install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget gnuplot
 ```
 
-Move to the next step _Create django User_ if the packages mention above are already installed in your system.
+### Interop Installation
+Download and install binaries corresponding to [InterOp Illumina software](https://github.com/Illumina/interop/).
+```Bash
+cd /opt
+
+wget https://github.com/Illumina/interop/releases/download/v1.1.4/InterOp-1.1.4-Linux-GNU.tar.gz
+
+tar -xvf  InterOp-1.1.4-Linux-GNU.tar.gz
+ln -s InterOp-1.1.4-Linux-GNU interop
+```
+
 
 ### Create django User 
 
