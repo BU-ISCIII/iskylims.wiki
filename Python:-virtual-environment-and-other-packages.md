@@ -10,11 +10,7 @@ django-admin startproject iSkyLIMS .
  
 ### Preset configuration files
 
-Create the following directories: 
-```Bash
-cd /srv/iSkyLIMS
-mkdir -p documents/wetlab/BaseSpaceMigrationFiles
-mkdir -p documents/wetlab/tmp/recorded
+
 ```
 To help you in the configuration process, a set of configuration files were defined. Yo can found on /srv/iSkyLIMS/conf directory.
 
