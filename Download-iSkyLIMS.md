@@ -1,4 +1,3 @@
-## Generation of the django project
 Let´s first create the django project.
 
 ```Bash
