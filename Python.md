@@ -7,7 +7,7 @@ To install this version you needs to download the source code of this version fr
 
 The following steps must be performed:
 
-Download of Python version 3.6.4
+Download Python version 3.6.4
 ```Bash
 cd /opt
 mkdir -p python/3.6.4
@@ -15,14 +15,14 @@ wget https://www.python.org/ftp/python/3.6.4/Python-3.6.4.tgz
 tar -xvf Python-3.6.4.tgz
 cd Python-3.6.4
 ```
-Installation of Python
+Python Installation
 
 ```Bash
 # Install without overriding previous python version
 ./configure --enable-shared --prefix=/opt/python/3.6.4
 make install
 ```
-Once the new version of Python installed, the library has to be added to the path.
+Once the new version of Python installed, add the library to the path.
 ```Bash
 # Add library path to system library environment.
 # A new line with: /opt/python/3.6.4/lib
