@@ -28,3 +28,10 @@ a) **in the development phase**: django development server ("runserver") fetch t
 
 b) **in the production phase**: as you will see in the [Apache](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Apache) section, django "collectstatus" fetches all of the modules static files and let them ready under /srv/iSkyLIMS/static. Just one instance of the common files is created (under (/srv/iSkyLIMS/static/iSkyLIMS_common_static))
 
+### Document Directory
+Create the document folder to save all documents that needs to be handled by iSkyLIMS
+```Bash
+mkdir -p /srv/iSkyLIMS/documents/wetlab
+mkdir -p /srv/iSkyLIMS/documents/drylab
+
+```
