@@ -5,7 +5,7 @@ iSkyLIMS uses MySQL/mariaDB as database to store all information.
 
 Edit the next file to add mariaDB repository. 
 ```Bash
-sudo vim /etc/yum.repos.d/mariadb.repo
+vim /etc/yum.repos.d/mariadb.repo
 ```
 Add the following lines:
 ```
@@ -23,16 +23,16 @@ gpgcheck=1
 Once the repository path is added, install mariaDB using yum
 
 ```Bash
-sudo yum install MariaDB-server MariaDB-client MariaDB-devel 
+yum install MariaDB-server MariaDB-client MariaDB-devel 
 ```
 
 **For Ubuntu:**
 ```Bash
-sudo apt-get install software-properties-common
-sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
-sudo add-apt-repository 'deb [arch=amd64,arm64,ppc64el] http://mirrors.up.pt/pub/mariadb/repo/10.1/ubuntu bionic main'
-sudo apt update
-sudo apt install mariadb-server mariadb-client libmariadb-dev libmariadbclient-dev libmariadbd-dev
+apt-get install software-properties-common
+apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
+add-apt-repository 'deb [arch=amd64,arm64,ppc64el] http://mirrors.up.pt/pub/mariadb/repo/10.1/ubuntu bionic main'
+apt update
+apt install mariadb-server mariadb-client libmariadb-dev libmariadbclient-dev libmariadbd-dev
 ```
 ---
 
@@ -47,7 +47,7 @@ When installing MariaDB software, it will prompt for setting the root password.
 ### Start database service
 Start the MySQL service by typing:
 ```Bash
-sudo /etc/init.d/mysql start
+/etc/init.d/mysql start
 ```
 ### Configure mysql
 ```Bash
