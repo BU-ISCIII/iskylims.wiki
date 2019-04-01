@@ -1,19 +1,4 @@
 
-### Interop Installation
-Download and install binaries corresponding to [InterOp Illumina software](https://github.com/Illumina/interop/).
-```Bash
-cd /opt
-
-wget https://github.com/Illumina/interop/releases/download/v1.1.4/InterOp-1.1.4-Linux-GNU.tar.gz
-
-tar -xvf  InterOp-1.1.4-Linux-GNU.tar.gz
-ln -s InterOp-1.1.4-Linux-GNU interop
-```
-Add interop to your PATH variable:
-```Bash
-ln -s /opt/interop/bin/* /usr/bin
-```
-
 ### Create iSkyLIMS project inside Django  (pay attention to the final dot!)
 ```Bash
 cd /srv/iSkyLIMS
