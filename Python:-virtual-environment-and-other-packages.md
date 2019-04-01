@@ -1,5 +1,5 @@
 ### Python virtual environment installation
-Creation of a virtual environment is recommended to execute iSkyLIMS without impacting your current Python version/configuration.
+Create a virtual environment to execute iSkyLIMS without impacting on your current Python version/configuration.
 
 **For CentOS**:
 ```Bash
@@ -23,14 +23,15 @@ cd /srv/iSkyLIMS
 cd /srv/iSkyLIMS
 virtualenv --python=/usr/bin/python3 virtualenv
 ```
-### Installation packets on Virtual environment
+### Packets installation on Virtual environment
 To step into Python virtual environment, type:
 ```Bash
 source virtualenv/bin/activate
 ```
 
 
-_Install the required python packets by downloading the [pythonPackagesRequired.txt](https://github.com/BU-ISCIII/iSkyLIMS/blob/master/conf/pythonPackagesRequired.txt) file and typing:_
+_Install the required python packets executing the file which contains the packet list to be installed
+ and type:_
 ```Bash
 pip install -r conf/pythonPackagesRequired.txt
 ```
