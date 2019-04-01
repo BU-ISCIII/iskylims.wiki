@@ -1,3 +1,12 @@
+### Create the following directories:
+Create these folder to store the sample sheet files and the tmp folder for saving temporary the sample sheet that will be copy on the remote samba server.
+
+```Bash
+cd /srv/iSkyLIMS
+mkdir -p documents/wetlab/BaseSpaceMigrationFiles
+mkdir -p documents/wetlab/tmp/recorded
+
+## Config file for Wetlab
 A configuration file has been created to define the settings without the needs to modify the code. To customize iSkyLIMS wetlab to your organization you need to edit the file wetlab_config.py to define your settings.
 
 Config file has many settings that you do not need to modify. They are in the file to avoid the hardcode settings inside the code and having in mind that if illumina changes the format of the files, can be modified without changing the code. 
