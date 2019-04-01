@@ -5,6 +5,7 @@ Create these folder to store the sample sheet files and the tmp folder for savin
 cd /srv/iSkyLIMS
 mkdir -p documents/wetlab/BaseSpaceMigrationFiles
 mkdir -p documents/wetlab/tmp/recorded
+```
 
 ## Config file for Wetlab
 A configuration file has been created to define the settings without the needs to modify the code. To customize iSkyLIMS wetlab to your organization you need to edit the file wetlab_config.py to define your settings.
