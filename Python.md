@@ -35,5 +35,5 @@ ldconfig
 
 In case you use Ubuntu this gets lot easier:
 ```Bash
-apt install python3 python3-pip
+apt-get install python3 python3-pip
 ```
