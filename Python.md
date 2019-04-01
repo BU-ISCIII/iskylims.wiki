@@ -1,6 +1,12 @@
 ### Installation of Python
-CentOS 6.9 uses Python version 2.6.6. However, iSkyLIMS has been developed for Python version 3.
-As a result, version 3.6.4 is required for iSkyLIMS to work. This new version we are going to install will not delete the existing version in the virtual machine: both will be available. To accomplish this, the following steps must be performed:
+**For CentOS**
+
+CentOS 6.9 uses Python version 2.6.6. However, iSkyLIMS has been developed for Python version 3.6.4 .
+
+To install this version you needs to download the source code of this version from python repository and compile it.
+
+The following steps must be performed:
+
 Download of Python version 3.6.4
 ```Bash
 cd /opt
@@ -24,6 +30,9 @@ vim /etc/ld.so.conf
 # To activate execute
 ldconfig
 ``` 
+
+**For Ubuntu**
+
 In case you use Ubuntu this gets lot easier:
 ```Bash
 apt install python3 python3-pip
