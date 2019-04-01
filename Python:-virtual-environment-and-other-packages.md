@@ -60,16 +60,14 @@ django-admin startproject iSkyLIMS .
 (SECRET_KEY has been generated and it is stored in /srv/iSkyLIMS/iSkyLIMS/settings.py. Write down your **SECRET_KEY** because you will need it later)
  
 ### Preset configuration files
-To assist in the configuration process, a set of configuration files comprising most of the required settings (ready for service) has been prepared. It can be found in directory /srv/iSkyLIMS/conf
 
-Remark: there is no problem in overwriting the default configuration files.
-
-1. Create the following directories: 
+Create the following directories: 
 ```Bash
 cd /srv/iSkyLIMS
 mkdir -p documents/wetlab/BaseSpaceMigrationFiles
 mkdir -p documents/wetlab/tmp/recorded
 ```
+To help you in the configuration process, a set of configuration files were defined. Yo can found on /srv/iSkyLIMS/conf directory.
 
 2. copy configuration files ‘**settings.py**’ and ‘**urls.py**’ from folder ‘/srv/iSkyLIMS/conf’ to folder ‘/srv/iSkyLIMS/iSkyLIMS’
 ```Bash
