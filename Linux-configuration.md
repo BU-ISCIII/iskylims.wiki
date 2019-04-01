@@ -13,6 +13,7 @@ Open a shell to execute the following commands:
 ```Bash
 yum groupinstall “Development tools”
 yum install zlib-devel bzip2-devel sqlite sqlite-devel openssl-devel
+yum install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget
 ```
 
 **For Ubuntu** :
