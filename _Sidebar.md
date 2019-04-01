@@ -4,7 +4,7 @@
    - [[Linux configuration]]
    - [[mariaDB]]
    - [[Python]]
-   - [[iSkyLIMS clone]]
+   - [[Download iSkyLIMS ]]
    - [[Project creation]]
    - [[Python: virtual environment and other packages]]
    - [[Permission settings]]
