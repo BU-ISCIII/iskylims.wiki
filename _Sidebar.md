@@ -7,6 +7,7 @@
    - [[Download iSkyLIMS ]]
    - [[Project creation]]
    - [[Python: virtual environment and other packages]]
+   - [[Configure python virtualenv]]
    - [[Permission settings]]
    - [[Configuration]]
    - [[Verification and first steps]]
