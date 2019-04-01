@@ -17,8 +17,10 @@ yum install zlib-devel bzip2-devel sqlite sqlite-devel openssl-devel
 
 **For Ubuntu** :
 ```
+apt-get update
 apt-get install build-essential  
 apt-get install libghc-zlib-dev libbz2-dev sqlite3 libsqlite3-dev libssl1.0-dev
+apt-get install git libcairo2 libcairo2-dev libpango1.0 libpango1.0-dev wget
 ```
 
 Move to the next step _Create django User_ if the packages mention above are already installed in your system.
