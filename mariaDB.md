@@ -74,4 +74,32 @@ GRANT ALL PRIVILEGES ON * . * TO 'django'@'localhost';
 CREATE DATABASE iSkyLIMS;
 # The next command is recommended to execute, to avoid error when trying to store specials characters like accents in database.
 ALTER DATABASE `iSkyLIMS` CHARACTER SET utf8;
+
+# Exit
+quit; 
 ```
+
+## MariaDB verification
+
+Before move on to the next chapter we are going to verify that django user is allow to connect to database.
+```Bash
+mysql -u django -p 
+Enter password:  ## enter the root password defined before
+
+```
+You should get a printout similar to this:
+```SQL
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MariaDB connection id is 32
+Server version: 10.1.38-MariaDB-1~bionic mariadb.org binary distribution
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+# Type quit to return to shell prompt
+
+quit;
+
+```
+
