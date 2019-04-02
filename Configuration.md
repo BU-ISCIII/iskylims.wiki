@@ -111,3 +111,12 @@ mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
 > If you don't have access to /usr/share/zoneinfo in your current computer (I step into some problem using a container). You can copy to your computer the zoneinfo folder from any other place and use it to populate your database. It is just a folder with a bunch of files with time info.
 
 Check that no errors are returned during command execution.
+
+### Create superuser 
+To handle the administrator environment on iSkyLIMS you must create an user with admin privileges . Type the following command to add "admin" as super user. Type the email and the password when prompted  
+```Bash
+cd /srv/iSkyLIMS
+source virtualenv/bin/activate
+python manage.py createsuperuser admin
+
+```
