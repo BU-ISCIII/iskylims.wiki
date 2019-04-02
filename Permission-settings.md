@@ -1,3 +1,7 @@
+So far all the files and directories have been created with root. 
+
+To avoid permission issues when executing iSkyLIMS we need to change the owner of files to django user.
+
 Setting the needed permissions:
 ```Bash
 ## Changes permisions to allow django user to be owner of the folder
