@@ -65,7 +65,7 @@ mysql -u root -p
 ```
 Once in mysql, choose a password (let's refer to it as the _chosen-password_. Note that you will reuse it in a further step) and type the following commands:
 ```SQL
-CREATE USER 'django'@'localhost' IDENTIFIED BY '<type_your_password>'; -- as an example, if the chosen password was axltl25T*0, you would type ...IDENTIFIED BY 'axltl25T*0';
+CREATE USER 'django'@'localhost' IDENTIFIED BY '<type_your_password>';
 
 GRANT ALL PRIVILEGES ON * . * TO 'django'@'localhost';
 ```
