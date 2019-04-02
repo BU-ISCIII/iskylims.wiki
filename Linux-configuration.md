@@ -2,6 +2,22 @@ There are two actions that are needed to prepare the prerequisites for iSkyLIMS 
 - Install additional packages
 - Create the user django
 
+>---
+
+**IMPORTANT**
+
+Installation of Linux packets and configuration requires to have root permission.
+
+To avoid including **sudo** in every single command we recommend you to login as root to execute all commands. 
+
+´´´ bash
+
+sudo su -
+
+´´´  
+
+---
+
 ### Linux packets installation   
 iSkyLIMS installation requires to install additional packages for compiling. 
 
