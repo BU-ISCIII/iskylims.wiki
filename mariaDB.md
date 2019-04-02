@@ -74,10 +74,38 @@ GRANT ALL PRIVILEGES ON * . * TO 'django'@'localhost';
 CREATE DATABASE iSkyLIMS;
 # The next command is recommended to execute, to avoid error when trying to store specials characters like accents in database.
 ALTER DATABASE `iSkyLIMS` CHARACTER SET utf8;
+```
+Check that bin log is disabled 
+```SQL
+# Enter this command to get the value of bin_log
+SHOW VARIABLES LIKE 'log_bin';
++---------------+-------+
+| Variable_name | Value |
++---------------+-------+
+| log_bin       | OFF   |
++---------------+-------+
+1 row in set (0.00 sec)
+
+# You should get that the value is OFF. But if the variable is set to ON 
+# you need to change in msql config file
 
 # Exit
 quit; 
 ```
+To modify this variable edit the file  mariadb.cnf to add the option disable_log_bin
+```Bash
+vim /etc/mysql/conf.d/mariadb.cnf
+```
+Write the option disable_log_bin and save the file
+```Bash
+[mysqld]
+disable_log_bin
+
+### Restart the mariadb service to apply the changes
+service mysql restart
+```
+Connect again to database to check that the value has changed
+
 
 ## MariaDB verification
 
