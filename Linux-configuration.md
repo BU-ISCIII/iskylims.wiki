@@ -13,7 +13,7 @@ To avoid including **sudo** in every single command we recommend you to login as
 ```Bash
 
 sudo su -
-Enter your login password
+<Enter your login password>
 
 ``` 
 
