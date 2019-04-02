@@ -121,6 +121,8 @@ python manage.py createsuperuser admin
 ```
 ### Steps verification
 At this point you have in your system the necessary software files and database configuration to start iSkyLIMS running the django application server.
+
+Type the following commands
 ```Bash
 cd /srv/iSkyLIMS
 source virtualenv/bin/activate
