@@ -9,7 +9,6 @@
    - [[Python: virtual environment and other packages]]
    - [[Permission settings]]
    - [[Configuration]]
-   - [[Verification and first steps]]
    - [[Apache]]
    - [[Known issues]]
 - [[Initial Settings]]
