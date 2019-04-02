@@ -18,10 +18,17 @@ cp /srv/iSkyLIMS/conf/settings.py /srv/iSkyLIMS/iSkyLIMS/
 cp /srv/iSkyLIMS/conf/urls.py /srv/iSkyLIMS/iSkyLIMS/
 ```
 
-Copy configuration files ‘**index_file**’ from  ‘/srv/iSkyLIMS/conf’ to  ‘/srv/iSkyLIMS/documents/wetlab/’
+Copy configuration files for wetlab
 ```Bash
 cp /srv/iSkyLIMS/conf/index_file /srv/iSkyLIMS/documents/wetlab/
+cp /srv/iSkyLIMS/conf/wetlab_config.py /srv/iSkyLIMS/iSkyLIMS_wetlab/
 ```
+
+Copy configuration file for drylab
+```Bash
+cp /srv/iSkyLIMS/conf/drylab_config.py /srv/iSkyLIMS/iSkyLIMS_drylab/
+```
+
 
 Copy (and rename) configuration file ‘**settings_zinnia.py**’ from  ‘/srv/iSkyLIMS/conf’ to  ‘/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/zinnia/settings.py’
 ```Bash
