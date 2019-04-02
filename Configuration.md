@@ -8,6 +8,13 @@ We provide a functional configuration, but you can tune it to fix your system by
 vim /srv/iSkyLIMS/iSkyLIMS/settings.py
 ```
 
+As you can see when scrolling down you need to set:
+- Secret key that you save before
+- Password for django user in mySQL
+- Change Time zone
+- Email configuration, including the host name, user from the email will send and password
+
+
 ### Add your secret key
 Look for "SECRET_KEY" and update it with the value you [note write down](https://github.com/BU-ISCIII/iSkyLIMS/wiki/Python%3A-virtual-environment-and-other-packages) before
 
