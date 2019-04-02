@@ -10,11 +10,12 @@ Installation of Linux packets and configuration requires to have root permission
 
 To avoid including **sudo** in every single command we recommend you to login as root to execute all commands. 
 
-´´´ bash
+```Bash
 
 sudo su -
+Enter your login password
 
-´´´  
+``` 
 
 ---
 
