@@ -54,8 +54,11 @@ cd /srv/iSkyLIMS
 source virtual/bin/activate
 ./manage.py crontab add 
 ```
+---
 
 NOTE:  Please be aware that crontab **MUST ** be executed on "django" user. If this is not possible on your system it is mandatory that the user has write access to iSkyLIMS folders.
+
+---
 
 ## Verification of iSkyLIMS applications being in working conditions
 At this point it could be nice to verify that iSkyLIMS works fine before moving forward.
@@ -67,20 +70,23 @@ python manage.py runserver 0:8000
 ```
 The following message should appear on the terminal screen:
 ```Bash
+Watching for file changes with StatReloader
 Performing system checks...
 
 System check identified no issues (0 silenced).
-March 14, 2018 - 21:50:21
-Django version 2.0.2, using settings 'iSkyLIMS.settings'
-Starting development server at http://127.0.0.1:8000/
-Quit the server with CONTROL-C
+
+You have 29 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, django_comments, sessions, sites, tagging, zinnia.
+Run 'python manage.py migrate' to apply them.
+
+April 02, 2019 - 21:21:31
+Django version 2.2, using settings 'iSkyLIMS.settings'
+Starting development server at http://0:8000/
+Quit the server with CONTROL-C.
 ```
-
-To exit this mode, type CRTL + C and come back to the terminal prompt.
-
-
+**Type CONTROL-C** to quit the server to return to shell prompt
 
 ## Database structure used by iSkyLIMS
+In the previous step when checking the configuration, you get the message that some migrations were not applied. Now is the time to installed. 
 
 Execute the following commands (inside the virtual environment) to create the database structure.
 ```Bash
@@ -89,6 +95,8 @@ python manage.py makemigrations django_utils iSkyLIMS_wetlab iSkyLIMS_drylab
 python manage.py migrate 
 ```
 Check that no errors are returned during the command execution. (Some known issues are addressed in [[Known issues]])
+
+At this point the database structure is done on your system.
 
 ## Database configuration
 From the mySQL prompt, update table ‘django_site’ of database ‘iSkyLIMS’ as follows:
