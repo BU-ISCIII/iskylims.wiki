@@ -6,7 +6,7 @@ source virtualenv/bin/activate
 django-admin startproject iSkyLIMS .
 ```
 
-(SECRET_KEY has been generated and it is stored in /srv/iSkyLIMS/iSkyLIMS/settings.py. Write down your **SECRET_KEY** because you will need it later)
+(SECRET_KEY has been generated and it is stored in /srv/iSkyLIMS/iSkyLIMS/settings.py. Write down or create a file with your **SECRET_KEY** because you will need it later)
  
 ### iSkyLIMS configuration files
 
