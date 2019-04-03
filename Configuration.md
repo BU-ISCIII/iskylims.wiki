@@ -46,13 +46,28 @@ DATABASES = {
 
 ### Crontab configuration
 iSkyLIMS uses a Django-crontab module for scheduling jobs.
-Two crontabs are configured in settings.py file for this purpose, one which run every five minutes with an offset of two minutes and one that runs every five minutes. 
-The intervals setting  has to be changed to optimize on your system.
+
+Two crontabs are configured in settings.py file for this purpose
+```Bash
+# Crontab settings
+CRONJOBS = [
+    ('*/30 * * * *', 'iSkyLIMS_wetlab.cron.looking_for_new_runs', '>>' + LOG_CRONTAB_FILE),
+    ('0 0 * * FRI', 'iSkyLIMS_wetlab.cron.delete_invalid_run', '>>' + LOG_CLEAN_FILE)
+ ]
+```
+
+- The first one, that is executed every 30 minutes, will check new runs.
+
+- The second, executed each Friday at 00:00, will clean up the uncompleted runs.  
+
 Note that schedule jobs have to be started by running the following commands:
 ```Bash
+su - django
 cd /srv/iSkyLIMS
 source virtual/bin/activate
 ./manage.py crontab add 
+# logout django user
+exit
 ```
 ---
 
@@ -109,6 +124,10 @@ Execute the following commands (inside the virtual environment) to create the da
 python manage.py migrate
 python manage.py makemigrations django_utils iSkyLIMS_wetlab iSkyLIMS_drylab
 python manage.py migrate
+# Update tables for hendling errors and states for wetlab
+python manage.py loaddata conf/dump_errors.json
+python manage.py loaddata conf/dump_runstates.json
+
 # deactivate the virtual environment
 deactivate
 ```
