@@ -1,6 +1,7 @@
 ## Installation of Apache
-Use the YUM package manager , to install the Apache web server software
-
+The last installation step for iSkyLIMS is to install Apache server
+### For CentOS
+Use the YUM package manager, to install the Apache web server software
 ```Bash
 yum install httpd httpd-devel
 ```
@@ -60,7 +61,47 @@ Alias /documents /srv/iSkyLIMS/documents
 </Directory>
 
 ```
-### Ubuntu Confituration
+
+### Start the httpd server:
+**For CentOS**
+ ```Bash  
+service httpd start
+```
+ ```Bash  
+service apache2 start
+```
+
+### SELINUX disabled
+selinux has to be disabled in your system.
+check that SELINUX is disabled on /etc/selinux/conf file.
+
+
+### For Ubuntu
+Install the Apache web server and wsgi software on ubuntu
+
+```Bash
+apt-get install apache2  libapache2-mod-wsgi-py3
+```
+Include these lines at the end of /etc/apache2/sites-available/000-default.conf
+```Bash
+    Alias /static /srv/iSkyLIMS/static
+    <Directory /srv/iSkyLIMS/static>
+        Require all granted
+    </Directory>
+
+    <Directory /srv/iSkyLIMS/iSkyLIMS>
+       <Files wsgi.py>
+            Require all granted
+       </Files>
+    </Directory>
+    WSGIDaemonProcess iSkyLIMS python-home=/srv/iSkyLIMS/virtualenv python-path=/srv/iSkyLIMS
+    WSGIProcessGroup iSkyLIMS
+    WSGIScriptAlias / /srv/iSkyLIMS/iSkyLIMS/wsgi.py
+
+</VirtualHost>
+
+```
+
 In Ubuntu you have to create two files:
 
 First create iskilyms.load in `/etc/apache2/mods-available`
@@ -102,19 +143,11 @@ ln -s /etc/apache2/mods-available/iskylims.conf /etc/apache2/mods-enabled/
 ```
 
 
-### Start the httpd server:
- ```Bash  
-service httpd start
-```
- ```Bash  
-service apache2 start
-```
 
-### SELINUX disabled
-selinux has to be disabled in your system.
-check that SELINUX is disabled on /etc/selinux/conf file.
 
-### Verification Apache 
+**For Ubuntu**
+
+### Apache Verification  
 After performing all configuration settings it is a nice time to check that your iSkyLIMS run correctly in your system. To check it write **http://localhost** in your navigator.
 
 The iSkyLIMS homepage will be displayed.
