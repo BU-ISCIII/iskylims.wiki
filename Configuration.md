@@ -60,12 +60,28 @@ NOTE:  Please be aware that crontab **MUST ** be executed on "django" user. If t
 
 ---
 
-## Verification of iSkyLIMS applications being in working conditions
+## Verification of iSkyLIMS 
 At this point it could be nice to verify that iSkyLIMS works fine before moving forward.
-Type the following commands to perform this verification: 
+
+We are going to do two checks. The first one for checking on the files level and the second checking also the database connection.
+ 
+To make the first check, type the command:
 ```Bash
 cd /srv/iSkyLIMS
 source virtualenv/bin/activate
+python manage.py test
+```
+The following message should appear on the terminal screen:
+```Bash
+System check identified no issues (0 silenced).
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+OK
+```
+For second check type:
+```Bash
 python manage.py runserver 0:8000
 ```
 The following message should appear on the terminal screen:
@@ -92,7 +108,9 @@ Execute the following commands (inside the virtual environment) to create the da
 ```Bash
 python manage.py migrate
 python manage.py makemigrations django_utils iSkyLIMS_wetlab iSkyLIMS_drylab
-python manage.py migrate 
+python manage.py migrate
+# deactivate the virtual environment
+deactivate
 ```
 Check that no errors are returned during the command execution. (Some known issues are addressed in [[Known issues]])
 
