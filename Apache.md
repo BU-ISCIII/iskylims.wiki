@@ -1,6 +1,6 @@
-## Installation of Apache
+## Installation of Apache for CentOS
 The last installation step for iSkyLIMS is to install Apache server
-### For CentOS
+
 Use the YUM package manager, to install the Apache web server software
 ```Bash
 yum install httpd httpd-devel
@@ -61,7 +61,6 @@ Alias /documents /srv/iSkyLIMS/documents
 </Directory>
 
 ```
-
 ### Start the httpd server:
 **For CentOS**
  ```Bash  
@@ -76,7 +75,7 @@ selinux has to be disabled in your system.
 check that SELINUX is disabled on /etc/selinux/conf file.
 
 
-### For Ubuntu
+## Installation of Apache for Ubuntu
 Install the Apache web server and wsgi software on ubuntu
 
 ```Bash
@@ -100,6 +99,10 @@ Include these lines at the end of /etc/apache2/sites-available/000-default.conf
 
 </VirtualHost>
 
+```
+**Restart the apache service**
+```Bash
+ systemctl restart apache2
 ```
 
 In Ubuntu you have to create two files:
@@ -142,13 +145,11 @@ ln -s /etc/apache2/mods-available/iskylims.conf /etc/apache2/mods-enabled/
 ./manage.py collectstatic
 ```
 
-
-
-
-**For Ubuntu**
-
 ### Apache Verification  
-After performing all configuration settings it is a nice time to check that your iSkyLIMS run correctly in your system. To check it write **http://localhost** in your navigator.
+After performing all configuration settings it is a nice time to check that your iSkyLIMS run correctly in your system. 
+
+To check it write **http://localhost** in your navigator.
 
 The iSkyLIMS homepage will be displayed.
+
 If you cannot see homepage, check the Apache log files to find out the problem. 
