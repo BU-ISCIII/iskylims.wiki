@@ -154,7 +154,8 @@ To handle the administrator environment on iSkyLIMS you must create an user with
 ```Bash
 cd /srv/iSkyLIMS
 source virtualenv/bin/activate
-python manage.py createsuperuser admin
+python manage.py createsuperuser 
+# Enter the admin user name and fill the information that is requested
 ```
 ### Steps verification
 At this point you have in your system the necessary software files and database configuration to start iSkyLIMS running the django application server.
