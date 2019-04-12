@@ -60,7 +60,7 @@ CRONJOBS = [
 
 - The second, executed each Friday at 00:00, will clean up the uncompleted runs.  
 
-Note that schedule jobs have to be started by running the following commands:
+Note that schedule jobs will start by running the following commands:
 ```Bash
 su - django
 cd /srv/iSkyLIMS
