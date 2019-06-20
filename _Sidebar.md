@@ -16,6 +16,7 @@
    - [[Users creation]]
    - [[Wetlab settings]]
    - [[Drylab settings]]
+- [[Configuration Testing]]
 - [[Moving to production]]
 - [[WETLAB]]
   - [[Workflow]]
