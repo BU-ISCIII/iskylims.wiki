@@ -1,0 +1,5 @@
+Once you have define all configuration settings (for wetlab and drylab), is time to check if it is working.
+
+To verify the settings on **wetlab** type on your navigator the following address:
+http://http://localhost/wetlab/configurationTest/
+
