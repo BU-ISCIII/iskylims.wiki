@@ -9,4 +9,4 @@ http://http://localhost/wetlab/configurationTest/
 The following text is showed, describing the scope of testing for wetlab app.
 
 
-<img alt="start_basic_test_wetlab" src=assets/general_iSkyLIMS/start_basic_test_wetlab.png" width="60%"/>
+<img alt="start_basic_test_wetlab" src="assets/general_iSkyLIMS/start_basic_test_wetlab.png" width="60%"/>
