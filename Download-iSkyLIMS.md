@@ -1,12 +1,35 @@
-Let´s first create the django project.
+## Create iSkyLIMS folder and modify permission settings
+
+So far all the files and directories have been created with root. 
+
+To avoid permission issues when executing iSkyLIMS we need to change the owner of files to **django** user.
 
 ```Bash
 cd /srv
+mkdir iSkyLIMS
+chown django:bioinfo iSkyLIMS/
+chmod 775 iSkyLIMS/
+exit
+```
+---
+
+NOTE: iSkyLIMS needs to execute schedule jobs using crontab. 
+
+For security reason, it is not recommended to use apache user to execute the schedule job. Instead, django user will be used to execute the user crontab. 
+
+The actions done on crontab requires to have a write access under the iSkyLIMs directory to save run files. For that reason iSyLIMS directory must have write granted for django user to save the necessary files.
+
+---
+
+
+## Create the django project.
+
+```Bash
+cd iSkyLIMS/
 #clone the repository and init the submodules.
 #clone repository
-git clone git@github.com:BU-ISCIII/iSkyLIMS.git
+git clone git@github.com:BU-ISCIII/iSkyLIMS.git .
 # Step inside your project: init and update submodules
-cd iSkyLIMS
 git submodule init
 git submodule update
 ```

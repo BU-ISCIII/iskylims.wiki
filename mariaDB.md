@@ -92,6 +92,7 @@ SHOW VARIABLES LIKE 'log_bin';
 # Exit
 quit; 
 ```
+### Only if log_bin is ON
 To modify this variable edit the file  mariadb.cnf to add the option disable_log_bin
 ```Bash
 vim /etc/mysql/conf.d/mariadb.cnf
