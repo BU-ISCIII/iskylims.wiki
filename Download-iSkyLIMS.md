@@ -4,7 +4,7 @@
 exit
 ```
 
-Let´s first create the django project.
+## Create the django project.
 
 ```Bash
 cd /srv
