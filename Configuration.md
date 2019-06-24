@@ -78,26 +78,11 @@ NOTE:  Please be aware that crontab **MUST ** be executed on "django" user. If t
 ## Verification of iSkyLIMS 
 At this point it could be nice to verify that iSkyLIMS works fine before moving forward.
 
-We are going to do two checks. The first one for checking on the files level and the second checking also the database connection.
- 
-To make the first check, type the command:
-```Bash
-cd /srv/iSkyLIMS
-source virtualenv/bin/activate
-python manage.py test
-```
-The following message should appear on the terminal screen:
-```Bash
-System check identified no issues (0 silenced).
+We are going to check the database connection:
 
-----------------------------------------------------------------------
-Ran 0 tests in 0.000s
-
-OK
-```
-For second check type:
 ```Bash
-python manage.py runserver 0:8000
+# Remember to replace <port_number> with one of your free ports.
+python manage.py runserver 0:<port_number>
 ```
 The following message should appear on the terminal screen:
 ```Bash
