@@ -127,7 +127,8 @@ mysql -u django -p
 ```
 From the mySQL prompt, update table ‘django_site’ of database ‘iSkyLIMS’ as follows:
 ```SQL
-mysql> UPDATE django_site SET domain="<your_domain>", name="your_server_name" WHERE id=1;
+use iSkyLIMS;
+UPDATE django_site SET domain="<your_domain>", name="your_server_name" WHERE id=1;
 ```
 And just after from the command line:
 ```Bash
