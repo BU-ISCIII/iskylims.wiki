@@ -7,7 +7,6 @@
    - [[Download iSkyLIMS ]]
    - [[Configure python virtualenv]]
    - [[Python: virtual environment and other packages]]
-   - [[Permission settings]]
    - [[Configuration]]
    - [[Apache]]
    - [[Known issues]]
