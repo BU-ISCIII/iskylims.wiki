@@ -1,3 +1,10 @@
+## Create iSkyLIMS folder
+```Bash
+cd srv/
+mkdir iSkyLIMS
+chown django:bioinfo iSkyLIMS/
+```
+
 ### Exit root session
 
 ```Bash
