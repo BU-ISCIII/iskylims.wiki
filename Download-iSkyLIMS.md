@@ -1,25 +1,20 @@
 ## Create iSkyLIMS folder
 ```Bash
-cd srv/
+cd /srv
 mkdir iSkyLIMS
 chown django:bioinfo iSkyLIMS/
-```
-
-### Exit root session
-
-```Bash
+chmod 775 iSkyLIMS/
 exit
 ```
 
 ## Create the django project.
 
 ```Bash
-cd /srv
+cd iSkyLIMS/
 #clone the repository and init the submodules.
 #clone repository
-git clone git@github.com:BU-ISCIII/iSkyLIMS.git
+git clone git@github.com:BU-ISCIII/iSkyLIMS.git .
 # Step inside your project: init and update submodules
-cd iSkyLIMS
 git submodule init
 git submodule update
 ```
