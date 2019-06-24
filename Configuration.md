@@ -129,6 +129,7 @@ From the mySQL prompt, update table ‘django_site’ of database ‘iSkyLIMS’
 ```SQL
 use iSkyLIMS;
 UPDATE django_site SET domain="<your_domain>", name="your_server_name" WHERE id=1;
+exit;
 ```
 And just after from the command line:
 ```Bash
