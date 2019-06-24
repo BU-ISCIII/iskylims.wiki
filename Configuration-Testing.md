@@ -28,3 +28,28 @@ If all the basic test cases are OK the page will allow to run the tests for:
  
 
 Click of the “Run NextSeq Test” button to start the testing
+<img alt="start_nextseq_test" src="assets/general_iSkyLIMS/start_nextseq_test.png" width="60%"/>
+
+Note that it will take some time until all tests are completed.
+
+After tests are done the following page is displayed.
+<img alt="test_next-seq_result" src="assets/general_iSkyLIMS/test_next-seq_result.png" width="60%"/>
+Check that all tests are OK.
+
+Now click on the “Run MiSeq Test” button to start the tests for miSeq runs.
+<img alt="start_test_miseq" src="assets/general_iSkyLIMS/start_test_miseq.png" width="60%"/>
+Check that all tests are OK.
+
+### Drylab configuration test
+Open a navigator and write the following url
+
+http://localhost:8001/drylab/configurationTest
+
+You should see the following figure.
+
+<img alt="start_basic_test_drylab" src="assets/general_iSkyLIMS/start_basic_test_drylab.png" width="60%"/>
+
+Click on the submit button to start the test execution.
+
+Once the test is performed the page result is showed.
+<img alt="test_drylab_results" src="assets/general_iSkyLIMS/test_drylab_results.png" width="60%"/>
