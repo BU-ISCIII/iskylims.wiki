@@ -121,7 +121,10 @@ Check that no errors are returned during the command execution. (Some known issu
 At this point the database structure is done on your system.
 
 ## Database configuration
-
+Enter to the mySQL prompt
+```Bash
+mysql -u django -p
+```
 From the mySQL prompt, update table ‘django_site’ of database ‘iSkyLIMS’ as follows:
 ```SQL
 mysql> UPDATE django_site SET domain="<your_domain>", name="your_server_name" WHERE id=1;
