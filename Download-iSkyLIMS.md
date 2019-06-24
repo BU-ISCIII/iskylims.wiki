@@ -1,3 +1,9 @@
+### Exit root session
+
+```Bash
+exit
+```
+
 Let´s first create the django project.
 
 ```Bash
