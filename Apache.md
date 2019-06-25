@@ -142,6 +142,7 @@ sudo ln -s /etc/apache2/mods-available/iskylims.conf /etc/apache2/mods-enabled/
 
 ### Build directory /srv/iSkyLIMS/static with all the required static contents
 ```Bash
+source virtualenv/bin/activate
 ./manage.py collectstatic
 ```
 
