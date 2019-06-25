@@ -22,7 +22,7 @@ Once that you are login into the admin page the following activities have to be 
 Click on the "Add" link to fill the information for each Center that are in your organization
 
 ### Define Users
-<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/usersTable.png" width="40%"/>
+<img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/customization/user_registration_form.png" width="40%"/>
 
 Click on the " User Add" link to fill the user information 
 User must be linked to a working center, defined in the previous step.
