@@ -53,7 +53,7 @@ Once it is create you can define your own sub-services that depends on this by s
 ---
 
 ## Define file extensions
-Write "http://localhost/admin/iSkyLIMS_drylab/fileext/" in your web browser, and click on the ADD button
+Write "http://localhost/admin/iSkyLIMS_drylab/fileext/" in your web browser, and click on the ADD button. For example ".fastq"
 
 <img src="https://github.com/BU-ISCIII/iSkyLIMS/blob/master/img/userGuideDrylab/create_file_extensions.png" width="60%"/>
 
