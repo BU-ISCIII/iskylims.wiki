@@ -109,7 +109,7 @@ In Ubuntu you have to create two files:
 
 First create iskilyms.load in `/etc/apache2/mods-available`
 ```Bash
-vim /etc/apache2/mods-available/iskylims.load
+sudo vim /etc/apache2/mods-available/iskylims.load
 ```
 Add this lines:
 ```
@@ -119,7 +119,7 @@ LoadModule wsgi_module "/srv/iSkyLIMS/virtualenv/lib/python3.6/site-packages/mod
 Create file iskylims.conf
 
 ```Bash
-vim /etc/apache2/mods-available/iskylims.conf
+sudo vim /etc/apache2/mods-available/iskylims.conf
 ```
 Add this lines:
 ```
