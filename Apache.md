@@ -79,7 +79,7 @@ check that SELINUX is disabled on /etc/selinux/conf file.
 Install the Apache web server and wsgi software on ubuntu
 
 ```Bash
-apt-get install apache2  libapache2-mod-wsgi-py3
+sudo apt-get install apache2  libapache2-mod-wsgi-py3
 ```
 Include these lines at the end of /etc/apache2/sites-available/000-default.conf
 ```Bash
