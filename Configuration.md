@@ -139,14 +139,6 @@ mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
 
 Check that no errors are returned during command execution.
 
-### Create iSkyLIMS superuser 
-To handle the administrator environment on iSkyLIMS you must create an user with admin privileges . Type the following command to add "admin" as super user. Type the email and the password when prompted  
-```Bash
-cd /srv/iSkyLIMS
-source virtualenv/bin/activate
-python manage.py createsuperuser 
-# Enter the admin user name and fill the information that is requested
-```
 ### Steps verification
 At this point you have in your system the necessary software files and database configuration to start iSkyLIMS running the django application server.
 
