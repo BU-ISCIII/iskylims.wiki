@@ -139,7 +139,7 @@ mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root -p mysql
 
 Check that no errors are returned during command execution.
 
-### Create superuser 
+### Create iSkyLIMS superuser 
 To handle the administrator environment on iSkyLIMS you must create an user with admin privileges . Type the following command to add "admin" as super user. Type the email and the password when prompted  
 ```Bash
 cd /srv/iSkyLIMS
