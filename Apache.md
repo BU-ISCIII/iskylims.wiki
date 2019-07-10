@@ -61,6 +61,13 @@ Alias /documents /srv/iSkyLIMS/documents
 </Directory>
 
 ```
+
+### Modify the umask for Apache
+**For CentOS**
+```Bash 
+ echo "umask 002" >> /etc/init.d/httpd
+```
+
 ### Start the httpd server:
 **For CentOS**
  ```Bash  
