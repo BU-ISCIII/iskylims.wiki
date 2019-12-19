@@ -33,7 +33,7 @@ git clone git@github.com:BU-ISCIII/iSkyLIMS.git .
 git submodule init
 git submodule update
 ```
->**NOTE:** Make sure you have configured your public ssh key correctly in github settings, as submodules are updated using ssh connection instead of http.
+>**NOTE:** Make sure you have configured your public ssh key correctly in github settings, as submodules are updated using ssh connection instead of http. You can add it to your github account [here](https://github.com/settings/keys).
 
 As you can check on the /srv/iSkyLIMS directory, iSkyLIMS installation has the following modules:
 * iSkyLIMS_home
