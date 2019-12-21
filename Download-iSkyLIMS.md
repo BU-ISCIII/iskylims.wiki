@@ -54,7 +54,8 @@ b) **in the production phase**: as you will see in the [Apache](https://github.c
 ### Document Directory
 Create the document folder to save all documents that needs to be handled by iSkyLIMS
 ```Bash
-mkdir -p /srv/iSkyLIMS/documents/wetlab
+mkdir -p /srv/iSkyLIMS/documents/wetlab/tmp
 mkdir -p /srv/iSkyLIMS/documents/drylab
+mkdir -p /srv/iSkyLIMS/logs
 
 ```
