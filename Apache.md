@@ -73,6 +73,7 @@ Alias /documents /srv/iSkyLIMS/documents
  ```Bash  
 service httpd start
 ```
+**For Ubuntu:**
  ```Bash  
 service apache2 start
 ```
