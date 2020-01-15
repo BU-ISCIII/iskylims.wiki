@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Introduction]]
 - [[Installation]]
+   - [[Pre-requisites]]
    - [[Linux configuration]]
    - [[mariaDB]]
    - [[Python]]
