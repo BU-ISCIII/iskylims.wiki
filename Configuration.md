@@ -62,7 +62,7 @@ CRONJOBS = [
 
 Note that schedule jobs will start by running the following commands:
 ```Bash
-sudo su - django
+sudo su django
 cd /srv/iSkyLIMS
 source virtualenv/bin/activate
 ./manage.py crontab add 
