@@ -28,7 +28,7 @@ The actions done on crontab requires to have a write access under the iSkyLIMs d
 cd iSkyLIMS/
 #clone the repository and init the submodules.
 #clone repository
-git clone git@github.com:BU-ISCIII/iSkyLIMS.git .
+git clone https://github.com/BU-ISCIII/iSkyLIMS.git .
 # Step inside your project: init and update submodules
 git submodule init
 git submodule update
