@@ -50,6 +50,7 @@ wget https://github.com/Illumina/interop/releases/download/v1.1.4/InterOp-1.1.4-
 
 tar -xvf  InterOp-1.1.4-Linux-GNU.tar.gz
 ln -s InterOp-1.1.4-Linux-GNU interop
+rm InterOp-1.1.4-Linux-GNU.tar.gz
 ```
 
 
